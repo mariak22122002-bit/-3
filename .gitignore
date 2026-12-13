@@ -1,0 +1,8 @@
+# служебные файлы macOS и Python
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+
+# GitHub не принимает файлы больше 100 МБ
+model/model.safetensors
+Архив/результаты/results_v3_reviewed.zip
