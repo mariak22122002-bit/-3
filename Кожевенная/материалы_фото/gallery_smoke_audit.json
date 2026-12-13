@@ -1,0 +1,31 @@
+{
+  "dataset_id": "kozhevennaya_v2_46f43aca64a3e82a",
+  "manifest_fingerprint": "bb5863541e0352f7ce42a0132284b81f9f7e95ced14120725d88a48fc8e70cc7",
+  "html_sha256": "1c6d0f266eb4ed724c263b3c5f05d32a6d2d010460c82860c4ae190fa4457e4b",
+  "points": 32,
+  "photo_frames": 62,
+  "all_photo_hashes_verified": true,
+  "all_previews_640x360": true,
+  "all_fullres_relative_links_verified": true,
+  "node_check_passed": true,
+  "dom_event_checks_passed": true,
+  "application_validation_passed": true,
+  "partial_pair_preserved_but_not_selected": true,
+  "pair_selection_compatibility_passed": true,
+  "actual_decisions_applied": false,
+  "browser_rendering_checked": false,
+  "js_checks": {
+    "points": 32,
+    "frames": 62,
+    "per_frame_events_passed": true,
+    "partial_pair_not_selected": true,
+    "pair_button_passed": true,
+    "individual_comments_preserved": true,
+    "point_comments_separate": true,
+    "bulk_only_visible": true,
+    "strict_import_validation": true,
+    "local_state_dataset_bound": true,
+    "original_state_restored": true,
+    "export_filename": "Решения_Кожевенная.json"
+  }
+}

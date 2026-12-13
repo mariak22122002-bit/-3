@@ -1,0 +1,29 @@
+{
+  "output": "/Users/mariak/Documents/ChatGPT/НИР/output/kozhevennaya_revision/gallery/staging/Кожевенная/материалы_фото/Кожевенная_фото_для_одобрения.html",
+  "dataset_id": "kozhevennaya_v2_46f43aca64a3e82a",
+  "manifest_fingerprint": "bb5863541e0352f7ce42a0132284b81f9f7e95ced14120725d88a48fc8e70cc7",
+  "points": 32,
+  "photo_frames": 62,
+  "photo_pairs": 31,
+  "single_frames": 0,
+  "photographed_points": 31,
+  "no_active_pair_points": [
+    "K22"
+  ],
+  "camera_unavailable_points": [],
+  "preview_dimensions": [
+    640,
+    360
+  ],
+  "all_photo_hashes_verified": true,
+  "all_previews_embedded": true,
+  "default_status_counts": {
+    "change_direction": 0,
+    "confirmed": 24,
+    "excluded": 1,
+    "pending": 7,
+    "replace_point": 0
+  },
+  "selected_for_analysis_by_default": 48,
+  "html_sha256": "1c6d0f266eb4ed724c263b3c5f05d32a6d2d010460c82860c4ae190fa4457e4b"
+}

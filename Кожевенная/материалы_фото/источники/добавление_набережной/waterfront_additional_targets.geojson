@@ -1,0 +1,225 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2442852245,
+          59.9227496939
+        ]
+      },
+      "properties": {
+        "candidate_id": "WF_C",
+        "priority": 1,
+        "gap": [
+          "K18",
+          "K20"
+        ],
+        "panorama_id": "1254156012_626532297_23_1784188659",
+        "origin": "Annotation.Graph.Nodes",
+        "reason": "Восполнение самого длинного промежутка береговой части, около177м междуK18 иK20.",
+        "site_id": 17,
+        "function": "Набережная",
+        "inside_user_boundary_candidate": true,
+        "nearest_retained_point_id": "K20",
+        "distance_to_nearest_retained_m": 81.09,
+        "distance_to_excluded_K22_m": 400.84,
+        "distance_to_nearest_building_m": 16.63,
+        "gap_geodesic_length_m": 176.93,
+        "heading_seed_true_north_deg": [
+          111.4268,
+          291.4268
+        ],
+        "heading_status": "seed_only_confirm_along_actual_passage_after_fetch_and_photo_review",
+        "actual_camera_verified": false,
+        "request_url": "https://api-maps.yandex.ru/services/panoramas/1.x?oid=1254156012_626532297_23_1784188659&provider=streetview&l=stv&lang=ru_RU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2467559581,
+          59.9222076503
+        ]
+      },
+      "properties": {
+        "candidate_id": "WF_D",
+        "priority": 2,
+        "gap": [
+          "K20",
+          "K21"
+        ],
+        "panorama_id": "1254170750_626538738_23_1784189067",
+        "origin": "Annotation.Graph.Nodes",
+        "reason": "Южная береговая ветвь после изгиба маршрута; промежутокK20–K21 около174м. Соседняя северная ветвь не равноценна.",
+        "site_id": 17,
+        "function": "Набережная",
+        "inside_user_boundary_candidate": true,
+        "nearest_retained_point_id": "K20",
+        "distance_to_nearest_retained_m": 70.4,
+        "distance_to_excluded_K22_m": 250.07,
+        "distance_to_nearest_building_m": 13.98,
+        "gap_geodesic_length_m": 173.84,
+        "heading_seed_true_north_deg": [
+          115.6349,
+          295.6349
+        ],
+        "heading_status": "seed_only_confirm_along_actual_passage_after_fetch_and_photo_review",
+        "actual_camera_verified": false,
+        "request_url": "https://api-maps.yandex.ru/services/panoramas/1.x?oid=1254170750_626538738_23_1784189067&provider=streetview&l=stv&lang=ru_RU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2496773765,
+          59.9215992858
+        ]
+      },
+      "properties": {
+        "candidate_id": "WF_E",
+        "priority": 3,
+        "gap": [
+          "K21",
+          "K22_excluded"
+        ],
+        "origin": "coordinate_query_target",
+        "reason": "Средняя позиция восточнееK21;K22 исключена, поэтому 146м до прежнего конца сейчас без активной фотопары. Нужна новая пешеходная камера внутри той же границы.",
+        "site_id": 17,
+        "function": "Набережная",
+        "inside_user_boundary_candidate": true,
+        "nearest_retained_point_id": "K21",
+        "distance_to_nearest_retained_m": 73.2,
+        "distance_to_excluded_K22_m": 73.2,
+        "distance_to_nearest_building_m": 17.34,
+        "gap_geodesic_length_m": 146.41,
+        "heading_seed_true_north_deg": [
+          111.832,
+          291.832
+        ],
+        "heading_status": "seed_only_confirm_along_actual_passage_after_fetch_and_photo_review",
+        "actual_camera_verified": false,
+        "request_ll": [
+          30.2496773765,
+          59.9215992858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2397715696,
+          59.9242481974
+        ]
+      },
+      "properties": {
+        "candidate_id": "WF_A",
+        "priority": 4,
+        "gap": [
+          "K15",
+          "K16"
+        ],
+        "panorama_id": "1254129087_626514491_23_1784187916",
+        "origin": "Annotation.Graph.Nodes",
+        "reason": "Западная береговая часть между двумя имеющимися позициями; новый шаг около40–50м по проходу.",
+        "site_id": 17,
+        "function": "Набережная",
+        "inside_user_boundary_candidate": true,
+        "nearest_retained_point_id": "K15",
+        "distance_to_nearest_retained_m": 41.44,
+        "distance_to_excluded_K22_m": 700.47,
+        "distance_to_nearest_building_m": 4.43,
+        "gap_geodesic_length_m": 91.09,
+        "heading_seed_true_north_deg": [
+          132.0914,
+          312.0914
+        ],
+        "heading_status": "seed_only_confirm_along_actual_passage_after_fetch_and_photo_review",
+        "actual_camera_verified": false,
+        "request_url": "https://api-maps.yandex.ru/services/panoramas/1.x?oid=1254129087_626514491_23_1784187916&provider=streetview&l=stv&lang=ru_RU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2409559325,
+          59.9237079766
+        ]
+      },
+      "properties": {
+        "candidate_id": "WF_B",
+        "priority": 5,
+        "gap": [
+          "K16",
+          "K17"
+        ],
+        "panorama_id": "1254136152_626520910_23_1784188125",
+        "origin": "Annotation.Graph.Nodes",
+        "reason": "Дополнительный вид передK17; позиция в открытой береговой части, отдельно от спорного OSM-контураK17.",
+        "site_id": 17,
+        "function": "Набережная",
+        "inside_user_boundary_candidate": true,
+        "nearest_retained_point_id": "K16",
+        "distance_to_nearest_retained_m": 39.87,
+        "distance_to_excluded_K22_m": 614.41,
+        "distance_to_nearest_building_m": 12.55,
+        "gap_geodesic_length_m": 80.32,
+        "heading_seed_true_north_deg": [
+          133.8142,
+          313.8142
+        ],
+        "heading_status": "seed_only_confirm_along_actual_passage_after_fetch_and_photo_review",
+        "actual_camera_verified": false,
+        "request_url": "https://api-maps.yandex.ru/services/panoramas/1.x?oid=1254136152_626520910_23_1784188125&provider=streetview&l=stv&lang=ru_RU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.25026,
+          59.92148
+        ]
+      },
+      "properties": {
+        "candidate_id": "WF_F",
+        "priority": 6,
+        "gap": [
+          "K21",
+          "K22_excluded"
+        ],
+        "origin": "conditional_coordinate_query_target",
+        "reason": "Уточнение дальней восточной части после исключенияK22. Только если полученная камера отличается отWF_E и прежнейK22 и даёт пригодный вид прохода. Не возвращатьK22 автоматически.",
+        "site_id": 17,
+        "function": "Набережная",
+        "inside_user_boundary_candidate": true,
+        "nearest_retained_point_id": "K21",
+        "distance_to_nearest_retained_m": 108.39,
+        "distance_to_excluded_K22_m": 38.01,
+        "distance_to_nearest_building_m": 14.02,
+        "gap_geodesic_length_m": 146.41,
+        "heading_seed_true_north_deg": [
+          111.832,
+          291.832
+        ],
+        "heading_status": "seed_only_confirm_along_actual_passage_after_fetch_and_photo_review",
+        "actual_camera_verified": false,
+        "request_ll": [
+          30.25026,
+          59.92148
+        ]
+      }
+    }
+  ]
+}

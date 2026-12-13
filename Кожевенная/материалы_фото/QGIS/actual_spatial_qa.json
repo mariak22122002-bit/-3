@@ -1,0 +1,300 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-13T00:18:34.065451+00:00",
+  "project_dir": "/Users/mariak/Documents/ChatGPT/НИР/output/kozhevennaya_revision/gallery/staging/Кожевенная",
+  "visual_maps_reviewed": true,
+  "dataset_id": "kozhevennaya_v2_46f43aca64a3e82a",
+  "source_point_count": 22,
+  "active_cameras": 31,
+  "active_frames": 62,
+  "active_pairs": 31,
+  "active_single_frames": 0,
+  "confirmed_pairs": 24,
+  "pending_pairs": 7,
+  "rejected_pairs": 0,
+  "confirmed_single_frames": 0,
+  "pending_single_frames": 0,
+  "confirmed_points": 24,
+  "pending_points": 7,
+  "selected_frames": 48,
+  "excluded_point_ids": [
+    "K22"
+  ],
+  "unavailable_point_ids": [],
+  "all_photo_sha256_verified": true,
+  "structural_checks_passed": true,
+  "all_source_coordinates_preserved": true,
+  "all_actual_camera_coordinates_and_azimuths_preserved": true,
+  "layer_feature_counts": {
+    "territories": 4,
+    "buildings": 713,
+    "photo_frames": 62,
+    "proposed_cameras": 31,
+    "photo_directions": 62,
+    "coastlines": 0,
+    "visibility_100m": 62,
+    "roads": 2179,
+    "original_points": 22,
+    "camera_shifts": 21,
+    "green": 440,
+    "water": 1
+  },
+  "spatial_layer_count": 12,
+  "qgis_project_reopened": true,
+  "sqlite_integrity_check": "ok",
+  "foreign_key_check": [],
+  "relative_project_data_sources": true,
+  "relative_photo_links_resolve": true,
+  "source_and_shift_layers_hidden": true,
+  "boundary_comparison": {
+    "16": {
+      "area_m2": 72835.43165826797,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    },
+    "17": {
+      "area_m2": 105220.68352907896,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    },
+    "18": {
+      "area_m2": 16619.461840450764,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    },
+    "15": {
+      "area_m2": 3319.9096909463406,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    }
+  },
+  "boundaries_unchanged": true,
+  "camera_boundary_warnings": [],
+  "valid_sector_count": 60,
+  "invalid_sector_count": 2,
+  "invalid_sectors": [
+    {
+      "frame_id": "K17_R1_1",
+      "point_id": "K17",
+      "reason": "camera_inside_building"
+    },
+    {
+      "frame_id": "K17_R1_2",
+      "point_id": "K17",
+      "reason": "camera_inside_building"
+    }
+  ],
+  "all_source_positions_have_photo_sets": true,
+  "all_source_positions_have_photo_pairs": true,
+  "explicit_single_frame_points": [],
+  "all_model_sectors_available": false,
+  "complete_visibility_model_without_warnings": false,
+  "maximum_vertex_geodesic_radius_m": 100.00000000508983,
+  "maximum_building_overlap_m2": 6.270204903557897e-05,
+  "model_hfov_degrees": 90,
+  "model_cap_m": 100,
+  "model_limitation": "Условная 2D-модель по контурам зданий; реальная глубина фотографий, деревья и высоты не измерены.",
+  "maps": {
+    "Карта_Кожевенной.png": {
+      "detail": false,
+      "camera_labels": [
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K07",
+        "K08",
+        "K09",
+        "K10",
+        "K11",
+        "K12",
+        "K13",
+        "K14",
+        "K15",
+        "K16",
+        "K17",
+        "K18",
+        "K19",
+        "K20",
+        "K21",
+        "K23",
+        "K24",
+        "K25",
+        "K26",
+        "K27",
+        "K28",
+        "K29",
+        "K30",
+        "K31",
+        "K32"
+      ],
+      "editable_text_nodes": 44,
+      "distinct_frame_direction_symbols": 62,
+      "direction_group_elements": 62,
+      "label_collision_count": 0
+    },
+    "Кожевенная_границы_пространств.png": {
+      "map_kind": "territories",
+      "site_labels": [
+        {
+          "site_id": 16,
+          "type": "Парк",
+          "label": "Парк · 16"
+        },
+        {
+          "site_id": 17,
+          "type": "Набережная",
+          "label": "Набережная · 17"
+        },
+        {
+          "site_id": 18,
+          "type": "Двор",
+          "label": "Двор · 18"
+        },
+        {
+          "site_id": 15,
+          "type": "Транзитный узел",
+          "label": "Транзитный узел · 15"
+        }
+      ],
+      "editable_text_nodes": 15,
+      "camera_labels": []
+    },
+    "Кожевенная_пространство_15.png": {
+      "detail": true,
+      "camera_labels": [
+        "K09",
+        "K10",
+        "K11",
+        "K12",
+        "K13"
+      ],
+      "editable_text_nodes": 17,
+      "distinct_frame_direction_symbols": 10,
+      "direction_group_elements": 10,
+      "label_collision_count": 0
+    },
+    "Кожевенная_пространство_16.png": {
+      "detail": true,
+      "camera_labels": [
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K07",
+        "K08"
+      ],
+      "editable_text_nodes": 20,
+      "distinct_frame_direction_symbols": 16,
+      "direction_group_elements": 16,
+      "label_collision_count": 0
+    },
+    "Кожевенная_пространство_17.png": {
+      "detail": true,
+      "camera_labels": [
+        "K14",
+        "K15",
+        "K16",
+        "K17",
+        "K18",
+        "K19",
+        "K20",
+        "K21",
+        "K27",
+        "K28",
+        "K29",
+        "K30",
+        "K31",
+        "K32"
+      ],
+      "editable_text_nodes": 27,
+      "distinct_frame_direction_symbols": 28,
+      "direction_group_elements": 28,
+      "label_collision_count": 0
+    },
+    "Кожевенная_пространство_17_лист_01.png": {
+      "detail": true,
+      "camera_labels": [
+        "K14",
+        "K15",
+        "K16",
+        "K17",
+        "K18",
+        "K19",
+        "K20",
+        "K27",
+        "K28",
+        "K29"
+      ],
+      "editable_text_nodes": 23,
+      "distinct_frame_direction_symbols": 20,
+      "direction_group_elements": 20,
+      "label_collision_count": 0
+    },
+    "Кожевенная_пространство_17_лист_02.png": {
+      "detail": true,
+      "camera_labels": [
+        "K21",
+        "K30",
+        "K31",
+        "K32"
+      ],
+      "editable_text_nodes": 16,
+      "distinct_frame_direction_symbols": 8,
+      "direction_group_elements": 8,
+      "label_collision_count": 0
+    },
+    "Кожевенная_пространство_18.png": {
+      "detail": true,
+      "camera_labels": [
+        "K23",
+        "K24",
+        "K25",
+        "K26"
+      ],
+      "editable_text_nodes": 16,
+      "distinct_frame_direction_symbols": 8,
+      "direction_group_elements": 8,
+      "label_collision_count": 0
+    }
+  },
+  "all_active_camera_ids_on_overview_and_details": true,
+  "all_frame_direction_symbols_present": true,
+  "svg_text_editable": true,
+  "inputs_and_photos_unchanged": true,
+  "manifest_sha256": "d1720a31e9cb61e1ec786a4a3c729f5191bbdf3dbbde31120951748dec5693f7",
+  "context_sha256": "570fdab08f419ec97c3e8d3d22b43a74279c4d67f9b3945dfd4a8859f66cf69f",
+  "summary": "QGIS и12слоёв прочитаны обратно:31камера,62кадра,24подтверждённые пары,7предложенных пар,48выбранных кадров. ИсходнаяK22сохранена справочно как excluded без активных кадров. Все8PNG просмотрены;62направления и60условных секторов соответствуют реестру. УK17два сектора отсутствуют из-за конфликта реальной камеры с исходным OSM-контуром здания; ограничение явно подписано. Все4пользовательские границы сохранены точно, все активные камеры внутри.",
+  "visual_review_note": "Просмотрены обзорная карта, карта границ, четыре карты пространств и два отдельных листа набережной. Все новые позиции читаются, обозначения и подписи помещаются в рамку.",
+  "visually_reviewed_png_sha256": {
+    "Карта_Кожевенной.png": "7718e0e1807f9127246662fc5c5ce9adab5dfcad4e6745f633bf61f86513fe11",
+    "Кожевенная_границы_пространств.png": "5ee54b24ee59d83e0214a5a762bc43dd16e9c1c1d4532223afc944b893de8e34",
+    "Кожевенная_пространство_15.png": "141b5c4549e36333c07b0582395aaf3fa4c77a99aad0fe5d0bc36eb334f368d6",
+    "Кожевенная_пространство_16.png": "64c8ab9d926638087027ae7da55da4a013b7dd96f2d2cd2492195f089ae41f51",
+    "Кожевенная_пространство_17.png": "916d082264c47bca08a914ac87cd47dee6a77b9b16e5cd560ca561c79aaa1050",
+    "Кожевенная_пространство_17_лист_01.png": "6199eb4a6db6d03dd7f3486158c37d5bf1133fb1c99190e9cbc3af5cebdfb853",
+    "Кожевенная_пространство_17_лист_02.png": "ecf281b08f1b9012e82144be1f3e12022adbfeb95756192bdbb856826148bfb8",
+    "Кожевенная_пространство_18.png": "72870dbf4b8828868a42911c6d1c5a5ddae577e439e931d6c4e529ca43844430"
+  },
+  "visual_reviewed_at_utc": "2026-12-13T00:19:30.829311+00:00",
+  "visual_map_checks": {
+    "review_method": "All eight final PNGs opened individually using view_image and visually inspected after final build and readback.",
+    "png_count": 8,
+    "all_camera_labels_legible": true,
+    "all_active_point_ids_present": true,
+    "K22_absent_from_active_maps": true,
+    "K26_revised_directions_visible": true,
+    "all_six_new_waterfront_points_present": true,
+    "all_four_space_types_labelled_on_boundary_only_map": true,
+    "no_red_shift_lines": true,
+    "K17_missing_sector_warning_visible_on_overview_waterfront_and_relevant_detail": true,
+    "no_fabricated_sector_for_K17": true,
+    "all_shown_actual_cameras_inside_user_boundaries": true,
+    "type_only_map_has_no_camera_points_or_direction_symbols": true,
+    "confirmed_vs_pending_statuses_differ": true
+  }
+}

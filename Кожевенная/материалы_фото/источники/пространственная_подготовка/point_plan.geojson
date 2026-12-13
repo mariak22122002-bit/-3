@@ -1,0 +1,817 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K01",
+        "source_fid": 1,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.2592635053598,
+        "original_latitude": 59.93246563917552,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 17.43,
+        "headings": [
+          60.6911,
+          240.6911
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2592635053598,
+          59.93246563917552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K02",
+        "source_fid": 2,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.258376476262807,
+        "original_latitude": 59.933011126579,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 50.717,
+        "headings": [
+          149.2435,
+          329.2435
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.258376476262807,
+          59.933011126579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K03",
+        "source_fid": 3,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.257726821149525,
+        "original_latitude": 59.93371961976857,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 55.296,
+        "headings": [
+          150.0625,
+          330.0625
+        ],
+        "spatial_warnings": [
+          "Ближайшая подходящая нанесённая ось на 8.1 м: подобрать реальную камеру и пересчитать направление у неё."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.257726821149525,
+          59.93371961976857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K04",
+        "source_fid": 4,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.256340057350005,
+        "original_latitude": 59.93454095127488,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 35.813,
+        "headings": [
+          149.8477,
+          329.8477
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.256340057350005,
+          59.93454095127488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K05",
+        "source_fid": 5,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.255440534885448,
+        "original_latitude": 59.93581993069702,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 41.398,
+        "headings": [
+          332.0194,
+          152.0194
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.255440534885448,
+          59.93581993069702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K06",
+        "source_fid": 6,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.25741448696045,
+        "original_latitude": 59.932108245996176,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 35.768,
+        "headings": [
+          240.2133,
+          60.2133
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.25741448696045,
+          59.932108245996176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K07",
+        "source_fid": 7,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.25771432778197,
+        "original_latitude": 59.934678882808925,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 9.112,
+        "headings": [
+          329.8862,
+          149.8862
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.25771432778197,
+          59.934678882808925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K08",
+        "source_fid": 8,
+        "site_id": 16,
+        "function": "Парк",
+        "space": "Сад «Василеостровец»",
+        "original_longitude": 30.256989712463298,
+        "original_latitude": 59.93461618672844,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 47.788,
+        "headings": [
+          207.0829,
+          27.0829
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.256989712463298,
+          59.93461618672844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K09",
+        "source_fid": 9,
+        "site_id": 15,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции «Горный институт»",
+        "original_longitude": 30.260950109980854,
+        "original_latitude": 59.932465639175525,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 10.088,
+        "headings": [
+          153.4018,
+          333.4018
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.260950109980854,
+          59.932465639175525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K10",
+        "source_fid": 10,
+        "site_id": 15,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции «Горный институт»",
+        "original_longitude": 30.261081290340268,
+        "original_latitude": 59.93223835010083,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 13.784,
+        "headings": [
+          330.8997,
+          150.8997
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.261081290340268,
+          59.93223835010083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K11",
+        "source_fid": 11,
+        "site_id": 15,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции «Горный институт»",
+        "original_longitude": 30.26178091892381,
+        "original_latitude": 59.93264590181325,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 7.538,
+        "headings": [
+          340.8914,
+          160.8914
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.26178091892381,
+          59.93264590181325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K12",
+        "source_fid": 12,
+        "site_id": 15,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции «Горный институт»",
+        "original_longitude": 30.26143110463204,
+        "original_latitude": 59.93236061614212,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 8.397,
+        "headings": [
+          205.2346,
+          25.2346
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.26143110463204,
+          59.93236061614212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K13",
+        "source_fid": 13,
+        "site_id": 15,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции «Горный институт»",
+        "original_longitude": 30.261374884478002,
+        "original_latitude": 59.93251736681561,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 16.789,
+        "headings": [
+          203.5397,
+          23.5397
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.261374884478002,
+          59.93251736681561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K14",
+        "source_fid": 14,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.239986239209667,
+        "original_latitude": 59.92481689528598,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 32.205,
+        "headings": [
+          50.7266,
+          230.7266
+        ],
+        "spatial_warnings": [
+          "OSM-ось служебного/уличного проезда; пешеходную позицию и направление подтвердить по фото."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.239986239209667,
+          59.92481689528598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K15",
+        "source_fid": 15,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.239236637155873,
+        "original_latitude": 59.924515863233864,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 5.684,
+        "headings": [
+          127.4258,
+          307.4258
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.239236637155873,
+          59.924515863233864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K16",
+        "source_fid": 16,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.240411013706822,
+        "original_latitude": 59.92395455656815,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 14.412,
+        "headings": [
+          130.1128,
+          310.1128
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.240411013706822,
+          59.92395455656815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K17",
+        "source_fid": 17,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.24136675632541,
+        "original_latitude": 59.92354376185321,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 12.525,
+        "headings": [
+          130.1137,
+          310.1137
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.24136675632541,
+          59.92354376185321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K18",
+        "source_fid": 18,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.242741026757376,
+        "original_latitude": 59.92309219536286,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 15.266,
+        "headings": [
+          120.0886,
+          300.0886
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.242741026757376,
+          59.92309219536286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K19",
+        "source_fid": 19,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.24294092063839,
+        "original_latitude": 59.923863617719896,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 49.098,
+        "headings": [
+          37.9217,
+          217.9217
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.24294092063839,
+          59.923863617719896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K20",
+        "source_fid": 20,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.24567696813475,
+        "original_latitude": 59.92247128137059,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 13.426,
+        "headings": [
+          109.7203,
+          289.7203
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.24567696813475,
+          59.92247128137059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K21",
+        "source_fid": 21,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.248388028895977,
+        "original_latitude": 59.92188798790993,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 13.249,
+        "headings": [
+          114.1855,
+          294.1855
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.248388028895977,
+          59.92188798790993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K22",
+        "source_fid": 22,
+        "site_id": 17,
+        "function": "Набережная",
+        "space": "Набережная и общественные пространства Кожевенной",
+        "original_longitude": 30.250586861587127,
+        "original_latitude": 59.92139876610716,
+        "inside_source_boundary": true,
+        "source": "user_point_layer",
+        "source_boundary_distance_m": 11.234,
+        "headings": [
+          113.6279,
+          293.6279
+        ],
+        "spatial_warnings": [],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.250586861587127,
+          59.92139876610716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K23",
+        "source_fid": null,
+        "site_id": 18,
+        "function": "Двор",
+        "space": "Жилой двор Кожевенная линия, 25 / Косая линия, 24",
+        "position_name": "Западный вход и поворот внутреннего прохода",
+        "original_longitude": 30.2529625,
+        "original_latitude": 59.9224904,
+        "inside_source_boundary": true,
+        "source": "assistant_added_courtyard_candidate",
+        "source_boundary_distance_m": 24.24,
+        "known_panorama_id": null,
+        "known_panorama_date": null,
+        "visual_heading_seed": null,
+        "requires_source_camera_matching": true,
+        "headings": [
+          53.8611,
+          233.8611
+        ],
+        "spatial_warnings": [
+          "OSM-ось служебного/уличного проезда; пешеходную позицию и направление подтвердить по фото.",
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2529625,
+          59.9224904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K24",
+        "source_fid": null,
+        "site_id": 18,
+        "function": "Двор",
+        "space": "Жилой двор Кожевенная линия, 25 / Косая линия, 24",
+        "position_name": "Северный проход у хозяйственного корпуса",
+        "original_longitude": 30.2536134,
+        "original_latitude": 59.92258626,
+        "inside_source_boundary": true,
+        "source": "assistant_added_courtyard_candidate",
+        "source_boundary_distance_m": 29.695,
+        "known_panorama_id": "1254211656_626534239_23_1692967689",
+        "known_panorama_date": "2023-08",
+        "visual_heading_seed": [
+          99.67,
+          279.67
+        ],
+        "requires_source_camera_matching": false,
+        "headings": [
+          114.6539,
+          294.6539
+        ],
+        "spatial_warnings": [
+          "OSM-ось служебного/уличного проезда; пешеходную позицию и направление подтвердить по фото.",
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2536134,
+          59.92258626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K25",
+        "source_fid": null,
+        "site_id": 18,
+        "function": "Двор",
+        "space": "Жилой двор Кожевенная линия, 25 / Косая линия, 24",
+        "position_name": "Пешеходная дорожка у детской площадки",
+        "original_longitude": 30.25396492,
+        "original_latitude": 59.92231526,
+        "inside_source_boundary": true,
+        "source": "assistant_added_courtyard_candidate",
+        "source_boundary_distance_m": 45.242,
+        "known_panorama_id": "1254213753_626537459_23_1692965770",
+        "known_panorama_date": "2023-08",
+        "visual_heading_seed": [
+          24.4,
+          204.4
+        ],
+        "requires_source_camera_matching": false,
+        "headings": [
+          25.0535,
+          205.0535
+        ],
+        "spatial_warnings": [
+          "Рядом пересечение проходов: выбрать соответствующий вид по фактической панораме."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.25396492,
+          59.92231526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "K26",
+        "source_fid": null,
+        "site_id": 18,
+        "function": "Двор",
+        "space": "Жилой двор Кожевенная линия, 25 / Косая линия, 24",
+        "position_name": "Восточный конец жилого фасада, подход к площадке",
+        "original_longitude": 30.25475,
+        "original_latitude": 59.921965,
+        "inside_source_boundary": true,
+        "source": "assistant_added_courtyard_candidate",
+        "source_boundary_distance_m": 27.799,
+        "known_panorama_id": null,
+        "known_panorama_date": null,
+        "visual_heading_seed": null,
+        "requires_source_camera_matching": true,
+        "headings": [
+          114.4624,
+          294.4624
+        ],
+        "spatial_warnings": [
+          "OSM-ось служебного/уличного проезда; пешеходную позицию и направление подтвердить по фото."
+        ],
+        "building_footprint_contains_source_point": [],
+        "heading_status": "geometry_seed_requires_panorama_visual_QA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.25475,
+          59.921965
+        ]
+      }
+    }
+  ]
+}

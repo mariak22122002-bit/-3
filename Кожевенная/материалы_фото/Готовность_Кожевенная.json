@@ -1,0 +1,18 @@
+{
+  "dataset_id": "kozhevennaya_v2_46f43aca64a3e82a",
+  "confirmed_pairs": 24,
+  "new_waterfront_points": [
+    "K27",
+    "K28",
+    "K29",
+    "K30",
+    "K31",
+    "K32"
+  ],
+  "pending_pairs": 7,
+  "frames": 62,
+  "selected_frames": 48,
+  "valid_visibility_sectors": 60,
+  "ready_for_review": true,
+  "current_gallery": "Кожевенная_фото_для_одобрения.html"
+}
