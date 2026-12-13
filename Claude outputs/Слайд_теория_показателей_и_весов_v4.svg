@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0.0" y="0.0" width="1920.0" height="1080.0" rx="0.0" fill="#ffffff"/>
+<text x="120.0" y="79.4" font-family="Inter, sans-serif" font-size="36" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Теоретическая основа показателей и весов</text>
+<text x="349.5" y="146.5" font-family="Inter, sans-serif" font-size="24" font-weight="700" font-style="italic" text-anchor="middle" fill="#000000">Показатель</text>
+<text x="547.0" y="146.5" font-family="Inter, sans-serif" font-size="24" font-weight="700" font-style="italic" text-anchor="middle" fill="#000000">Вес</text>
+<text x="997.0" y="146.5" font-family="Inter, sans-serif" font-size="24" font-weight="700" font-style="italic" text-anchor="middle" fill="#000000">Почему этот показатель и этот вес</text>
+<text x="1602.0" y="146.5" font-family="Inter, sans-serif" font-size="24" font-weight="700" font-style="italic" text-anchor="middle" fill="#000000">Источники</text>
+<g id="Нагрузка">
+<rect x="207.0" y="170.0" width="285.0" height="66.0" rx="33.0" fill="#b2f2e5"/>
+<rect x="504.0" y="170.0" width="86.0" height="66.0" rx="33.0" fill="#b2f2e5"/>
+<rect x="602.0" y="170.0" width="790.0" height="66.0" rx="33.0" fill="#b2f2e5"/>
+<rect x="1404.0" y="170.0" width="396.0" height="66.0" rx="33.0" fill="#b2f2e5"/>
+<text x="349.5" y="211.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">L4 · Контуры застройки</text>
+<circle cx="547.0" cy="203.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="210.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×2</text>
+<text x="622.0" y="199.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Резкие края и контраст сильнее всего вызывают ощущение сложности сцены:</text>
+<text x="622.0" y="222.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">мера по краям — одна из лучших в сравнении с оценками 450+ человек</text>
+<text x="1424.0" y="199.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Mehrabian, Russell, 1974;</text>
+<text x="1424.0" y="222.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Florio и др., 2024</text>
+<rect x="207.0" y="244.0" width="285.0" height="66.0" rx="33.0" fill="#ffdab3"/>
+<rect x="504.0" y="244.0" width="86.0" height="66.0" rx="33.0" fill="#ffdab3"/>
+<rect x="602.0" y="244.0" width="790.0" height="66.0" rx="33.0" fill="#ffdab3"/>
+<rect x="1404.0" y="244.0" width="396.0" height="66.0" rx="33.0" fill="#ffdab3"/>
+<text x="349.5" y="285.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">L1 · Разнообразие</text>
+<circle cx="547.0" cy="277.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="284.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×1</text>
+<text x="622.0" y="273.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Сложность как количество информации: чем больше разных элементов, тем</text>
+<text x="622.0" y="296.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">выше нагрузка. Теория есть, прямых проверок такой меры на людях мало</text>
+<text x="1424.0" y="273.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Shannon, 1948; Berlyne, 1971;</text>
+<text x="1424.0" y="296.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Liu и др., 2022</text>
+<rect x="207.0" y="318.0" width="285.0" height="66.0" rx="33.0" fill="#ffd9d9"/>
+<rect x="504.0" y="318.0" width="86.0" height="66.0" rx="33.0" fill="#ffd9d9"/>
+<rect x="602.0" y="318.0" width="790.0" height="66.0" rx="33.0" fill="#ffd9d9"/>
+<rect x="1404.0" y="318.0" width="396.0" height="66.0" rx="33.0" fill="#ffd9d9"/>
+<text x="349.5" y="359.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">L3 · Вывески и текст</text>
+<circle cx="547.0" cy="351.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="358.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×1</text>
+<text x="622.0" y="347.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Вывески требуют внимания: возбуждение растёт со сложностью вывесок,</text>
+<text x="622.0" y="370.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">избыток стимулов — перегрузка. Сама мера проверена мало</text>
+<text x="1424.0" y="347.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Milgram, 1970; Nasar, 1987;</text>
+<text x="1424.0" y="370.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Bakar и др., 2019</text>
+<rect x="118.0" y="170.0" width="73.0" height="214.0" rx="36.5" fill="#caffb3"/>
+<text x="0" y="0" transform="translate(162.5 277.0) rotate(-90)" font-family="Inter, sans-serif" font-size="21" font-weight="700" font-style="italic" text-anchor="middle" fill="#000000">Нагрузка</text>
+</g>
+<g id="Благоприятность">
+<rect x="207.0" y="404.0" width="285.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="504.0" y="404.0" width="86.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="602.0" y="404.0" width="790.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="1404.0" y="404.0" width="396.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<text x="349.5" y="445.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">C1 · Зелень</text>
+<circle cx="547.0" cy="437.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="444.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×2</text>
+<text x="622.0" y="433.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Природа снимает стресс и восстанавливает внимание; связь зелени со</text>
+<text x="622.0" y="456.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">стрессом показана во многих работах, в том числе по уличным снимкам</text>
+<text x="1424.0" y="433.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Ulrich и др., 1991; Kaplan, Kaplan, 1989;</text>
+<text x="1424.0" y="456.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Han и др., 2022; Huang и др., 2025</text>
+<rect x="207.0" y="478.0" width="285.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="504.0" y="478.0" width="86.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="602.0" y="478.0" width="790.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="1404.0" y="478.0" width="396.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<text x="349.5" y="519.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">W · Вода</text>
+<circle cx="547.0" cy="511.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="518.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×1</text>
+<text x="622.0" y="507.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Сцены с водой оцениваются как более восстанавливающие; работ меньше, чем</text>
+<text x="622.0" y="530.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">по зелени, и место без воды тоже может быть благоприятным</text>
+<text x="1424.0" y="518.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">White и др., 2010; Helbich и др., 2019</text>
+<rect x="207.0" y="552.0" width="285.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="504.0" y="552.0" width="86.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="602.0" y="552.0" width="790.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<rect x="1404.0" y="552.0" width="396.0" height="66.0" rx="33.0" fill="#dbe5ff"/>
+<text x="349.5" y="593.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">C2 · Небо</text>
+<circle cx="547.0" cy="585.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="592.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×1</text>
+<text x="622.0" y="581.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Открытый вид снижает стресс, но небо и кроны в кадре исключают друг друга:</text>
+<text x="622.0" y="604.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">при весе 2 аллея теряла за небо почти всё, что получала за зелень</text>
+<text x="1424.0" y="592.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Han и др., 2022; Xu и др., 2023</text>
+<rect x="207.0" y="626.0" width="285.0" height="66.0" rx="33.0" fill="#e8e8e8"/>
+<rect x="504.0" y="626.0" width="86.0" height="66.0" rx="33.0" fill="#e8e8e8"/>
+<rect x="602.0" y="626.0" width="790.0" height="66.0" rx="33.0" fill="#e8e8e8"/>
+<rect x="1404.0" y="626.0" width="396.0" height="66.0" rx="33.0" fill="#e8e8e8"/>
+<text x="349.5" y="667.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">D1 · Гомогенность</text>
+<circle cx="547.0" cy="659.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="666.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×1</text>
+<text x="622.0" y="655.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Гомогенные поля не дают взгляду точек фиксации (их ищет детектор углов);</text>
+<text x="622.0" y="678.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">глухие стены связаны с бóльшим стрессом. Мера на людях не проверялась</text>
+<text x="1424.0" y="655.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Филин, 1997; Shi, Tomasi, 1994;</text>
+<text x="1424.0" y="678.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Gehl и др., 2006; Han и др., 2022</text>
+<rect x="118.0" y="404.0" width="73.0" height="288.0" rx="36.5" fill="#b3ccff"/>
+<text x="0" y="0" transform="translate(162.5 548.0) rotate(-90)" font-family="Inter, sans-serif" font-size="21" font-weight="700" font-style="italic" text-anchor="middle" fill="#000000">Благоприятность</text>
+</g>
+<g id="Людность">
+<rect x="207.0" y="712.0" width="285.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="504.0" y="712.0" width="86.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="602.0" y="712.0" width="790.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="1404.0" y="712.0" width="396.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<text x="349.5" y="753.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">M · До метро</text>
+<circle cx="547.0" cy="745.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="752.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×2</text>
+<text x="622.0" y="741.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Выход метро — главный источник пешеходного потока; зона влияния станции —</text>
+<text x="622.0" y="764.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">400–800 м пешком</text>
+<text x="1424.0" y="752.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Calthorpe, 1993 (TOD)</text>
+<rect x="207.0" y="786.0" width="285.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="504.0" y="786.0" width="86.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="602.0" y="786.0" width="790.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="1404.0" y="786.0" width="396.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<text x="349.5" y="827.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">S · До остановки</text>
+<circle cx="547.0" cy="819.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="826.5" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×1</text>
+<text x="622.0" y="815.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Остановка тоже приводит поток людей, но меньший, чем метро; подход к ней</text>
+<text x="622.0" y="838.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">нормирован</text>
+<text x="1424.0" y="826.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">СП 42.13330.2016</text>
+<rect x="207.0" y="860.0" width="285.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="504.0" y="860.0" width="86.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="602.0" y="860.0" width="790.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<rect x="1404.0" y="860.0" width="396.0" height="66.0" rx="33.0" fill="#fadcef"/>
+<text x="349.5" y="901.0" font-family="Inter, sans-serif" font-size="20.5" font-weight="700" text-anchor="middle" fill="#000000">A · Объекты притяжения</text>
+<circle cx="547.0" cy="893.0" r="26" fill="#ffffff"/>
+<text x="547.0" y="900.5" font-family="Inter, sans-serif" font-size="17.5" font-weight="700" text-anchor="middle" fill="#000000">×0,5</text>
+<text x="622.0" y="889.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">Разнообразие функций притягивает людей, но поток в основном местный; у</text>
+<text x="622.0" y="912.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">метро объекты скапливаются, и их эффект частично уже учтён в M</text>
+<text x="1424.0" y="900.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#333333">Jacobs, 1961; Gehl и др., 2006</text>
+<rect x="118.0" y="712.0" width="73.0" height="214.0" rx="36.5" fill="#f4b8e0"/>
+<text x="0" y="0" transform="translate(162.5 819.0) rotate(-90)" font-family="Inter, sans-serif" font-size="21" font-weight="700" font-style="italic" text-anchor="middle" fill="#000000">Людность</text>
+</g>
+<text x="120.0" y="972.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Принцип весов: ×2 — связь с восприятием показана во многих работах; ×1 — теория есть, прямых проверок мало; ×0,5 — мало данных или показатель повторяет другие.</text>
+<text x="120.0" y="1000.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Шкала 2 / 1 / 0,5 — экспертная. Проверка: при равных весах тип меняется у 8 из 66 фото (12 %), все у границы осей; вывод по людности пространств от весов не зависит.</text>
+<text x="120.0" y="1028.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">L2 (число объектов) убран из нагрузки: почти у всех фото ниже нормы, считает в основном столбы и повторяет L1 и L4; без него тип меняется у 1 фото из 66.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4OTI3ZTgwZS1lYjI3LTQwNDEtYWMzMi1hMjI1ZTM2M2UzNzAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEr4hkSfR5sXn2odOpi7+vsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowNDliODQyYS02MTRlLTRiNWYtODI3Yi1iNzYyOTM4MGIwMmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNon7tYhDGr+O900ftbno8rdgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggg59qJya9mR/7Nk0mGuGg1uOFRHLt0R3VuGZ/DalgH6SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFsWCIll2PK+vH6C/fZkiDcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPSS2u5F+j0UTL71EAdogBh2d7Wq7tjGNefjwJMNqdXyZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUWVZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg5MjdlODBlLWViMjctNDA0MS1hYzMyLWEyMjVlMzYzZTM3MC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA3NDRkYmMzLTExODQtNDMwZC04MzQ3LTlhYmRiMzMyNTA2Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCDn2onJr2ZH/s2TSYa4aDW44VEcu3RHdW4Zn8NqWAfpKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJrYUuIobP0a0KBT6bVFdGgA2HeuD6f5nYA7z6twly/aiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4qh0Z+W5KCEMBfKLkfq8a/918Vw/oETrhn+UwPpda/10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCeZXNQP9H5r78Q1YiPSxOUzfKnbpEMJTfdcIjDGYsTeyqcQEUnXZOCrXHPC8w9QIX2NFm8JUFeX56rVeJYOaV8=</c2pa:manifest></metadata></svg>

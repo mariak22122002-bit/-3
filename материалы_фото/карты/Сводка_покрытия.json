@@ -1,0 +1,86 @@
+{
+  "audit": {
+    "manifest_path": "/Users/mariak/Documents/ChatGPT/НИР/output/photo_approved/staging/материалы_фото/photo_manifest.json",
+    "dataset_id": "afe01f330aa605a4",
+    "manifest_sha256": "b7e7b55809b852ca9cb8b6e8d8d0f1f286224776513f245beb3480bdeed17d74",
+    "building_sha256": "3d235c64a7455ed77bc4f287e848b70ef534f8e444c8326f1407af71b995f464",
+    "confirmed_pairs": 33,
+    "pending_pairs": 0,
+    "confirmed_frames": 66,
+    "proposed_total_frames": 66,
+    "computed_frames": 66,
+    "cached_frames": 0,
+    "model": "flat ground, opaque building footprints only; not real photographic depth",
+    "analysis_cap_m": 100.0,
+    "crs": "EPSG:32636",
+    "camera_inside_building_frames": [],
+    "selection_notes": []
+  },
+  "sites": [
+    {
+      "site_id": 1,
+      "space": "Площадь у метро «Приморская»",
+      "pedestrian_network_m": 608.2167332629801,
+      "before_original_uncovered_m": 182.5044365761524,
+      "before_original_covered_fraction": 0.6999351931719358,
+      "confirmed_uncovered_m": 182.5044365761524,
+      "with_proposals_uncovered_m": 182.5044365761524,
+      "confirmed_covered_fraction": 0.6999351931719358,
+      "with_proposals_covered_fraction": 0.6999351931719358,
+      "confirmed_points": 4,
+      "pending_points": 0
+    },
+    {
+      "site_id": 2,
+      "space": "Бульвар на Железноводской улице",
+      "pedestrian_network_m": 3397.479002860938,
+      "before_original_uncovered_m": 362.6051697755308,
+      "before_original_covered_fraction": 0.8932722852826495,
+      "confirmed_uncovered_m": 362.6051697755308,
+      "with_proposals_uncovered_m": 362.6051697755308,
+      "confirmed_covered_fraction": 0.8932722852826495,
+      "with_proposals_covered_fraction": 0.8932722852826495,
+      "confirmed_points": 9,
+      "pending_points": 0
+    },
+    {
+      "site_id": 3,
+      "space": "Сад Декабристов",
+      "pedestrian_network_m": 3702.1636205512173,
+      "before_original_uncovered_m": 365.475111193547,
+      "before_original_covered_fraction": 0.9012806702640735,
+      "confirmed_uncovered_m": 365.475111193547,
+      "with_proposals_uncovered_m": 365.475111193547,
+      "confirmed_covered_fraction": 0.9012806702640735,
+      "with_proposals_covered_fraction": 0.9012806702640735,
+      "confirmed_points": 11,
+      "pending_points": 0
+    },
+    {
+      "site_id": 4,
+      "space": "Двор на Железноводской улице",
+      "pedestrian_network_m": 450.11989375788255,
+      "before_original_uncovered_m": 3.2118418762781014,
+      "before_original_covered_fraction": 0.9928644747303577,
+      "confirmed_uncovered_m": 3.2118418762781014,
+      "with_proposals_uncovered_m": 3.2118418762781014,
+      "confirmed_covered_fraction": 0.9928644747303577,
+      "with_proposals_covered_fraction": 0.9928644747303577,
+      "confirmed_points": 5,
+      "pending_points": 0
+    },
+    {
+      "site_id": 5,
+      "space": "Новосмоленская набережная",
+      "pedestrian_network_m": 5891.0368396446365,
+      "before_original_uncovered_m": 3111.4043060907356,
+      "before_original_covered_fraction": 0.4718409694619353,
+      "confirmed_uncovered_m": 3111.4043060907356,
+      "with_proposals_uncovered_m": 3111.4043060907356,
+      "confirmed_covered_fraction": 0.4718409694619353,
+      "with_proposals_covered_fraction": 0.4718409694619353,
+      "confirmed_points": 4,
+      "pending_points": 0
+    }
+  ]
+}

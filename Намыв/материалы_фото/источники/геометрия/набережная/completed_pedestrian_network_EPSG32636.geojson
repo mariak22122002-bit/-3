@@ -1,0 +1,272 @@
+{
+  "type": "FeatureCollection",
+  "name": "completed_pedestrian_network_EPSG32636",
+  "coordinate_reference_system": "EPSG:32636",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1419130434,
+        "highway": "footway",
+        "surface": "asphalt",
+        "foot": "designated",
+        "segment_id": "1419130434_core",
+        "role": "upper_longitudinal",
+        "eligible_completed_network": true,
+        "length_m": 499.273,
+        "node_count": 14,
+        "completion_evidence": "mapped_paved_footway_in_or_along_mapped_park",
+        "photo_verification": "pending_root_photo_comparison"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            343363.351879206,
+            6646996.475263708
+          ],
+          [
+            343341.4417777321,
+            6647010.181569555
+          ],
+          [
+            343303.52969041583,
+            6647036.3629648555
+          ],
+          [
+            343271.91514940886,
+            6647062.57883367
+          ],
+          [
+            343220.16819259606,
+            6647109.417763982
+          ],
+          [
+            343217.60242842895,
+            6647111.990736672
+          ],
+          [
+            343181.8440226632,
+            6647147.871878169
+          ],
+          [
+            343133.2120419435,
+            6647196.720826559
+          ],
+          [
+            343118.0622267568,
+            6647215.270722115
+          ],
+          [
+            343082.80473378435,
+            6647258.4238126585
+          ],
+          [
+            343080.7088461822,
+            6647260.9880958125
+          ],
+          [
+            343064.62938810466,
+            6647283.7255272595
+          ],
+          [
+            343039.650698827,
+            6647319.061381368
+          ],
+          [
+            343018.844588988,
+            6647352.235514218
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1420724633,
+        "highway": "footway",
+        "surface": "paving_stones",
+        "segment_id": "1420724633_core",
+        "role": "lower_longitudinal",
+        "eligible_completed_network": true,
+        "length_m": 344.894,
+        "node_count": 19,
+        "completion_evidence": "mapped_paved_footway_in_or_along_mapped_park",
+        "photo_verification": "pending_root_photo_comparison"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            343217.60242842895,
+            6647111.990736672
+          ],
+          [
+            343199.69694440975,
+            6647111.635174939
+          ],
+          [
+            343188.55115712935,
+            6647110.613850609
+          ],
+          [
+            343183.6397762182,
+            6647111.714193792
+          ],
+          [
+            343162.61164176464,
+            6647127.580779167
+          ],
+          [
+            343131.86657938454,
+            6647150.772846847
+          ],
+          [
+            343127.82413348433,
+            6647154.545855032
+          ],
+          [
+            343124.0335931886,
+            6647160.694287188
+          ],
+          [
+            343115.84664578584,
+            6647180.0748570515
+          ],
+          [
+            343108.4995991953,
+            6647208.562841849
+          ],
+          [
+            343068.2811438256,
+            6647229.894126374
+          ],
+          [
+            343062.8926828692,
+            6647233.72435808
+          ],
+          [
+            343059.1587329138,
+            6647237.774255066
+          ],
+          [
+            343027.84890516056,
+            6647291.642778765
+          ],
+          [
+            343021.1165993039,
+            6647303.22369081
+          ],
+          [
+            343019.0058428291,
+            6647310.047969099
+          ],
+          [
+            343018.39763287315,
+            6647327.612851105
+          ],
+          [
+            343018.5094871973,
+            6647340.7874781145
+          ],
+          [
+            343018.844588988,
+            6647352.235514218
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1420724632,
+        "highway": "footway",
+        "segment_id": "1420724632_core",
+        "role": "cross_connection",
+        "eligible_completed_network": true,
+        "length_m": 11.681,
+        "node_count": 2,
+        "completion_evidence": "mapped_paved_footway_in_or_along_mapped_park",
+        "photo_verification": "pending_root_photo_comparison"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            343108.4995991953,
+            6647208.562841849
+          ],
+          [
+            343118.0622267568,
+            6647215.270722115
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1540847449,
+        "highway": "footway",
+        "segment_id": "1540847449_core",
+        "role": "cross_connection",
+        "eligible_completed_network": true,
+        "length_m": 27.957,
+        "node_count": 2,
+        "completion_evidence": "mapped_paved_footway_in_or_along_mapped_park",
+        "photo_verification": "pending_root_photo_comparison"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            343162.61164176464,
+            6647127.580779167
+          ],
+          [
+            343181.8440226632,
+            6647147.871878169
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1540847450,
+        "highway": "footway",
+        "segment_id": "1540847450_core",
+        "role": "cross_connection",
+        "eligible_completed_network": true,
+        "length_m": 37.623,
+        "node_count": 2,
+        "completion_evidence": "mapped_paved_footway_in_or_along_mapped_park",
+        "photo_verification": "pending_root_photo_comparison"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            343027.84890516056,
+            6647291.642778765
+          ],
+          [
+            343064.62938810466,
+            6647283.7255272595
+          ]
+        ]
+      }
+    }
+  ],
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32636"
+    }
+  }
+}

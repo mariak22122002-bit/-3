@@ -1,0 +1,238 @@
+{
+  "type": "FeatureCollection",
+  "name": "selected_boundary14_REFERENCEWEST",
+  "coordinate_reference_system": "EPSG:32636",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": 14,
+        "boundary_id": "boulevard_reference_west_analytical",
+        "variant": "reference_west",
+        "status": "working_analytical_boundary_for_user_corrected_west_camera_line",
+        "name": "Бульвар Головнина — западный основной проход, А.Грина — В.Конецкого",
+        "extent_south_lat": 59.932774,
+        "outer_sidewalk_margin_m": 2,
+        "building_footprint_guard_m": 0.5,
+        "source_west_osm_id": 1436535235,
+        "source_east_osm_id": 1179871596,
+        "includes_carriageways_as_context": true,
+        "camera_policy": "Only verified pedestrian or shared walking-cycleway camera positions; vehicle panoramas excluded",
+        "boundary_precision": "working analytical space; east limit follows road axis; not official land-use, cadastral, curb, or complete survey boundary",
+        "source_files": "vasileostrovsky_roads.geojson; local supplied OSM data; snapshot date unverified",
+        "selected_extent": "Александра Грина — улица Конецкого",
+        "camera_selection": "continuous west main route only; 8 cameras",
+        "east_limit": "OSM east carriageway centerline way1333737613; analytical cut, not curb or cadastral line",
+        "east_carriageway_axis_osm_id": 1333737613,
+        "east_facade_sidewalk_excluded": true,
+        "includes_west_carriageway_and_median_as_context": true,
+        "reason": "User-provided exact photo references identified the continuous WEST main route; eastern facade line and northern side branches excluded from photo selection."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              343727.53387814795,
+              6647555.744482411
+            ],
+            [
+              343761.2433983027,
+              6647571.80165687
+            ],
+            [
+              343761.44111448096,
+              6647571.923510937
+            ],
+            [
+              343762.20088718657,
+              6647570.042436897
+            ],
+            [
+              343772.67821685394,
+              6647539.271719244
+            ],
+            [
+              343780.3879227198,
+              6647514.2375862375
+            ],
+            [
+              343782.46627010225,
+              6647507.1475824285
+            ],
+            [
+              343786.9940287218,
+              6647491.022958178
+            ],
+            [
+              343792.4441106122,
+              6647466.9317579325
+            ],
+            [
+              343797.8672919924,
+              6647440.74551977
+            ],
+            [
+              343811.03840480687,
+              6647364.592395437
+            ],
+            [
+              343815.1469200895,
+              6647329.664459522
+            ],
+            [
+              343817.55871782976,
+              6647284.639489225
+            ],
+            [
+              343817.22903951106,
+              6647222.5371693615
+            ],
+            [
+              343817.2026586452,
+              6647222.226142919
+            ],
+            [
+              343780.28914926865,
+              6647223.785903789
+            ],
+            [
+              343772.9559926565,
+              6647224.413825765
+            ],
+            [
+              343770.76130257954,
+              6647292.498923377
+            ],
+            [
+              343770.4222696798,
+              6647295.244360365
+            ],
+            [
+              343764.84993177,
+              6647340.265881617
+            ],
+            [
+              343757.195770834,
+              6647387.670409907
+            ],
+            [
+              343754.66251691966,
+              6647404.299147436
+            ],
+            [
+              343747.1950198016,
+              6647439.667985318
+            ],
+            [
+              343729.69910459995,
+              6647493.478933327
+            ],
+            [
+              343724.2263876678,
+              6647509.48469517
+            ],
+            [
+              343720.7121161479,
+              6647519.765188885
+            ],
+            [
+              343721.0921776497,
+              6647519.927666625
+            ],
+            [
+              343721.13634582865,
+              6647519.949173339
+            ],
+            [
+              343721.17819029174,
+              6647519.974910626
+            ],
+            [
+              343721.2173070945,
+              6647520.004630023
+            ],
+            [
+              343721.2533186247,
+              6647520.038044638
+            ],
+            [
+              343721.28587724594,
+              6647520.074831905
+            ],
+            [
+              343721.31466865493,
+              6647520.114636699
+            ],
+            [
+              343721.3394149144,
+              6647520.157074764
+            ],
+            [
+              343721.359877137,
+              6647520.201736429
+            ],
+            [
+              343721.37585779163,
+              6647520.248190552
+            ],
+            [
+              343721.38720260974,
+              6647520.295988691
+            ],
+            [
+              343721.39380207425,
+              6647520.344669426
+            ],
+            [
+              343721.3955924774,
+              6647520.393762819
+            ],
+            [
+              343721.39255653543,
+              6647520.442794951
+            ],
+            [
+              343721.38472355646,
+              6647520.491292489
+            ],
+            [
+              343721.3721691549,
+              6647520.538787265
+            ],
+            [
+              343721.3550145248,
+              6647520.58482079
+            ],
+            [
+              343716.84122673667,
+              6647531.088916727
+            ],
+            [
+              343714.35415964446,
+              6647538.364472261
+            ],
+            [
+              343715.3885886036,
+              6647561.3026277805
+            ],
+            [
+              343719.25354803057,
+              6647552.399397631
+            ],
+            [
+              343727.53387814795,
+              6647555.744482411
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32636"
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "type": "FeatureCollection",
+  "name": "selected_boundary14_REFERENCEWEST",
+  "coordinate_reference_system": "EPSG:4326",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": 14,
+        "boundary_id": "boulevard_reference_west_analytical",
+        "variant": "reference_west",
+        "status": "working_analytical_boundary_for_user_corrected_west_camera_line",
+        "name": "Бульвар Головнина — западный основной проход, А.Грина — В.Конецкого",
+        "extent_south_lat": 59.932774,
+        "outer_sidewalk_margin_m": 2,
+        "building_footprint_guard_m": 0.5,
+        "source_west_osm_id": 1436535235,
+        "source_east_osm_id": 1179871596,
+        "includes_carriageways_as_context": true,
+        "camera_policy": "Only verified pedestrian or shared walking-cycleway camera positions; vehicle panoramas excluded",
+        "boundary_precision": "working analytical space; east limit follows road axis; not official land-use, cadastral, curb, or complete survey boundary",
+        "source_files": "vasileostrovsky_roads.geojson; local supplied OSM data; snapshot date unverified",
+        "selected_extent": "Александра Грина — улица Конецкого",
+        "camera_selection": "continuous west main route only; 8 cameras",
+        "east_limit": "OSM east carriageway centerline way1333737613; analytical cut, not curb or cadastral line",
+        "east_carriageway_axis_osm_id": 1333737613,
+        "east_facade_sidewalk_excluded": true,
+        "includes_west_carriageway_and_median_as_context": true,
+        "reason": "User-provided exact photo references identified the continuous WEST main route; eastern facade line and northern side branches excluded from photo selection."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.203166322404392,
+              59.93573122238885
+            ],
+            [
+              30.203756658313264,
+              59.93588801483562
+            ],
+            [
+              30.203760099914835,
+              59.935889182660404
+            ],
+            [
+              30.203775099999998,
+              59.935872599999975
+            ],
+            [
+              30.2039856,
+              59.93560060000001
+            ],
+            [
+              30.2041423,
+              59.935379
+            ],
+            [
+              30.204184799999997,
+              59.935316199999974
+            ],
+            [
+              30.2042779,
+              59.9351733
+            ],
+            [
+              30.2043935,
+              59.93495930000001
+            ],
+            [
+              30.2045102,
+              59.9347265
+            ],
+            [
+              30.2048031,
+              59.93404849999999
+            ],
+            [
+              30.204902900000004,
+              59.93373679999997
+            ],
+            [
+              30.204980000000003,
+              59.933333899999994
+            ],
+            [
+              30.205021,
+              59.93277679999999
+            ],
+            [
+              30.205020763397066,
+              59.93277400051036
+            ],
+            [
+              30.20435991410438,
+              59.93277399999999
+            ],
+            [
+              30.20422839102414,
+              59.9327768521066
+            ],
+            [
+              30.204137745816183,
+              59.933386652399136
+            ],
+            [
+              30.204129613268734,
+              59.93341114677868
+            ],
+            [
+              30.203996022461304,
+              59.933812817189946
+            ],
+            [
+              30.203823422820623,
+              59.93423507057476
+            ],
+            [
+              30.203765587741106,
+              59.93438324763967
+            ],
+            [
+              30.203605410993447,
+              59.93469762746812
+            ],
+            [
+              30.203252069193088,
+              59.935173605459596
+            ],
+            [
+              30.20314216624768,
+              59.935315080341866
+            ],
+            [
+              30.203071590362534,
+              59.935405949865746
+            ],
+            [
+              30.20307826009054,
+              59.93540755119438
+            ],
+            [
+              30.203079033217946,
+              59.9354077608295
+            ],
+            [
+              30.203079761618746,
+              59.93540800752599
+            ],
+            [
+              30.203080438261345,
+              59.935408288902245
+            ],
+            [
+              30.203081056613808,
+              59.93540860224211
+            ],
+            [
+              30.203081610706885,
+              59.935408944520695
+            ],
+            [
+              30.203082095191657,
+              59.93540931243389
+            ],
+            [
+              30.20308250539116,
+              59.93540970243002
+            ],
+            [
+              30.203082837345544,
+              59.93541011074427
+            ],
+            [
+              30.2030830878503,
+              59.93541053343504
+            ],
+            [
+              30.203083254487186,
+              59.93541096642186
+            ],
+            [
+              30.203083335647573,
+              59.93541140552488
+            ],
+            [
+              30.20308333054798,
+              59.935411846505275
+            ],
+            [
+              30.20308323923763,
+              59.93541228510604
+            ],
+            [
+              30.203083062597987,
+              59.935412717093136
+            ],
+            [
+              30.20308280233422,
+              59.93541313829644
+            ],
+            [
+              30.203082460958786,
+              59.935413544649826
+            ],
+            [
+              30.202993852191078,
+              59.93550604051223
+            ],
+            [
+              30.202943904750178,
+              59.93557034925976
+            ],
+            [
+              30.2029450578541,
+              59.935776465795925
+            ],
+            [
+              30.20302086171238,
+              59.935698081532834
+            ],
+            [
+              30.203166322404392,
+              59.93573122238885
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "type": "FeatureCollection",
+  "name": "west_only_camera_selection",
+  "coordinate_reference_system": "EPSG:4326",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "T001",
+        "panorama_id": "1253909777_626378593_23_1784296752",
+        "longitude": 30.20300685617314,
+        "latitude": 59.9356824851126,
+        "headings": [
+          155.64,
+          334.05
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": null,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.20300685617314,
+          59.9356824851126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "T003",
+        "panorama_id": "1253910644_626380504_23_1784301745",
+        "longitude": 30.2031522058181,
+        "latitude": 59.935521687917046,
+        "headings": [
+          159.86,
+          339.86
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": null,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2031522058181,
+          59.935521687917046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "T005",
+        "panorama_id": "1253911801_626383821_23_1784296803",
+        "longitude": 30.20334626017668,
+        "latitude": 59.935242653980616,
+        "headings": [
+          158.91,
+          338.91
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": null,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.20334626017668,
+          59.935242653980616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "B02",
+        "panorama_id": "1253914096_626390453_23_1784298483",
+        "longitude": 30.203730919131655,
+        "latitude": 59.93468473011481,
+        "headings": [
+          163.43,
+          343.43
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": null,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.203730919131655,
+          59.93468473011481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "B03",
+        "panorama_id": "1253915497_626395884_23_1784298520",
+        "longitude": 30.20396572238573,
+        "latitude": 59.93422780696939,
+        "headings": [
+          169.518144,
+          349.518144
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": 349.518144,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.20396572238573,
+          59.93422780696939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "B04",
+        "panorama_id": "1253916414_626400916_23_1784298553",
+        "longitude": 30.204119579131635,
+        "latitude": 59.933804534537344,
+        "headings": [
+          171.490966,
+          351.490966
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": 351.490966,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.204119579131635,
+          59.933804534537344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "T006",
+        "panorama_id": "1253917150_626406177_23_1784298589",
+        "longitude": 30.20424295581809,
+        "latitude": 59.93336189077858,
+        "headings": [
+          172.156856,
+          352.156856
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": 172.156856,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.20424295581809,
+          59.93336189077858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "temporary_contact_id": "T007",
+        "panorama_id": "1253917485_626412915_23_1784297706",
+        "longitude": 30.2042990192505,
+        "latitude": 59.93279499219425,
+        "headings": [
+          175.73,
+          355.73
+        ],
+        "inside_reference_west": true,
+        "outside_distance_m": 0.0,
+        "user_exact_reference_heading": null,
+        "camera_role": "continuous_west_main_route",
+        "review_status": "pending",
+        "selected_for_analysis": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2042990192505,
+          59.93279499219425
+        ]
+      }
+    }
+  ]
+}

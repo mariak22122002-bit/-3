@@ -1,0 +1,500 @@
+{
+  "dataset_id": "80309e1780451f8e",
+  "points": [
+    {
+      "point_id": "P01",
+      "function": "Транзитный узел",
+      "site_id": 1,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P01_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P01_original"
+      ]
+    },
+    {
+      "point_id": "P02",
+      "function": "Транзитный узел",
+      "site_id": 1,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P02_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P02_original"
+      ]
+    },
+    {
+      "point_id": "P03",
+      "function": "Транзитный узел",
+      "site_id": 1,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "Та же камера. Взгляд 1 повернут с 90° на 75°, взгляд 2 — с 285° на 300°: близкая плоскость павильона занимает меньше места, проход остаётся в кадре.",
+      "default_pair_id": "P03_R3",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P03_R3"
+      ]
+    },
+    {
+      "point_id": "P04",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P04_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P04_original"
+      ]
+    },
+    {
+      "point_id": "P05",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P05_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P05_original"
+      ]
+    },
+    {
+      "point_id": "P06",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P06_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P06_original"
+      ]
+    },
+    {
+      "point_id": "P07",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P07_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P07_original"
+      ]
+    },
+    {
+      "point_id": "P08",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P08_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P08_original"
+      ]
+    },
+    {
+      "point_id": "P09",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P09_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P09_R1"
+      ]
+    },
+    {
+      "point_id": "P10",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P10_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P10_original"
+      ]
+    },
+    {
+      "point_id": "P11",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P11_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P11_original"
+      ]
+    },
+    {
+      "point_id": "P12",
+      "function": "Двор",
+      "site_id": 4,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P12_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P12_R1"
+      ]
+    },
+    {
+      "point_id": "P13",
+      "function": "Двор",
+      "site_id": 4,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P13_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P13_original"
+      ]
+    },
+    {
+      "point_id": "P14",
+      "function": "Двор",
+      "site_id": 4,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P14_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P14_original"
+      ]
+    },
+    {
+      "point_id": "P15",
+      "function": "Двор",
+      "site_id": 4,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P15_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P15_original"
+      ]
+    },
+    {
+      "point_id": "P16",
+      "function": "Двор",
+      "site_id": 4,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P16_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P16_original"
+      ]
+    },
+    {
+      "point_id": "P17",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P17_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P17_original"
+      ]
+    },
+    {
+      "point_id": "P18",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P18_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P18_original"
+      ]
+    },
+    {
+      "point_id": "P19",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P19_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P19_original"
+      ]
+    },
+    {
+      "point_id": "P20",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P20_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P20_original"
+      ]
+    },
+    {
+      "point_id": "P21",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P21_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P21_original"
+      ]
+    },
+    {
+      "point_id": "P22",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P22_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P22_original"
+      ]
+    },
+    {
+      "point_id": "P23",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P23_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P23_R1"
+      ]
+    },
+    {
+      "point_id": "P24",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P24_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P24_original"
+      ]
+    },
+    {
+      "point_id": "P25",
+      "function": "Парк",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P25_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P25_original"
+      ]
+    },
+    {
+      "point_id": "P29",
+      "function": "Набережная",
+      "site_id": 5,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P29_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P29_original"
+      ]
+    },
+    {
+      "point_id": "P30",
+      "function": "Набережная",
+      "site_id": 5,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P30_original",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P30_original"
+      ]
+    },
+    {
+      "point_id": "P31",
+      "function": "Бульвар",
+      "site_id": 2,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P31_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P31_R1"
+      ]
+    },
+    {
+      "point_id": "P32",
+      "function": "Сад",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P32_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P32_R1"
+      ]
+    },
+    {
+      "point_id": "P33",
+      "function": "Сад",
+      "site_id": 3,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P33_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P33_R1"
+      ]
+    },
+    {
+      "point_id": "P34",
+      "function": "Набережная",
+      "site_id": 5,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P34_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P34_R1"
+      ]
+    },
+    {
+      "point_id": "P35",
+      "function": "Набережная",
+      "site_id": 5,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "",
+      "default_pair_id": "P35_R1",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P35_R1"
+      ]
+    },
+    {
+      "point_id": "P36",
+      "function": "Транзитный узел",
+      "site_id": 1,
+      "kind": "original",
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "reason": "Камера перенесена примерно на 20 м к северо-западу от прежней позиции, на соседний проход. Близкая плоскость павильона больше не занимает передний план; павильон виден с расстояния. Это проход с доступом автомобилей, машины остаются в кадре.",
+      "default_pair_id": "P36_R2",
+      "default_status": "confirmed",
+      "recommended_action": "keep",
+      "available_pair_ids": [
+        "P36_R2"
+      ]
+    }
+  ]
+}

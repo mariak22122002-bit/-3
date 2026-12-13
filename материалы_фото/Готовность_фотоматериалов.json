@@ -1,0 +1,24 @@
+{
+  "dataset_id": "afe01f330aa605a4",
+  "confirmed_points": 33,
+  "photo_files": 66,
+  "complete_pairs": true,
+  "pending_pairs": 0,
+  "all_user_approved": true,
+  "photos_directory_only_jpg": true,
+  "image_dimensions": "1280x720",
+  "hfov_degrees": 90,
+  "pitch_degrees": 0,
+  "months": {
+    "2026-06": 20,
+    "2026-07": 40,
+    "2025-08": 6
+  },
+  "models_run": false,
+  "ready_for_photo_based_approbation": true,
+  "excluded_points": [
+    "P26",
+    "P27",
+    "P28"
+  ]
+}

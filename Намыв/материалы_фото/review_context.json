@@ -1,0 +1,762 @@
+{
+  "dataset_id": "namyv_v3_64094916664edf44",
+  "points": [
+    {
+      "point_id": "N01",
+      "site_id": 13,
+      "space": "Двор жилого комплекса на Намыве",
+      "function": "Двор",
+      "original_longitude": 30.20123805971213,
+      "original_latitude": 59.93662553693918,
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "confirmed",
+      "camera_unavailable": false,
+      "source_fid": 1,
+      "available_pair_ids": [
+        "N01_R1"
+      ],
+      "default_pair_id": "N01_R1",
+      "longitude": 30.20133701128121,
+      "latitude": 59.936645479441474,
+      "shift_m": 5.96,
+      "reason": "Пара подтверждена тобой в Решения_Намыв.json и сохранена без изменения фотографий и направлений."
+    },
+    {
+      "point_id": "N02",
+      "site_id": 13,
+      "space": "Двор жилого комплекса на Намыве",
+      "function": "Двор",
+      "original_longitude": 30.199470248201926,
+      "original_latitude": 59.93611459051051,
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "confirmed",
+      "camera_unavailable": false,
+      "source_fid": 2,
+      "available_pair_ids": [
+        "N02_R1"
+      ],
+      "default_pair_id": "N02_R1",
+      "longitude": 30.19952987895336,
+      "latitude": 59.936098833534864,
+      "shift_m": 3.77,
+      "reason": "Пара подтверждена тобой в Решения_Намыв.json и сохранена без изменения фотографий и направлений."
+    },
+    {
+      "point_id": "N03",
+      "site_id": 13,
+      "space": "Двор жилого комплекса на Намыве",
+      "function": "Двор",
+      "original_longitude": 30.200032449742274,
+      "original_latitude": 59.936547171435315,
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "confirmed",
+      "camera_unavailable": false,
+      "source_fid": 3,
+      "available_pair_ids": [
+        "N03_R1"
+      ],
+      "default_pair_id": "N03_R1",
+      "longitude": 30.200046862385733,
+      "latitude": 59.936601579178365,
+      "shift_m": 6.11,
+      "reason": "Пара подтверждена тобой в Решения_Намыв.json и сохранена без изменения фотографий и направлений."
+    },
+    {
+      "point_id": "N04",
+      "site_id": 13,
+      "space": "Двор жилого комплекса на Намыве",
+      "function": "Двор",
+      "original_longitude": 30.20033229056379,
+      "original_latitude": 59.93637790131289,
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "confirmed",
+      "camera_unavailable": false,
+      "source_fid": 4,
+      "available_pair_ids": [
+        "N04_R1"
+      ],
+      "default_pair_id": "N04_R1",
+      "longitude": 30.20065182936936,
+      "latitude": 59.9364398429676,
+      "shift_m": 19.15,
+      "reason": "Пара подтверждена тобой в Решения_Намыв.json и сохранена без изменения фотографий и направлений."
+    },
+    {
+      "point_id": "N05",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": 30.18643966583341,
+      "original_latitude": 59.937951453097114,
+      "previous_status": "excluded",
+      "previous_comment": "я думаю этот кадрнадоисключитьпотомучто тут стройка ",
+      "quality_warning": "",
+      "default_status": "excluded",
+      "camera_unavailable": false,
+      "source_fid": 5,
+      "available_pair_ids": [],
+      "default_pair_id": null,
+      "reason": "Исключена по твоему решению: строительный участок.",
+      "shift_m": null
+    },
+    {
+      "point_id": "N06",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": 30.187314201562845,
+      "original_latitude": 59.93696093919635,
+      "previous_status": "excluded",
+      "previous_comment": "давай исключим и границы набережной будут только там где уже проект благоустройства закончен",
+      "quality_warning": "",
+      "default_status": "excluded",
+      "camera_unavailable": false,
+      "source_fid": 6,
+      "available_pair_ids": [],
+      "default_pair_id": null,
+      "reason": "Исключена по твоему решению. Северная стройка удалена из границы набережной.",
+      "shift_m": null
+    },
+    {
+      "point_id": "N07",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": 30.189013299551455,
+      "original_latitude": 59.935230603189595,
+      "previous_status": "replace_point",
+      "previous_comment": "найди и добавь все точки с благоустройенной части набережной",
+      "quality_warning": "",
+      "default_status": "excluded",
+      "camera_unavailable": false,
+      "source_fid": 7,
+      "available_pair_ids": [],
+      "default_pair_id": null,
+      "reason": "Исходная позиция вне уточнённой благоустроенной территории. Запрос на все доступные камеры готовой набережной выполнен отдельными новыми точками N15–N23 и заменой N10; удалённый снимок под номером N07 не подставляется.",
+      "shift_m": null
+    },
+    {
+      "point_id": "N08",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": 30.190687410804934,
+      "original_latitude": 59.93373842911533,
+      "previous_status": "excluded",
+      "previous_comment": "тут проезжая часть              поэтому давай исключим",
+      "quality_warning": "",
+      "default_status": "excluded",
+      "camera_unavailable": false,
+      "source_fid": 8,
+      "available_pair_ids": [],
+      "default_pair_id": null,
+      "reason": "Исключена по твоему решению: камера на автомобильной проезжей части.",
+      "shift_m": null
+    },
+    {
+      "point_id": "N09",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": 30.193261044522966,
+      "original_latitude": 59.9317571191099,
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "confirmed",
+      "camera_unavailable": false,
+      "source_fid": 9,
+      "available_pair_ids": [
+        "N09_R1"
+      ],
+      "default_pair_id": "N09_R1",
+      "longitude": 30.193510299999996,
+      "latitude": 59.93191469999999,
+      "shift_m": 22.42,
+      "reason": "Пара подтверждена тобой в Решения_Намыв.json и сохранена без изменения фотографий и направлений."
+    },
+    {
+      "point_id": "N10",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": 30.196009585386896,
+      "original_latitude": 59.93101723239089,
+      "previous_status": "replace_point",
+      "previous_comment": "надо заменить на точки которые идут по пешеходной части набережной",
+      "quality_warning": "Новая пара требует твоего подтверждения. Внешний вид улицы, припаркованные машины и освещение сохранены как в исходной панораме. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "source_fid": 10,
+      "available_pair_ids": [
+        "N10_R2"
+      ],
+      "default_pair_id": "N10_R2",
+      "longitude": 30.195744839999996,
+      "latitude": 59.93097397,
+      "shift_m": 15.57,
+      "reason": "Новая пешеходная камера вместо отклонённой автомобильной; оба вида направлены вдоль прохода."
+    },
+    {
+      "point_id": "N11",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": 30.191162158772336,
+      "original_latitude": 59.93287318808585,
+      "previous_status": "confirmed",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "confirmed",
+      "camera_unavailable": false,
+      "source_fid": 11,
+      "available_pair_ids": [
+        "N11_R1"
+      ],
+      "default_pair_id": "N11_R1",
+      "longitude": 30.191559340000005,
+      "latitude": 59.93300044,
+      "shift_m": 26.35,
+      "reason": "Пара подтверждена тобой в Решения_Намыв.json и сохранена без изменения фотографий и направлений."
+    },
+    {
+      "point_id": "N12",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": 30.203593059497802,
+      "original_latitude": 59.93607070517287,
+      "previous_status": "pending",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "excluded",
+      "camera_unavailable": false,
+      "source_fid": 12,
+      "available_pair_ids": [],
+      "default_pair_id": null,
+      "longitude": 30.203967540000004,
+      "latitude": 59.93588658,
+      "shift_m": 29.31,
+      "reason": "прежний участок заменен по выбору пользователя",
+      "historical_space": "Бульвар Головнина",
+      "decision_history": [
+        {
+          "dataset_id": "namyv_v2_36957cb2c22eef0a",
+          "context": {
+            "point_id": "N12",
+            "site_id": 14,
+            "space": "Бульвар Головнина",
+            "function": "Бульвар",
+            "original_longitude": 30.203593059497802,
+            "original_latitude": 59.93607070517287,
+            "previous_status": "replace_point",
+            "previous_comment": "надо фото сс пешеходной части",
+            "quality_warning": "Новая пара требует твоего подтверждения. Внешний вид улицы, припаркованные машины и освещение сохранены как в исходной панораме.",
+            "default_status": "pending",
+            "camera_unavailable": false,
+            "source_fid": 12,
+            "available_pair_ids": [
+              "N12_R2"
+            ],
+            "default_pair_id": "N12_R2",
+            "longitude": 30.203967540000004,
+            "latitude": 59.93588658,
+            "shift_m": 29.31,
+            "reason": "Новая пешеходная камера вместо отклонённой автомобильной; оба вида направлены вдоль прохода."
+          },
+          "point_decision": {
+            "point_id": "N12",
+            "selected_pair_id": "N12_R2",
+            "status": "pending",
+            "comment": ""
+          }
+        }
+      ],
+      "retired_pair_ids": [
+        "N12_R2"
+      ],
+      "retired_from_dataset_id": "namyv_v2_36957cb2c22eef0a"
+    },
+    {
+      "point_id": "N13",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": 30.202606083460303,
+      "original_latitude": 59.93692959333519,
+      "previous_status": "pending",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "excluded",
+      "camera_unavailable": false,
+      "source_fid": 13,
+      "available_pair_ids": [],
+      "default_pair_id": null,
+      "longitude": 30.202755289999992,
+      "latitude": 59.93708410999999,
+      "shift_m": 19.13,
+      "reason": "прежний участок заменен по выбору пользователя",
+      "historical_space": "Бульвар Головнина",
+      "decision_history": [
+        {
+          "dataset_id": "namyv_v2_36957cb2c22eef0a",
+          "context": {
+            "point_id": "N13",
+            "site_id": 14,
+            "space": "Бульвар Головнина",
+            "function": "Бульвар",
+            "original_longitude": 30.202606083460303,
+            "original_latitude": 59.93692959333519,
+            "previous_status": "replace_point",
+            "previous_comment": "бери фото только с пешеходной части улицы",
+            "quality_warning": "Новая пара требует твоего подтверждения. Внешний вид улицы, припаркованные машины и освещение сохранены как в исходной панораме.",
+            "default_status": "pending",
+            "camera_unavailable": false,
+            "source_fid": 13,
+            "available_pair_ids": [
+              "N13_R2"
+            ],
+            "default_pair_id": "N13_R2",
+            "longitude": 30.202755289999992,
+            "latitude": 59.93708410999999,
+            "shift_m": 19.13,
+            "reason": "Новая пешеходная камера вместо отклонённой автомобильной; оба вида направлены вдоль прохода."
+          },
+          "point_decision": {
+            "point_id": "N13",
+            "selected_pair_id": "N13_R2",
+            "status": "pending",
+            "comment": ""
+          }
+        }
+      ],
+      "retired_pair_ids": [
+        "N13_R2"
+      ],
+      "retired_from_dataset_id": "namyv_v2_36957cb2c22eef0a"
+    },
+    {
+      "point_id": "N14",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": 30.201319266601285,
+      "original_latitude": 59.93797026003592,
+      "previous_status": "pending",
+      "previous_comment": "",
+      "quality_warning": "",
+      "default_status": "excluded",
+      "camera_unavailable": false,
+      "source_fid": 14,
+      "available_pair_ids": [],
+      "default_pair_id": null,
+      "longitude": 30.201475929999994,
+      "latitude": 59.93812366,
+      "shift_m": 19.2,
+      "reason": "прежний участок заменен по выбору пользователя",
+      "historical_space": "Бульвар Головнина",
+      "decision_history": [
+        {
+          "dataset_id": "namyv_v2_36957cb2c22eef0a",
+          "context": {
+            "point_id": "N14",
+            "site_id": 14,
+            "space": "Бульвар Головнина",
+            "function": "Бульвар",
+            "original_longitude": 30.201319266601285,
+            "original_latitude": 59.93797026003592,
+            "previous_status": "replace_point",
+            "previous_comment": "бери фото только с пешеходной части улицы",
+            "quality_warning": "Новая пара требует твоего подтверждения. Внешний вид улицы, припаркованные машины и освещение сохранены как в исходной панораме. Камера у пешеходной площадки и ограды; проверь соответствие этой позиции исходному участку бульвара.",
+            "default_status": "pending",
+            "camera_unavailable": false,
+            "source_fid": 14,
+            "available_pair_ids": [
+              "N14_R2"
+            ],
+            "default_pair_id": "N14_R2",
+            "longitude": 30.201475929999994,
+            "latitude": 59.93812366,
+            "shift_m": 19.2,
+            "reason": "Новая пешеходная камера вместо отклонённой автомобильной; оба вида направлены вдоль прохода."
+          },
+          "point_decision": {
+            "point_id": "N14",
+            "selected_pair_id": "N14_R2",
+            "status": "pending",
+            "comment": ""
+          }
+        }
+      ],
+      "retired_pair_ids": [
+        "N14_R2"
+      ],
+      "retired_from_dataset_id": "namyv_v2_36957cb2c22eef0a"
+    },
+    {
+      "point_id": "N15",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N15_R1"
+      ],
+      "default_pair_id": "N15_R1",
+      "longitude": 30.19187206,
+      "latitude": 59.93279533,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N16",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N16_R1"
+      ],
+      "default_pair_id": "N16_R1",
+      "longitude": 30.192309879999996,
+      "latitude": 59.932522969999994,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N17",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N17_R1"
+      ],
+      "default_pair_id": "N17_R1",
+      "longitude": 30.19272873,
+      "latitude": 59.93230154999999,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N18",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N18_R1"
+      ],
+      "default_pair_id": "N18_R1",
+      "longitude": 30.193023499999995,
+      "latitude": 59.93215221,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N19",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N19_R1"
+      ],
+      "default_pair_id": "N19_R1",
+      "longitude": 30.193887959999998,
+      "latitude": 59.93173756000001,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N20",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N20_R1"
+      ],
+      "default_pair_id": "N20_R1",
+      "longitude": 30.194288549999996,
+      "latitude": 59.93156053,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N21",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N21_R1"
+      ],
+      "default_pair_id": "N21_R1",
+      "longitude": 30.19497222,
+      "latitude": 59.93127156999999,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N22",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N22_R1"
+      ],
+      "default_pair_id": "N22_R1",
+      "longitude": 30.19531335,
+      "latitude": 59.931134190000016,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N23",
+      "site_id": 12,
+      "space": "Прибрежная территория Намыва",
+      "function": "Набережная",
+      "original_longitude": null,
+      "original_latitude": null,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Камера в том же прогулочном коридоре, что подтверждённые N09/N11: рядом с мощёной полосой проходит велополоса. Проверь положение камеры относительно этих полос. Облачная июльская съёмка; деревья, люди, транспорт и освещение не ретушировались.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N23_R1"
+      ],
+      "default_pair_id": "N23_R1",
+      "longitude": 30.19671867,
+      "latitude": 59.93065551,
+      "shift_m": null,
+      "reason": "Дополнительная камера из полного обхода доступного пешеходного графа благоустроенной набережной, без выборочного шага."
+    },
+    {
+      "point_id": "N24",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.20300685617314,
+      "latitude": 59.9356824851126,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Пешеходный подход к поперечному переходу. Пара отражает узел пересечения; проверить точное положение камеры и репрезентативность для продольного бульварного участка. Северный поворот у перехода; два вида следуют разным исходящим направлениям прохода.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N24_R1"
+      ],
+      "default_pair_id": "N24_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого."
+    },
+    {
+      "point_id": "N25",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.2031522058181,
+      "latitude": 59.935521687917046,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Размеченный велопешеходный проход; нормативный режим дорожки по одному изображению не установлен.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N25_R1"
+      ],
+      "default_pair_id": "N25_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого."
+    },
+    {
+      "point_id": "N26",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.20334626017668,
+      "latitude": 59.935242653980616,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Размеченный велопешеходный проход. Близкий припаркованный автомобиль частично занимает передний план; наличие парковки не означает автомобильное положение камеры.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N26_R1"
+      ],
+      "default_pair_id": "N26_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого."
+    },
+    {
+      "point_id": "N27",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.203730919131655,
+      "latitude": 59.93468473011481,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Размеченный велопешеходный проход; нормативный режим дорожки по одному изображению не установлен.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N27_R1"
+      ],
+      "default_pair_id": "N27_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого."
+    },
+    {
+      "point_id": "N28",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.20396572238573,
+      "latitude": 59.93422780696939,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Велопешеходный проход у пересечения с дворовым проездом. Белый автомобиль в зоне примыкания перекрывает часть вида. Проверить положение камеры и пригодность точки у пересечения.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N28_R1"
+      ],
+      "default_pair_id": "N28_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого. Это одна из трёх позиций, указанных тобой ссылкой. Направление соответствующего кадра согласовано со ссылкой; рабочий угол90°, как в базовом сценарии."
+    },
+    {
+      "point_id": "N29",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.204119579131635,
+      "latitude": 59.933804534537344,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Размеченный велопешеходный проход. Рядом земляная насыпь: окружение отражает временное состояние; нормативный режим дорожки по одному изображению не установлен.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N29_R1"
+      ],
+      "default_pair_id": "N29_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого. Это одна из трёх позиций, указанных тобой ссылкой. Направление соответствующего кадра согласовано со ссылкой; рабочий угол90°, как в базовом сценарии."
+    },
+    {
+      "point_id": "N30",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.20424295581809,
+      "latitude": 59.93336189077858,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Отдельный размеченный проход с велосипедной разметкой; совместный пешеходный режим по изображению не установлен. Автомобильная дорога находится рядом и участвует в окружении.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N30_R1"
+      ],
+      "default_pair_id": "N30_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого. Это одна из трёх позиций, указанных тобой ссылкой. Направление соответствующего кадра согласовано со ссылкой; рабочий угол90°, как в базовом сценарии."
+    },
+    {
+      "point_id": "N31",
+      "site_id": 14,
+      "space": "Бульвар Головнина — южный пешеходный участок",
+      "function": "Бульвар",
+      "original_longitude": null,
+      "original_latitude": null,
+      "shift_m": null,
+      "longitude": 30.2042990192505,
+      "latitude": 59.93279499219425,
+      "previous_status": "unreviewed",
+      "previous_comment": "",
+      "quality_warning": "Новая пара для проверки. На проходе есть велосипедная разметка; автомобили в окружении сохранены как в исходной панораме. Конец размеченной дорожки у перехода через ул. Виктора Конецкого. Виден знак с велосипедом: не считать подтверждённым обычный тротуар или совместный режим движения. Первый вид отражает узел перехода; проверить пригодность пары для бульварного участка.",
+      "default_status": "pending",
+      "camera_unavailable": false,
+      "available_pair_ids": [
+        "N31_R1"
+      ],
+      "default_pair_id": "N31_R1",
+      "reason": "Камера на основной западной линии прохода бульвара Головнина, соответствующей присланным тобой примерам. Участок продолжен до улицы Конецкого."
+    }
+  ]
+}

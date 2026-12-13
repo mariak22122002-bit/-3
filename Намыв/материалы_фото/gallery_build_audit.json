@@ -1,0 +1,33 @@
+{
+  "output": "/Users/mariak/Documents/ChatGPT/НИР/output/namyv_all_confirmed/staging/Намыв/материалы_фото/Подтверждение_Намыв_новый_бульвар.html",
+  "dataset_id": "namyv_v3_64094916664edf44",
+  "manifest_fingerprint": "80df76db54d19b17e1e06ff0ff779c8beebcde58cbd56a37e9fe0f05487518db",
+  "points": 31,
+  "photo_frames": 48,
+  "photo_pairs": 24,
+  "photographed_points": 24,
+  "camera_unavailable_points": [
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N12",
+    "N13",
+    "N14"
+  ],
+  "preview_dimensions": [
+    640,
+    360
+  ],
+  "all_photo_hashes_verified": true,
+  "all_previews_embedded": true,
+  "default_status_counts": {
+    "change_direction": 0,
+    "confirmed": 24,
+    "excluded": 7,
+    "pending": 0,
+    "replace_point": 0
+  },
+  "selected_for_analysis_by_default": 48,
+  "html_sha256": "c1e80a1fe96c28bb97b6b4e5cf02c9031f184c502babde80ba32e8ce024ebb43"
+}

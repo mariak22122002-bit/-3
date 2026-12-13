@@ -1,0 +1,19 @@
+{
+  "points": 33,
+  "sectors": 66,
+  "labels": 33,
+  "all_ids_present": true,
+  "red_gap_lines_drawn": false,
+  "waterfront_area_m2": 41011.93351623726,
+  "previous_waterfront_area_m2": 155450.3348278736,
+  "other_territories_unchanged": true,
+  "all_four_waterfront_cameras_inside": true,
+  "sectors_clipped_to_territories": false,
+  "png_pixels": [
+    6000,
+    4250
+  ],
+  "analysis_cap_m": 100,
+  "crs": "EPSG:32636",
+  "dataset_id": "afe01f330aa605a4"
+}

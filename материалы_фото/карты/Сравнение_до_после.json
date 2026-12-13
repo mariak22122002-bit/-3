@@ -1,0 +1,101 @@
+{
+  "dataset_id": "afe01f330aa605a4",
+  "before_original_pairs": 33,
+  "confirmed_pairs": 33,
+  "with_proposals_pairs": 33,
+  "sites": [
+    {
+      "site_id": 1,
+      "space": "Площадь у метро «Приморская»",
+      "pedestrian_network_m": 608.2167332629801,
+      "before_original_uncovered_m": 182.5044365761524,
+      "before_original_covered_fraction": 0.6999351931719358,
+      "confirmed_uncovered_m": 182.5044365761524,
+      "with_proposals_uncovered_m": 182.5044365761524,
+      "confirmed_covered_fraction": 0.6999351931719358,
+      "with_proposals_covered_fraction": 0.6999351931719358,
+      "confirmed_points": 4,
+      "pending_points": 0
+    },
+    {
+      "site_id": 2,
+      "space": "Бульвар на Железноводской улице",
+      "pedestrian_network_m": 3397.479002860938,
+      "before_original_uncovered_m": 362.6051697755308,
+      "before_original_covered_fraction": 0.8932722852826495,
+      "confirmed_uncovered_m": 362.6051697755308,
+      "with_proposals_uncovered_m": 362.6051697755308,
+      "confirmed_covered_fraction": 0.8932722852826495,
+      "with_proposals_covered_fraction": 0.8932722852826495,
+      "confirmed_points": 9,
+      "pending_points": 0
+    },
+    {
+      "site_id": 3,
+      "space": "Сад Декабристов",
+      "pedestrian_network_m": 3702.1636205512173,
+      "before_original_uncovered_m": 365.475111193547,
+      "before_original_covered_fraction": 0.9012806702640735,
+      "confirmed_uncovered_m": 365.475111193547,
+      "with_proposals_uncovered_m": 365.475111193547,
+      "confirmed_covered_fraction": 0.9012806702640735,
+      "with_proposals_covered_fraction": 0.9012806702640735,
+      "confirmed_points": 11,
+      "pending_points": 0
+    },
+    {
+      "site_id": 4,
+      "space": "Двор на Железноводской улице",
+      "pedestrian_network_m": 450.11989375788255,
+      "before_original_uncovered_m": 3.2118418762781014,
+      "before_original_covered_fraction": 0.9928644747303577,
+      "confirmed_uncovered_m": 3.2118418762781014,
+      "with_proposals_uncovered_m": 3.2118418762781014,
+      "confirmed_covered_fraction": 0.9928644747303577,
+      "with_proposals_covered_fraction": 0.9928644747303577,
+      "confirmed_points": 5,
+      "pending_points": 0
+    },
+    {
+      "site_id": 5,
+      "space": "Новосмоленская набережная",
+      "pedestrian_network_m": 5891.0368396446365,
+      "before_original_uncovered_m": 3111.4043060907356,
+      "before_original_covered_fraction": 0.4718409694619353,
+      "confirmed_uncovered_m": 3111.4043060907356,
+      "with_proposals_uncovered_m": 3111.4043060907356,
+      "confirmed_covered_fraction": 0.4718409694619353,
+      "with_proposals_covered_fraction": 0.4718409694619353,
+      "confirmed_points": 4,
+      "pending_points": 0
+    }
+  ],
+  "waterfront_banks": {
+    "north": {
+      "pedestrian_network_m": 3024.6280935735745,
+      "before_original_uncovered_m": 2459.3290628671225,
+      "confirmed_uncovered_m": 2459.3290628671225,
+      "with_proposals_uncovered_m": 2459.3290628671225,
+      "confirmed_camera_points": [],
+      "pending_camera_points": [],
+      "no_camera_on_this_bank": true,
+      "note": "Полигон банка выделен по продольной оси водного полигона; мостовые участки над водой не включены. Сектор с другого берега не заменяет точку съёмки на этом берегу."
+    },
+    "south": {
+      "pedestrian_network_m": 2787.14527071985,
+      "before_original_uncovered_m": 611.5029874672418,
+      "confirmed_uncovered_m": 611.5029874672418,
+      "with_proposals_uncovered_m": 611.5029874672418,
+      "confirmed_camera_points": [
+        "P29",
+        "P30",
+        "P34",
+        "P35"
+      ],
+      "pending_camera_points": [],
+      "no_camera_on_this_bank": false,
+      "note": "Полигон банка выделен по продольной оси водного полигона; мостовые участки над водой не включены. Сектор с другого берега не заменяет точку съёмки на этом берегу."
+    }
+  },
+  "note": "Сравнение геометрических секторов. Показан только актуальный подтверждённый набор. Неутверждённые и исключённые пары в покрытие не входят. Ни один показатель не является реальной видимостью с учётом деревьев."
+}

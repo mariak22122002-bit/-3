@@ -1,0 +1,49 @@
+{
+  "dataset_id": "namyv_v3_64094916664edf44",
+  "input_manifest_fingerprint": "1b31c27a8b54198e9dcc3fe8f81b22a5506871a72e4c3aaa2d63ade33bd62422",
+  "updated_manifest_fingerprint": "80df76db54d19b17e1e06ff0ff779c8beebcde58cbd56a37e9fe0f05487518db",
+  "points": 31,
+  "photo_frames": 48,
+  "photo_hashes_verified": 48,
+  "confirmed_pairs": 24,
+  "selected_frames": 48,
+  "excluded_points": [
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N12",
+    "N13",
+    "N14"
+  ],
+  "camera_unavailable_points": [],
+  "no_active_pair_points": [
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N12",
+    "N13",
+    "N14"
+  ],
+  "todos": [],
+  "photos_deleted": 0,
+  "photos_changed": 0,
+  "gallery_rebuilt": true,
+  "analysis_started": false,
+  "mode": "applied",
+  "processed_at_utc": "2026-12-08T07:55:50.536054+00:00",
+  "project_dir": "/Users/mariak/Desktop/Для НИР-3/НИР3_тест/Намыв",
+  "decisions_file": "/Users/mariak/Desktop/Для НИР-3/НИР3_тест/Намыв/материалы_фото/источники/решения/Подтверждение_всех_пар_сообщением_в_чате.json",
+  "decisions_sha256": "eb7cce021b118e0a4591aaa364fa7888bab1081884ee92911c68369f3e6a8c67",
+  "report_path": "/Users/mariak/Desktop/Для НИР-3/НИР3_тест/Намыв/материалы_фото/applied_review_report.json",
+  "note": "Подтверждение всех текущих пар применено по явному сообщению пользователя. HTML, CSV, карты и QGIS пересобраны. JPEG и неизменяемые метаданные кадров сохранены; расчёт метода не запускался.",
+  "archive_dir": "/Users/mariak/Documents/ChatGPT/НИР/output/namyv_all_confirmed/staging/Намыв/архив фотос/20261208T075550536942Z",
+  "written_files": [
+    "/Users/mariak/Documents/ChatGPT/НИР/output/namyv_all_confirmed/staging/Намыв/материалы_фото/photo_manifest.json",
+    "/Users/mariak/Documents/ChatGPT/НИР/output/namyv_all_confirmed/staging/Намыв/материалы_фото/applied_review_report.json"
+  ],
+  "qgis_rebuilt": true,
+  "all_24_pairs_confirmed": true,
+  "confirmation_origin": "explicit_user_message_in_chat"
+}

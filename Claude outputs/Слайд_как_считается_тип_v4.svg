@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0.0" y="0.0" width="1920.0" height="1080.0" rx="0.0" fill="#ffffff"/>
+<text x="120.0" y="79.4" font-family="Inter, sans-serif" font-size="36" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Как считается тип: нормы, баллы и веса</text>
+<text x="1800.0" y="79.4" font-family="Inter, sans-serif" font-size="20" font-weight="400" font-style="italic" text-anchor="end" fill="#4d4d4d">пример: площадь у метро «Приморская», кадр P01_1</text>
+<g id="Шаг 1">
+<rect x="120.0" y="118.0" width="304.0" height="330.0" rx="30.0" fill="#dbe5ff"/>
+<circle cx="158.0" cy="158.0" r="21" fill="#000000"/>
+<text x="158.0" y="166.0" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="190.0" y="166.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#000000">Значение</text>
+<text x="272.0" y="210.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">доля кадра, число объектов</text>
+<text x="272.0" y="235.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">или индекс: у показателей</text>
+<text x="272.0" y="260.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">разные единицы</text>
+<rect x="132.0" y="356.0" width="280.0" height="80.0" rx="22.0" fill="#ffffff"/>
+<text x="148.0" y="389.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">L4 контуры застройки</text>
+<text x="148.0" y="417.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">= 17,4 % кадра</text>
+</g>
+<polyline points="432.0,283.0 456.0,283.0" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="446.5,274.1 456.0,283.0 446.5,291.9" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Шаг 2">
+<rect x="464.0" y="118.0" width="304.0" height="330.0" rx="30.0" fill="#dbe5ff"/>
+<circle cx="502.0" cy="158.0" r="21" fill="#000000"/>
+<text x="502.0" y="166.0" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="534.0" y="166.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#000000">Балл по норме</text>
+<rect x="485.8" y="186.0" width="260.5" height="36.0" rx="18.0" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="616.0" y="210.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="middle" fill="#000000">(значение − норма) / шаг</text>
+<text x="616.0" y="252.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">0 — как норма, +1 — на шаг</text>
+<text x="616.0" y="277.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">выше; пределы обрезают</text>
+<text x="616.0" y="302.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">крайние значения</text>
+<rect x="476.0" y="356.0" width="280.0" height="80.0" rx="22.0" fill="#ffffff"/>
+<text x="492.0" y="389.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">L4: норма 12 %, шаг 6 %</text>
+<text x="492.0" y="417.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">(17,4 − 12) / 6 = +0,91</text>
+</g>
+<polyline points="776.0,283.0 800.0,283.0" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="790.5,274.1 800.0,283.0 790.5,291.9" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Шаг 3">
+<rect x="808.0" y="118.0" width="304.0" height="330.0" rx="30.0" fill="#dbe5ff"/>
+<circle cx="846.0" cy="158.0" r="21" fill="#000000"/>
+<text x="846.0" y="166.0" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="878.0" y="166.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#000000">Среднее с весами</text>
+<rect x="864.1" y="186.0" width="191.8" height="36.0" rx="18.0" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="960.0" y="210.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="middle" fill="#000000">(2·L4 + L1 + L3) / 4</text>
+<text x="960.0" y="252.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">вес — сколько «голосов»</text>
+<text x="960.0" y="277.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">у показателя в оси</text>
+<rect x="820.0" y="356.0" width="280.0" height="80.0" rx="22.0" fill="#ffffff"/>
+<text x="836.0" y="389.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">(2·0,91 + 0,84 − 0,71) / 4</text>
+<text x="836.0" y="417.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">= 0,48</text>
+</g>
+<polyline points="1120.0,283.0 1144.0,283.0" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1134.5,274.1 1144.0,283.0 1134.5,291.9" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Шаг 4">
+<rect x="1152.0" y="118.0" width="304.0" height="330.0" rx="30.0" fill="#dbe5ff"/>
+<circle cx="1190.0" cy="158.0" r="21" fill="#000000"/>
+<text x="1190.0" y="166.0" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="1222.0" y="166.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#000000">Шкала от −1 до +1</text>
+<rect x="1232.2" y="186.0" width="143.7" height="36.0" rx="18.0" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1304.0" y="210.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="middle" fill="#000000">ось / предел</text>
+<text x="1304.0" y="252.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">+1 — все показатели оси</text>
+<text x="1304.0" y="277.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">на верхнем пределе; для</text>
+<text x="1304.0" y="302.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" fill="#000000">нагрузки плюс делится на 2</text>
+<rect x="1164.0" y="356.0" width="280.0" height="80.0" rx="22.0" fill="#ffffff"/>
+<text x="1180.0" y="389.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">нагрузка 0,48 / 2,0 = 0,24</text>
+<text x="1180.0" y="417.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">благопр. 0,14 / 0,80 = 0,18</text>
+</g>
+<polyline points="1464.0,283.0 1488.0,283.0" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1478.5,274.1 1488.0,283.0 1478.5,291.9" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Шаг 5">
+<rect x="1496.0" y="118.0" width="304.0" height="330.0" rx="30.0" fill="#dbe5ff"/>
+<circle cx="1534.0" cy="158.0" r="21" fill="#000000"/>
+<text x="1534.0" y="166.0" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="1566.0" y="166.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#000000">Тип по знакам</text>
+<rect x="1570.0" y="230.0" width="58.0" height="58.0" rx="10.0" fill="#caffb3"/>
+<rect x="1632.0" y="230.0" width="58.0" height="58.0" rx="10.0" fill="#fff1b3"/>
+<rect x="1570.0" y="292.0" width="58.0" height="58.0" rx="10.0" fill="#e8e8e8"/>
+<rect x="1632.0" y="292.0" width="58.0" height="58.0" rx="10.0" fill="#ffdab3"/>
+<rect x="1632.0" y="230.0" width="58.0" height="58.0" rx="10" fill="none" stroke="#000000" stroke-width="2.5"/>
+<polyline points="1564.0,290.0 1696.0,290.0" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1630.0,356.0 1630.0,224.0" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1570.0" y="281.0" width="120.0" height="18.0" fill="#000000" fill-opacity="0.12"/>
+<rect x="1621.0" y="230.0" width="18.0" height="120.0" fill="#000000" fill-opacity="0.12"/>
+<circle cx="1644.4" cy="279.2" r="7" fill="#000000"/>
+<text x="1700.0" y="296.0" font-family="Inter, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4d4d4d">нагрузка</text>
+<text x="1630.0" y="218.0" font-family="Inter, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#4d4d4d">благоприятность</text>
+<rect x="1508.0" y="356.0" width="280.0" height="80.0" rx="22.0" fill="#ffffff"/>
+<text x="1524.0" y="389.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">0,24 &gt; 0 и 0,18 &gt; 0</text>
+<text x="1524.0" y="417.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">→ стимулирующий</text>
+</g>
+<g id="Норма, шаг и пределы">
+<rect x="120.0" y="486.0" width="810.0" height="454.0" rx="30.0" fill="#f2f2f2"/>
+<text x="152.0" y="534.0" font-family="Inter, sans-serif" font-size="26" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Норма, шаг и пределы</text>
+<text x="152.0" y="570.0" font-family="Inter, sans-serif" font-size="19.5" font-weight="400" text-anchor="start" fill="#000000">Норма задаётся до расчёта, а не как среднее по фото,</text>
+<text x="152.0" y="596.0" font-family="Inter, sans-serif" font-size="19.5" font-weight="400" text-anchor="start" fill="#000000">поэтому тип места не зависит от того, какие ещё места в выборке.</text>
+<polyline points="230.0,820.0 870.0,820.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.0" y="826.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#4d4d4d">−2</text>
+<polyline points="230.0,774.0 870.0,774.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.0" y="780.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#4d4d4d">−1</text>
+<polyline points="230.0,728.0 870.0,728.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.0" y="734.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#4d4d4d">0</text>
+<polyline points="230.0,682.0 870.0,682.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.0" y="688.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#4d4d4d">+1</text>
+<polyline points="230.0,636.0 870.0,636.0" fill="none" stroke="#d6d6d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.0" y="642.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#4d4d4d">+2</text>
+<text x="230.0" y="848.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#4d4d4d">0 %</text>
+<text x="358.0" y="848.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#4d4d4d">6 %</text>
+<text x="486.0" y="848.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#4d4d4d">12 %</text>
+<text x="614.0" y="848.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#4d4d4d">18 %</text>
+<text x="742.0" y="848.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#4d4d4d">24 %</text>
+<text x="870.0" y="848.0" font-family="Inter, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#4d4d4d">30 %</text>
+<text x="216.0" y="620.0" font-family="Inter, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#4d4d4d">балл</text>
+<text x="870.0" y="876.0" font-family="Inter, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#4d4d4d">L4 контуры застройки, % кадра</text>
+<polyline points="230.0,820.0 742.0,636.0 870.0,636.0" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="486.0" cy="728.0" r="9" fill="#ffffff" stroke="#000000" stroke-width="3.5"/>
+<text x="470.0" y="712.0" font-family="Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#000000">норма 12 % → 0 баллов</text>
+<polyline points="486.0,744.1 614.0,744.1" fill="none" stroke="#2f5fd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="614.0,744.1 614.0,682.0" fill="none" stroke="#2f5fd0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="550.0" y="770.1" font-family="Inter, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#2f5fd0">шаг 6 % = 1 балл</text>
+<text x="806.0" y="620.0" font-family="Inter, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#000000">предел +2</text>
+<circle cx="601.2" cy="686.1" r="8" fill="#000000"/>
+<text x="587.2" y="674.1" font-family="Inter, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#000000">P01_1: 17,4 % → +0,91</text>
+<text x="152.0" y="916.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">Откуда нормы: литература — L3, C1, C2; экспертно — L1, L4, D1, W</text>
+</g>
+<g id="Веса по силе научных данных">
+<rect x="970.0" y="486.0" width="830.0" height="454.0" rx="30.0" fill="#f2f2f2"/>
+<text x="1002.0" y="534.0" font-family="Inter, sans-serif" font-size="26" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Веса — по силе научных данных</text>
+<rect x="994.0" y="560.0" width="782.0" height="70.0" rx="35.0" fill="#caffb3"/>
+<circle cx="1040.0" cy="595.0" r="28" fill="#ffffff"/>
+<text x="1040.0" y="603.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×2</text>
+<text x="1082.0" y="590.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#000000">много данных о связи с восприятием</text>
+<text x="1082.0" y="616.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">L4 контуры застройки, C1 зелень</text>
+<rect x="994.0" y="640.0" width="782.0" height="70.0" rx="35.0" fill="#fff1b3"/>
+<circle cx="1040.0" cy="675.0" r="28" fill="#ffffff"/>
+<text x="1040.0" y="683.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">×1</text>
+<text x="1082.0" y="670.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#000000">есть теория, прямых проверок мало</text>
+<text x="1082.0" y="696.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">L1 разнообразие, L3 вывески, W вода, C2 небо, D1 гомогенность</text>
+<rect x="994.0" y="720.0" width="782.0" height="70.0" rx="35.0" fill="#ffdab3"/>
+<circle cx="1040.0" cy="755.0" r="28" fill="#ffffff"/>
+<text x="1040.0" y="763.0" font-family="Inter, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#000000">0</text>
+<text x="1082.0" y="750.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#000000">убран из оси: почти всегда ниже нормы, повторяет L1 и L4</text>
+<text x="1082.0" y="776.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#000000">L2 объекты — только справочно</text>
+<text x="1002.0" y="822.0" font-family="Inter, sans-serif" font-size="18.5" font-weight="700" text-anchor="start" fill="#000000">Шкала 2 / 1 — экспертная; поэтому её устойчивость проверена:</text>
+<circle cx="1012.0" cy="852.0" r="4" fill="#000000"/>
+<text x="1026.0" y="858.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#000000">равные веса — тип сменился у 8 из 66 фото (12 % &lt; порога 20 %), все у границы</text>
+<circle cx="1012.0" cy="880.0" r="4" fill="#000000"/>
+<text x="1026.0" y="886.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#000000">норма и шаг L4 × 0,75 и × 1,25 — 7 и 10 фото, далеко от границы — 1</text>
+<circle cx="1012.0" cy="908.0" r="4" fill="#000000"/>
+<text x="1026.0" y="914.0" font-family="Inter, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#000000">остальные нормы ± 25 % — не больше 4 фото, далеко от границы — 1</text>
+</g>
+<text x="120.0" y="990.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Людность считается так же: баллы A, S, M по нормам (Гейл, СП 42.13330, TOD) → P = (0,5·A + S + 2·M) / 3,5 → уровень по порогам.</text>
+<text x="120.0" y="1020.0" font-family="Inter, sans-serif" font-size="19" font-weight="700" font-style="italic" text-anchor="start" fill="#000000">Нормы, веса и пределы — в ячейке 2 ноутбука и на листе «Нормы» в результатах.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmMTYyZjNjZi0yZjhiLTQwMjItYjUyNy04NjhiNDAwMjg5NDYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaA2eeIHc7gDOlit9YMn0qk4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozMjU5NzU5YS05NWI2LTRlZjItOTEzNS1hODc5ZmMzY2UwZGVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoRZe7ajM56Jj2dEkJFr5XLgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggkn2aXm5hIfKeWQV4INawzR5trYXEHpRD9bu0VpFDDVKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaF4vOWLFbzrnHco4W1eR6H8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICUtw/wRmy5cESqwhqXelo0tD8CsJu7plFXX/JzXdNsEZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUshZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmYxNjJmM2NmLTJmOGItNDAyMi1iNTI3LTg2OGI0MDAyODk0Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ3Mzc4ZDFlLTY3ODQtNDkyYi05ZWI3LTk1MmE1NmYwOGZjN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCSfZpebmEh8p5ZBXgg1rDNHm2thcQelEP1u7RWkUMNUqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0mJewSQ4Xly05l8pNn0AuYFQG2gXUVnqHAbiAGZmgNmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2fxn6e4U7dUuiUqv0g98qnfD4iaEqKEwX0kY4hYtVaF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF129yF3K3GdpkKKzG0BuXYmnc0tfT25F6y1Ivy6IBeDJrbten8TmZpGw+/ce4aXGemKiwcmeq48da8JBb6YX4c=</c2pa:manifest></metadata></svg>

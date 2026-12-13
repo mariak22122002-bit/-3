@@ -1,0 +1,189 @@
+{
+  "type": "FeatureCollection",
+  "name": "contextual_network_EPSG4326",
+  "coordinate_reference_system": "EPSG:4326",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "1419130434_south_pending",
+        "osm_id": 1419130434,
+        "highway": "footway",
+        "surface": "asphalt",
+        "role": "south_continuation_pending",
+        "eligible_completed_network": false,
+        "reason": "mapped footway continues beyond mapped park; completed landscaping requires photo evidence",
+        "length_m": 149.703,
+        "node_count": 3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1994124,
+            59.92991620000001
+          ],
+          [
+            30.197829900000002,
+            59.930363699999994
+          ],
+          [
+            30.1970811,
+            59.93057709999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "1419130434_north_access",
+        "osm_id": 1419130434,
+        "highway": "footway",
+        "surface": "asphalt",
+        "role": "north_inland_access",
+        "eligible_completed_network": false,
+        "reason": "turns inland from promenade toward boulevard; not waterfront longitudinal path",
+        "length_m": 233.948,
+        "node_count": 5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.190655,
+            59.93363669999999
+          ],
+          [
+            30.1907828,
+            59.933667999999976
+          ],
+          [
+            30.1911664,
+            59.933758299999994
+          ],
+          [
+            30.192908000000003,
+            59.93416819999999
+          ],
+          [
+            30.1944544,
+            59.9345167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1419130429,
+        "highway": "footway",
+        "surface": "paving_stones",
+        "segment_id": "1419130429_landward",
+        "role": "landward_sidewalk_or_access",
+        "eligible_completed_network": false,
+        "reason": "landward side of carriageway/access branch, outside mapped park; preserve separately for camera classification",
+        "length_m": 135.51,
+        "node_count": 15
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.191317499999997,
+            59.93359979999999
+          ],
+          [
+            30.191625999999996,
+            59.93366429999999
+          ],
+          [
+            30.191711799999997,
+            59.93365750000001
+          ],
+          [
+            30.191754699999997,
+            59.93362799999999
+          ],
+          [
+            30.191980000000004,
+            59.93336059999999
+          ],
+          [
+            30.1919961,
+            59.933324299999995
+          ],
+          [
+            30.191977300000005,
+            59.933289299999984
+          ],
+          [
+            30.191926399999996,
+            59.93326109999999
+          ],
+          [
+            30.1920346,
+            59.933164799999986
+          ],
+          [
+            30.192208,
+            59.9330381
+          ],
+          [
+            30.192237500000005,
+            59.93300179999999
+          ],
+          [
+            30.1922241,
+            59.9329789
+          ],
+          [
+            30.1921865,
+            59.932954699999975
+          ],
+          [
+            30.191975300000003,
+            59.9328646
+          ],
+          [
+            30.1918692,
+            59.932819699999996
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1419130408,
+        "highway": "footway",
+        "surface": "asphalt",
+        "segment_id": "1419130408_landward",
+        "role": "landward_sidewalk_or_access",
+        "eligible_completed_network": false,
+        "reason": "landward side of carriageway/access branch, outside mapped park; preserve separately for camera classification",
+        "length_m": 19.575,
+        "node_count": 3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1911664,
+            59.933758299999994
+          ],
+          [
+            30.191265800000004,
+            59.93365159999998
+          ],
+          [
+            30.191317499999997,
+            59.93359979999999
+          ]
+        ]
+      }
+    }
+  ]
+}

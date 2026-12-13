@@ -1,0 +1,104 @@
+{
+  "waterfront_cameras": 12,
+  "waterfront_pedestrian_paths_probed": 5,
+  "waterfront_seed_coordinate_queries": 35,
+  "waterfront_connected_graph_unresolved": 0,
+  "waterfront_camera_point_ids": {
+    "1253853127_626423378_23_1784552290": "N09",
+    "1253866457_626434560_23_1784552415": "N10",
+    "1253841490_626410473_23_1784552060": "N11",
+    "1253843355_626412911_23_1784552028": "N15",
+    "1253845967_626416149_23_1784552115": "N16",
+    "1253848465_626418780_23_1784552206": "N17",
+    "1253850224_626420555_23_1784552263": "N18",
+    "1253855380_626425484_23_1784552311": "N19",
+    "1253857770_626427588_23_1784552337": "N20",
+    "1253861848_626431023_23_1784552372": "N21",
+    "1253863883_626432655_23_1784552395": "N22",
+    "1253872266_626438345_23_1784552470": "N23"
+  },
+  "dataset_id": "namyv_v3_64094916664edf44",
+  "parent_dataset_id": "namyv_v2_36957cb2c22eef0a",
+  "contexts": 31,
+  "active_points": 24,
+  "frames": 48,
+  "confirmed_pairs": 24,
+  "pending_pairs": 0,
+  "selected_frames": 48,
+  "excluded_points": [
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N12",
+    "N13",
+    "N14"
+  ],
+  "replaced_points": [
+    "N10"
+  ],
+  "retired_points": [
+    "N12",
+    "N13",
+    "N14"
+  ],
+  "additional_points": [
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N24",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "N31"
+  ],
+  "new_boulevard_points": [
+    "N24",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "N31"
+  ],
+  "new_boulevard_cameras": 8,
+  "active_canonical_spaces": {
+    "12": [
+      "Прибрежная территория Намыва"
+    ],
+    "13": [
+      "Двор жилого комплекса на Намыве"
+    ],
+    "14": [
+      "Бульвар Головнина — южный пешеходный участок"
+    ]
+  },
+  "confirmed_parent_records_preserved": true,
+  "all_photo_sha256_verified": true,
+  "all_canonical_space_keys_consistent": true,
+  "ready_for_review": true,
+  "ready_for_full_analysis": true,
+  "gallery_smoke_passed": true,
+  "qgis_project_reopened": true,
+  "remaining_checks": [],
+  "source_modified": false,
+  "note": "Все 24 текущие пары подтверждены сообщением пользователя. Все 48 кадров selected_for_analysis=true. Семь исключённых позиций, комментарии, координаты, азимуты и JPEG сохранены. Готовность относится к фотоматериалам; расчёт метода не запускался.",
+  "all_maps_visually_reviewed": true,
+  "current_gallery": "Подтверждение_Намыв_новый_бульвар.html",
+  "human_review_pending_points": [],
+  "scope": "photo_materials_only",
+  "all_48_photo_sha256_verified": true,
+  "all_photo_metadata_preserved": true,
+  "confirmation_origin": "explicit_user_message_in_chat",
+  "confirmation_text": "я подтвепждаю все пары"
+}

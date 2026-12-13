@@ -1,0 +1,225 @@
+{
+  "dataset_id": "namyv_v3_64094916664edf44",
+  "active_camera_metadata_verified": 24,
+  "all_coordinates_match_Data_Point": true,
+  "all_image_ids_match": true,
+  "all_48_photo_sha256_verified": true,
+  "camera_sources": [
+    {
+      "point_id": "N01",
+      "panorama_id": "1253899816_626367145_23_1784296307",
+      "metadata_file": "источники/пешеходные_метаданные/N01.json",
+      "metadata_sha256": "052c348f19b0a50237f2b634d28d26b3ee7f3342cfa223f64381dedee77ac6fd",
+      "longitude": 30.20133701128121,
+      "latitude": 59.936645479441474,
+      "image_id": "boscrhYZvlP4"
+    },
+    {
+      "point_id": "N02",
+      "panorama_id": "1253889036_626373643_23_1784295345",
+      "metadata_file": "источники/пешеходные_метаданные/N02.json",
+      "metadata_sha256": "442eb83a031fd7be66a95d16996a85795a22a554622f46747342def862759f0a",
+      "longitude": 30.19952987895336,
+      "latitude": 59.936098833534864,
+      "image_id": "rj6P7hQ0TCs4"
+    },
+    {
+      "point_id": "N03",
+      "panorama_id": "1253892120_626367667_23_1784295882",
+      "metadata_file": "источники/пешеходные_метаданные/N03.json",
+      "metadata_sha256": "ea09662290d6e142480fac27ccbe6989087ad39399958dbb444d386b19c7e511",
+      "longitude": 30.200046862385733,
+      "latitude": 59.936601579178365,
+      "image_id": "DiuJWTo8tAw0"
+    },
+    {
+      "point_id": "N04",
+      "panorama_id": "1253895728_626369590_23_1784295745",
+      "metadata_file": "источники/пешеходные_метаданные/N04.json",
+      "metadata_sha256": "fd25ce10c6fbe0098aac41a086a349102b5183c7b6501df20ecd17b509a17234",
+      "longitude": 30.20065182936936,
+      "latitude": 59.9364398429676,
+      "image_id": "NzFValBJ2w3r"
+    },
+    {
+      "point_id": "N09",
+      "panorama_id": "1253853127_626423378_23_1784552290",
+      "metadata_file": "источники/проверка_покрытия/seed_038.json",
+      "metadata_sha256": "b7b8dd117f5addb802a842166035755834546a4b5b925a4e21137b9e1c4d7ed3",
+      "longitude": 30.193510299999996,
+      "latitude": 59.93191469999999,
+      "image_id": "mFyJ1S6Y4bOR"
+    },
+    {
+      "point_id": "N10",
+      "panorama_id": "1253866457_626434560_23_1784552415",
+      "metadata_file": "источники/проверка_покрытия/walk_1253866457_626434560_23_1784552415.response",
+      "metadata_sha256": "5e31f41cc0ce03dac3af25939b53908468007ff8b2598f838d8e64c4f0abf899",
+      "longitude": 30.195744839999996,
+      "latitude": 59.93097397,
+      "image_id": "Ui2CA7Y8FS3g"
+    },
+    {
+      "point_id": "N11",
+      "panorama_id": "1253841490_626410473_23_1784552060",
+      "metadata_file": "источники/проверка_покрытия/seed_034.json",
+      "metadata_sha256": "6d6efb7c5f182dd04d2508e3e1bd13abac9bd65323dbe51ab4026faa17bd7aef",
+      "longitude": 30.191559340000005,
+      "latitude": 59.93300044,
+      "image_id": "XHYNI4zh5CWB"
+    },
+    {
+      "point_id": "N15",
+      "panorama_id": "1253843355_626412911_23_1784552028",
+      "metadata_file": "источники/проверка_покрытия/seed_032.json",
+      "metadata_sha256": "70eab30787344134f58c0c40606b26f8854cf4333e8cebcd545e80be9ff58673",
+      "longitude": 30.19187206,
+      "latitude": 59.93279533,
+      "image_id": "Yeq4LMxtmwpT"
+    },
+    {
+      "point_id": "N16",
+      "panorama_id": "1253845967_626416149_23_1784552115",
+      "metadata_file": "источники/проверка_покрытия/seed_014.json",
+      "metadata_sha256": "a7c36a3cf7b4b765936c66c20786ea7be69e5c08e87413a032ae63139daed933",
+      "longitude": 30.192309879999996,
+      "latitude": 59.932522969999994,
+      "image_id": "tlSvFgDOUbQo"
+    },
+    {
+      "point_id": "N17",
+      "panorama_id": "1253848465_626418780_23_1784552206",
+      "metadata_file": "источники/проверка_покрытия/walk_1253848465_626418780_23_1784552206.json",
+      "metadata_sha256": "ddce09928aaf96779e6632ab9569e0f5096a757179951e0ee670e92a14904843",
+      "longitude": 30.19272873,
+      "latitude": 59.93230154999999,
+      "image_id": "q4XFQyhCOJmv"
+    },
+    {
+      "point_id": "N18",
+      "panorama_id": "1253850224_626420555_23_1784552263",
+      "metadata_file": "источники/проверка_покрытия/seed_027.response",
+      "metadata_sha256": "919deb965bad1778d6aa68169730380d73b6cb2e7b49028795cdbb74914b4feb",
+      "longitude": 30.193023499999995,
+      "latitude": 59.93215221,
+      "image_id": "OaRUDqQC3E9Y"
+    },
+    {
+      "point_id": "N19",
+      "panorama_id": "1253855380_626425484_23_1784552311",
+      "metadata_file": "источники/проверка_покрытия/seed_025.json",
+      "metadata_sha256": "f2804f5f332b64a9a07f6d44b7409d169d2efa2ffe702ed9bc1d0bf1852c13dc",
+      "longitude": 30.193887959999998,
+      "latitude": 59.93173756000001,
+      "image_id": "8sDmB3Ql5UON"
+    },
+    {
+      "point_id": "N20",
+      "panorama_id": "1253857770_626427588_23_1784552337",
+      "metadata_file": "источники/проверка_покрытия/walk_1253857770_626427588_23_1784552337.json",
+      "metadata_sha256": "de257a9efb7d213c573938c9dc330fa24e8762c659e36139064e67ca52218698",
+      "longitude": 30.194288549999996,
+      "latitude": 59.93156053,
+      "image_id": "XwnzURolLIvi"
+    },
+    {
+      "point_id": "N21",
+      "panorama_id": "1253861848_626431023_23_1784552372",
+      "metadata_file": "источники/проверка_покрытия/walk_1253861848_626431023_23_1784552372.response",
+      "metadata_sha256": "748433601afda67aa100b1fca652750db7b1d0e2096aa017c85a5ed5ca88be1d",
+      "longitude": 30.19497222,
+      "latitude": 59.93127156999999,
+      "image_id": "I4ATXSavnyQE"
+    },
+    {
+      "point_id": "N22",
+      "panorama_id": "1253863883_626432655_23_1784552395",
+      "metadata_file": "источники/проверка_покрытия/seed_005.response",
+      "metadata_sha256": "11511dd6cd6717a0ca0d662604bb1ab9ed2b43b41b079fac46306bfa26a34e2d",
+      "longitude": 30.19531335,
+      "latitude": 59.931134190000016,
+      "image_id": "UuktZ51W6qlY"
+    },
+    {
+      "point_id": "N23",
+      "panorama_id": "1253872266_626438345_23_1784552470",
+      "metadata_file": "источники/проверка_покрытия/seed_001.response",
+      "metadata_sha256": "855986f99a8b2bdb91b92e02ed164b7f8215762eab53bc5ae979c1b2a30bf396",
+      "longitude": 30.19671867,
+      "latitude": 59.93065551,
+      "image_id": "J3up1Gnko9UB"
+    },
+    {
+      "point_id": "N24",
+      "panorama_id": "1253909777_626378593_23_1784296752",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253909777_626378593_23_1784296752.json",
+      "metadata_sha256": "5341c0ee38f93d2c3e590b07292e6803975cc209ba7610f3cec286d0c4b8b4e2",
+      "longitude": 30.20300685617314,
+      "latitude": 59.9356824851126,
+      "image_id": "aMKf6cFQ1msL"
+    },
+    {
+      "point_id": "N25",
+      "panorama_id": "1253910644_626380504_23_1784301745",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253910644_626380504_23_1784301745.json",
+      "metadata_sha256": "43bb1a33258c1361b04f0edf5e2a8276c898b0da9ce3b7cff4a2e4f550648ad1",
+      "longitude": 30.2031522058181,
+      "latitude": 59.935521687917046,
+      "image_id": "dkRT9EyDhm3r"
+    },
+    {
+      "point_id": "N26",
+      "panorama_id": "1253911801_626383821_23_1784296803",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253911801_626383821_23_1784296803.json",
+      "metadata_sha256": "674f941f15a986ab67cc1398669b419fe3144f3afdb9cd890d6dab6b77fb655f",
+      "longitude": 30.20334626017668,
+      "latitude": 59.935242653980616,
+      "image_id": "IaF15uCOZsUt"
+    },
+    {
+      "point_id": "N27",
+      "panorama_id": "1253914096_626390453_23_1784298483",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253914096_626390453_23_1784298483.json",
+      "metadata_sha256": "09758293378cd69ff7b401cb8224e532caffc14736d3a0592a1dda130e02c19f",
+      "longitude": 30.203730919131655,
+      "latitude": 59.93468473011481,
+      "image_id": "deP7j0ac4F9B"
+    },
+    {
+      "point_id": "N28",
+      "panorama_id": "1253915497_626395884_23_1784298520",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253915497_626395884_23_1784298520.json",
+      "metadata_sha256": "2dd955020093780cf459ede417089af1e6ddb98765c3c07be1e3edf9eb0a461d",
+      "longitude": 30.20396572238573,
+      "latitude": 59.93422780696939,
+      "image_id": "YwD7HivTgk0t"
+    },
+    {
+      "point_id": "N29",
+      "panorama_id": "1253916414_626400916_23_1784298553",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253916414_626400916_23_1784298553.json",
+      "metadata_sha256": "8370fb99fa4f488019746e121958a7c9cfe4cda8dfb1db031b82b51cdf996250",
+      "longitude": 30.204119579131635,
+      "latitude": 59.933804534537344,
+      "image_id": "o3nErTImkPAY"
+    },
+    {
+      "point_id": "N30",
+      "panorama_id": "1253917150_626406177_23_1784298589",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253917150_626406177_23_1784298589.json",
+      "metadata_sha256": "b2f35228da4f0b68b8d2ed00994280dae8145a2bfe36bed2f14c1413b29e35ad",
+      "longitude": 30.20424295581809,
+      "latitude": 59.93336189077858,
+      "image_id": "d5liZQouMNEH"
+    },
+    {
+      "point_id": "N31",
+      "panorama_id": "1253917485_626412915_23_1784297706",
+      "metadata_file": "источники/южный_бульвар_метаданные/1253917485_626412915_23_1784297706.json",
+      "metadata_sha256": "7de98e1c0f40428e37effd1616649bdb1e0494d9a35548191ed09a7590dd9bb9",
+      "longitude": 30.2042990192505,
+      "latitude": 59.93279499219425,
+      "image_id": "7igYXWyLqFIv"
+    }
+  ]
+}

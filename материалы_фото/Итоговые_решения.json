@@ -1,0 +1,177 @@
+{
+  "source": "explicit_user_message",
+  "confirmation_text": "я подтверждаю все фото",
+  "active_dataset_id": "afe01f330aa605a4",
+  "points": [
+    {
+      "point_id": "P01",
+      "status": "confirmed",
+      "selected_pair_id": "P01_original"
+    },
+    {
+      "point_id": "P02",
+      "status": "confirmed",
+      "selected_pair_id": "P02_original"
+    },
+    {
+      "point_id": "P03",
+      "status": "confirmed",
+      "selected_pair_id": "P03_R3"
+    },
+    {
+      "point_id": "P04",
+      "status": "confirmed",
+      "selected_pair_id": "P04_original"
+    },
+    {
+      "point_id": "P05",
+      "status": "confirmed",
+      "selected_pair_id": "P05_original"
+    },
+    {
+      "point_id": "P06",
+      "status": "confirmed",
+      "selected_pair_id": "P06_original"
+    },
+    {
+      "point_id": "P07",
+      "status": "confirmed",
+      "selected_pair_id": "P07_original"
+    },
+    {
+      "point_id": "P08",
+      "status": "confirmed",
+      "selected_pair_id": "P08_original"
+    },
+    {
+      "point_id": "P09",
+      "status": "confirmed",
+      "selected_pair_id": "P09_R1"
+    },
+    {
+      "point_id": "P10",
+      "status": "confirmed",
+      "selected_pair_id": "P10_original"
+    },
+    {
+      "point_id": "P11",
+      "status": "confirmed",
+      "selected_pair_id": "P11_original"
+    },
+    {
+      "point_id": "P12",
+      "status": "confirmed",
+      "selected_pair_id": "P12_R1"
+    },
+    {
+      "point_id": "P13",
+      "status": "confirmed",
+      "selected_pair_id": "P13_original"
+    },
+    {
+      "point_id": "P14",
+      "status": "confirmed",
+      "selected_pair_id": "P14_original"
+    },
+    {
+      "point_id": "P15",
+      "status": "confirmed",
+      "selected_pair_id": "P15_original"
+    },
+    {
+      "point_id": "P16",
+      "status": "confirmed",
+      "selected_pair_id": "P16_original"
+    },
+    {
+      "point_id": "P17",
+      "status": "confirmed",
+      "selected_pair_id": "P17_original"
+    },
+    {
+      "point_id": "P18",
+      "status": "confirmed",
+      "selected_pair_id": "P18_original"
+    },
+    {
+      "point_id": "P19",
+      "status": "confirmed",
+      "selected_pair_id": "P19_original"
+    },
+    {
+      "point_id": "P20",
+      "status": "confirmed",
+      "selected_pair_id": "P20_original"
+    },
+    {
+      "point_id": "P21",
+      "status": "confirmed",
+      "selected_pair_id": "P21_original"
+    },
+    {
+      "point_id": "P22",
+      "status": "confirmed",
+      "selected_pair_id": "P22_original"
+    },
+    {
+      "point_id": "P23",
+      "status": "confirmed",
+      "selected_pair_id": "P23_R1"
+    },
+    {
+      "point_id": "P24",
+      "status": "confirmed",
+      "selected_pair_id": "P24_original"
+    },
+    {
+      "point_id": "P25",
+      "status": "confirmed",
+      "selected_pair_id": "P25_original"
+    },
+    {
+      "point_id": "P29",
+      "status": "confirmed",
+      "selected_pair_id": "P29_original"
+    },
+    {
+      "point_id": "P30",
+      "status": "confirmed",
+      "selected_pair_id": "P30_original"
+    },
+    {
+      "point_id": "P31",
+      "status": "confirmed",
+      "selected_pair_id": "P31_R1"
+    },
+    {
+      "point_id": "P32",
+      "status": "confirmed",
+      "selected_pair_id": "P32_R1"
+    },
+    {
+      "point_id": "P33",
+      "status": "confirmed",
+      "selected_pair_id": "P33_R1"
+    },
+    {
+      "point_id": "P34",
+      "status": "confirmed",
+      "selected_pair_id": "P34_R1"
+    },
+    {
+      "point_id": "P35",
+      "status": "confirmed",
+      "selected_pair_id": "P35_R1"
+    },
+    {
+      "point_id": "P36",
+      "status": "confirmed",
+      "selected_pair_id": "P36_R2"
+    }
+  ],
+  "excluded_points": [
+    "P26",
+    "P27",
+    "P28"
+  ]
+}

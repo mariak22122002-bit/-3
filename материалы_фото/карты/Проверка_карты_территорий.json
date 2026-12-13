@@ -1,0 +1,28 @@
+{
+  "territories": 5,
+  "types": [
+    "Транзитный узел",
+    "Бульвар",
+    "Сад / сквер",
+    "Двор",
+    "Набережная"
+  ],
+  "photo_points_drawn": 0,
+  "visibility_sectors_drawn": 0,
+  "camera_arrows_drawn": 0,
+  "red_gap_lines_drawn": false,
+  "shoreline_source": "/Users/mariak/Desktop/Для НИР-3/НИР3_тест/материалы_фото/карты/Территории_апробации_уточнённые.geojson",
+  "waterfront_area_m2": 41011.93351587253,
+  "extent_utm": [
+    344492.08977496834,
+    6648727.510985293,
+    346206.4446051746,
+    6649740.19403765
+  ],
+  "png_pixels": [
+    6000,
+    4250
+  ],
+  "dpi": 300,
+  "editable_svg_text": true
+}

@@ -1,0 +1,115 @@
+{
+  "dataset_id": "namyv_v3_64094916664edf44",
+  "passed": true,
+  "qgis_project_reopened": true,
+  "spatial_layer_count": 12,
+  "layer_feature_counts": {
+    "territories": 3,
+    "buildings": 49,
+    "photo_frames": 48,
+    "proposed_cameras": 24,
+    "photo_directions": 48,
+    "water": 3,
+    "visibility_100m": 48,
+    "original_points": 14,
+    "green": 26,
+    "camera_shifts": 7,
+    "roads": 425,
+    "coastlines": 1
+  },
+  "sqlite_integrity_check": "ok",
+  "foreign_key_check": [],
+  "camera_status_counts": {
+    "confirmed": 24
+  },
+  "frame_status_selected_counts": [
+    [
+      "confirmed",
+      1,
+      48
+    ]
+  ],
+  "all_manifest_camera_coordinates_and_azimuths_preserved": true,
+  "all_48_sectors_valid": true,
+  "model_hfov_degrees": 90,
+  "model_cap_m": 100,
+  "model_limitation": "2D building footprints only; no measured photograph depth, tree occlusion, heights or terrain model.",
+  "boundary14_referencewest_symmetric_difference_m2": 0.0,
+  "boundary14_area_m2": 17168.409410174936,
+  "all_8_new_cameras_inside_selected_boundary": true,
+  "all_8_new_cameras_without_fictitious_original_positions": true,
+  "all_24_camera_ids_on_readable_detail_maps": true,
+  "relative_project_data_sources": true,
+  "relative_photos_exist": true,
+  "original_and_shift_layers_hidden": true,
+  "svg_info": {
+    "Двор_и_бульвар_крупно.svg": {
+      "text_nodes": 24,
+      "camera_labels": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N24",
+        "N25",
+        "N26",
+        "N27",
+        "N28",
+        "N29",
+        "N30",
+        "N31"
+      ]
+    },
+    "Карта_Намыва.svg": {
+      "text_nodes": 36,
+      "camera_labels": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N09",
+        "N10",
+        "N11",
+        "N15",
+        "N16",
+        "N17",
+        "N18",
+        "N19",
+        "N20",
+        "N21",
+        "N22",
+        "N23",
+        "N24",
+        "N25",
+        "N26",
+        "N27",
+        "N28",
+        "N29",
+        "N30",
+        "N31"
+      ]
+    },
+    "Набережная_крупно_01.svg": {
+      "text_nodes": 24,
+      "camera_labels": [
+        "N09",
+        "N10",
+        "N11",
+        "N15",
+        "N16",
+        "N17",
+        "N18",
+        "N19",
+        "N20",
+        "N21",
+        "N22",
+        "N23"
+      ]
+    }
+  },
+  "manifest_context_unchanged": true,
+  "manifest_sha256": "cc4513ecfc012223879449eaeff5b39e6ce1de35c7dd623121aee30a3f65daa4",
+  "context_sha256": "a17b9fb837890cc3029ba32bb1060064ad6ecee4435c7afd5b72167bea6db3c7",
+  "visual_maps_reviewed": true,
+  "visual_map_result": "Все три итоговые карты просмотрены: 24 подтверждённые камеры, подписи и направления читаются; границы и координаты сохранены, красных линий смещения нет."
+}

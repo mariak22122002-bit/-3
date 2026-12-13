@@ -1,0 +1,171 @@
+{
+  "version": 4,
+  "scale_mode": "нормы",
+  "norms": {
+    "L1": [
+      0.5,
+      0.25,
+      -2,
+      2
+    ],
+    "L2": [
+      5,
+      5,
+      -1,
+      2
+    ],
+    "L3": [
+      12,
+      6,
+      -2,
+      2
+    ],
+    "C1": [
+      25,
+      10,
+      -2,
+      1
+    ],
+    "W": [
+      0,
+      10,
+      0,
+      1
+    ],
+    "C2": [
+      0,
+      15,
+      0,
+      1
+    ],
+    "D1": [
+      0,
+      10,
+      0,
+      2
+    ],
+    "D2": [
+      20,
+      10,
+      -2,
+      0
+    ]
+  },
+  "stats": {
+    "L1": {
+      "mean": 0.8913495195880358,
+      "std": 0.27028125161211136
+    },
+    "L2": {
+      "mean": 0.18289426430007974,
+      "std": 0.47677014520926386
+    },
+    "L3": {
+      "mean": 13.105786487164528,
+      "std": 6.562490403933913
+    },
+    "C1": {
+      "mean": 41.496724579188914,
+      "std": 29.461416829638544
+    },
+    "W": {
+      "mean": 0.9801629128814986,
+      "std": 2.421395990237908
+    },
+    "C2": {
+      "mean": 13.663265068152588,
+      "std": 13.789298458723502
+    },
+    "D1": {
+      "mean": 10.984869502613522,
+      "std": 12.752853994360066
+    },
+    "D2": {
+      "mean": 19.777142857142856,
+      "std": 1.6938844893860368
+    }
+  },
+  "axis_std": {
+    "VLI": 0.7294813571658441,
+    "B": 0.4088136959445677
+  },
+  "n_photos": 175,
+  "created": "2026-12-12 08:55",
+  "vli_parts": {
+    "L1": 1,
+    "L2": 1,
+    "L3": 1
+  },
+  "b_parts": {
+    "C1": 1,
+    "W": 1,
+    "C2": 1,
+    "D1": -1,
+    "D2": 1
+  },
+  "log_parts": [
+    "L2"
+  ],
+  "vli_weights": {
+    "L1": 1.0,
+    "L2": 1.0,
+    "L3": 2.0
+  },
+  "b_weights": {
+    "C1": 2.0,
+    "W": 1.0,
+    "C2": 1.0,
+    "D1": 1.0,
+    "D2": 1.0
+  },
+  "params": {
+    "MODE": "calibration",
+    "WORK_LONG_SIDE": 1024,
+    "SEG_SHORT_SIDE": 1024,
+    "MODEL_ID": "model",
+    "PANOPTIC_THRESHOLD": 0.5,
+    "MIN_OBJECT_SHARE": 0.001,
+    "USE_TEXT_DETECTOR": true,
+    "TEXT_MIN_SIZE": 20,
+    "CANNY_BLUR": 5,
+    "CANNY_LOW": 28,
+    "CANNY_HIGH": 69,
+    "L3_MIN_AREA": 0.1,
+    "D1_CELL": 32,
+    "D1_SCALE": 2,
+    "D1_QUALITY": 0.01,
+    "D1_MIN_DIST": 3,
+    "D1_MAX_POINTS": 0,
+    "D1_GROUND_NORM": 10,
+    "MASK_DILATE_PX": 4,
+    "MASK_WARN_SHARE": 30,
+    "SCALE_MODE": "нормы",
+    "NORMS": "{'L1': (0.5, 0.25, -2, 2), 'L2': (5, 5, -1, 2), 'L3': (12, 6, -2, 2), 'C1': (25, 10, -2, 1), 'W': (0, 10, 0, 1), 'C2': (0, 15, 0, 1), 'D1': (0, 10, 0, 2), 'D2': (20, 10, -2, 0)}",
+    "EXPERT_SHIFT": 0.25,
+    "USE_WEIGHTS": true,
+    "SKY_WEIGHT": 1,
+    "AXIS_NORMALIZE": true,
+    "Z_CLIP": 3.0,
+    "STANDARDIZE_AXES": true,
+    "BORDER_ZONE": 0.15,
+    "WEIGHT_CHECK_LIMIT": 0.2,
+    "USE_PEOPLE": true,
+    "WALK_MINUTES": 2,
+    "R_WALK": 160,
+    "METRO_CAP": 1200,
+    "SNAP_MAX": 80,
+    "STOP_MERGE": 30,
+    "STOP_CAP": 1000,
+    "SAMPLE_STEP": 50,
+    "PEOPLE_NORMS": "{'A': (10, 10, -1, 2), 'S': (500, 250, -1, 2), 'M': (800, 400, -1, 2)}",
+    "PEOPLE_WEIGHTS": "{'A': 0.5, 'S': 1, 'M': 2}",
+    "PEOPLE_LEVELS": "[(-0.5, 'низкая'), (0.5, 'средняя'), (1.25, 'высокая'), (inf, 'очень высокая')]",
+    "PARK_RADIUS": 20,
+    "PARK_BUFFER_MIN": 2,
+    "PARK_SAMPLE": 2,
+    "SCENARIOS": "[('Приморская', 0, 'материалы_фото/photo_manifest.json'), ('Намыв', 36, 'Намыв/материалы_фото/photo_manifest.json'), ('Историческая', 67, 'Историческая/материалы_фото/photo_manifest.json')]",
+    "PHOTO_MANIFESTS": "{'Приморская': 'b7e7b55809b852ca9cb8b6e8d8d0f1f286224776513f245beb3480bdeed17d74', 'Намыв': 'cc4513ecfc012223879449eaeff5b39e6ce1de35c7dd623121aee30a3f65daa4', 'Историческая': '1ba8c8c02e4d104f00e1332eaa8a7edda300aab37ba6908f2fc6e2422ab37a12'}",
+    "PHOTO_DATASET_IDS": "{'Приморская': 'afe01f330aa605a4', 'Намыв': 'namyv_v3_64094916664edf44', 'Историческая': 'historic_v3_a4d20933b70bf072'}",
+    "PHOTO_FRAMES": "{'Историческая': 61, 'Намыв': 48, 'Приморская': 66}"
+  }
+}

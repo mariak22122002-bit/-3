@@ -1,0 +1,1096 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "1419130434",
+        "osm_id": 1419130434,
+        "node_count": 16,
+        "length_m": 648.98,
+        "start": [
+          30.1994124,
+          59.9299162
+        ],
+        "end": [
+          30.190655,
+          59.9336367
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1994124,
+            59.9299162
+          ],
+          [
+            30.1978299,
+            59.9303637
+          ],
+          [
+            30.1970811,
+            59.9305771
+          ],
+          [
+            30.1966792,
+            59.9306917
+          ],
+          [
+            30.1959819,
+            59.9309121
+          ],
+          [
+            30.1953971,
+            59.9311352
+          ],
+          [
+            30.1944369,
+            59.9315356
+          ],
+          [
+            30.1943891,
+            59.9315577
+          ],
+          [
+            30.1937229,
+            59.9318659
+          ],
+          [
+            30.1928168,
+            59.9322855
+          ],
+          [
+            30.192532,
+            59.9324461
+          ],
+          [
+            30.1918692,
+            59.9328197
+          ],
+          [
+            30.1918298,
+            59.9328419
+          ],
+          [
+            30.1915252,
+            59.9330397
+          ],
+          [
+            30.191052,
+            59.9333471
+          ],
+          [
+            30.190655,
+            59.9336367
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "1420724632",
+        "osm_id": 1420724632,
+        "node_count": 2,
+        "length_m": 11.68,
+        "start": [
+          30.1923662,
+          59.9323823
+        ],
+        "end": [
+          30.192532,
+          59.9324461
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1923662,
+            59.9323823
+          ],
+          [
+            30.192532,
+            59.9324461
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "1420724633",
+        "osm_id": 1420724633,
+        "node_count": 19,
+        "length_m": 344.89,
+        "start": [
+          30.1943891,
+          59.9315577
+        ],
+        "end": [
+          30.190655,
+          59.9336367
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1943891,
+            59.9315577
+          ],
+          [
+            30.1940694,
+            59.9315477
+          ],
+          [
+            30.193871,
+            59.9315343
+          ],
+          [
+            30.1937824,
+            59.9315423
+          ],
+          [
+            30.1933946,
+            59.9316766
+          ],
+          [
+            30.1928276,
+            59.9318729
+          ],
+          [
+            30.1927525,
+            59.9319052
+          ],
+          [
+            30.1926801,
+            59.9319589
+          ],
+          [
+            30.1925191,
+            59.9321296
+          ],
+          [
+            30.1923662,
+            59.9323823
+          ],
+          [
+            30.1916313,
+            59.9325583
+          ],
+          [
+            30.1915321,
+            59.9325906
+          ],
+          [
+            30.1914623,
+            59.9326255
+          ],
+          [
+            30.1908619,
+            59.9330967
+          ],
+          [
+            30.1907328,
+            59.933198
+          ],
+          [
+            30.1906899,
+            59.9332584
+          ],
+          [
+            30.1906657,
+            59.9334157
+          ],
+          [
+            30.1906577,
+            59.9335339
+          ],
+          [
+            30.190655,
+            59.9336367
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "1540847449",
+        "osm_id": 1540847449,
+        "node_count": 2,
+        "length_m": 27.96,
+        "start": [
+          30.1933946,
+          59.9316766
+        ],
+        "end": [
+          30.1937229,
+          59.9318659
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1933946,
+            59.9316766
+          ],
+          [
+            30.1937229,
+            59.9318659
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "1540847450",
+        "osm_id": 1540847450,
+        "node_count": 2,
+        "length_m": 37.62,
+        "start": [
+          30.1908619,
+          59.9330967
+        ],
+        "end": [
+          30.1915252,
+          59.9330397
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1908619,
+            59.9330967
+          ],
+          [
+            30.1915252,
+            59.9330397
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_00",
+        "route_id": "1419130434",
+        "longitude": 30.1994124,
+        "latitude": 59.92991620000001,
+        "along_route_m": 0,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1994124,
+          59.92991620000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_01",
+        "route_id": "1419130434",
+        "longitude": 30.19894493742046,
+        "latitude": 59.9300483925159,
+        "along_route_m": 30,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19894493742046,
+          59.9300483925159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_02",
+        "route_id": "1419130434",
+        "longitude": 30.19847747115134,
+        "latitude": 59.93018058334534,
+        "along_route_m": 60,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19847747115134,
+          59.93018058334534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_03",
+        "route_id": "1419130434",
+        "longitude": 30.198010001192642,
+        "latitude": 59.930312772488314,
+        "along_route_m": 90,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.198010001192642,
+          59.930312772488314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_04",
+        "route_id": "1419130434",
+        "longitude": 30.19754307257498,
+        "latitude": 59.930445443584446,
+        "along_route_m": 120,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19754307257498,
+          59.930445443584446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_05",
+        "route_id": "1419130434",
+        "longitude": 30.197076482482508,
+        "latitude": 59.93057841667612,
+        "along_route_m": 150,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.197076482482508,
+          59.93057841667612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_06",
+        "route_id": "1419130434",
+        "longitude": 30.196611808761826,
+        "latitude": 59.93071300106383,
+        "along_route_m": 180,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.196611808761826,
+          59.93071300106383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_07",
+        "route_id": "1419130434",
+        "longitude": 30.1961577764393,
+        "latitude": 59.93085651025549,
+        "along_route_m": 210,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1961577764393,
+          59.93085651025549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_08",
+        "route_id": "1419130434",
+        "longitude": 30.195720199446484,
+        "latitude": 59.93101193892174,
+        "along_route_m": 240,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.195720199446484,
+          59.93101193892174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_09",
+        "route_id": "1419130434",
+        "longitude": 30.195296550579126,
+        "latitude": 59.93117712954048,
+        "along_route_m": 270,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.195296550579126,
+          59.93117712954048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_10",
+        "route_id": "1419130434",
+        "longitude": 30.19488384171809,
+        "latitude": 59.931349228977396,
+        "along_route_m": 300,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19488384171809,
+          59.931349228977396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_11",
+        "route_id": "1419130434",
+        "longitude": 30.194471128590575,
+        "latitude": 59.93152132708787,
+        "along_route_m": 330,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.194471128590575,
+          59.93152132708787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_12",
+        "route_id": "1419130434",
+        "longitude": 30.194075072573323,
+        "latitude": 59.931702977716924,
+        "along_route_m": 360,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.194075072573323,
+          59.931702977716924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_13",
+        "route_id": "1419130434",
+        "longitude": 30.193680553933504,
+        "latitude": 59.9318855101454,
+        "along_route_m": 390,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.193680553933504,
+          59.9318855101454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_14",
+        "route_id": "1419130434",
+        "longitude": 30.19328619737868,
+        "latitude": 59.932068131920985,
+        "along_route_m": 420,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19328619737868,
+          59.932068131920985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_15",
+        "route_id": "1419130434",
+        "longitude": 30.1928918364912,
+        "latitude": 59.93225075248151,
+        "along_route_m": 450,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1928918364912,
+          59.93225075248151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_16",
+        "route_id": "1419130434",
+        "longitude": 30.192527937545744,
+        "latitude": 59.93244838991686,
+        "along_route_m": 480,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.192527937545744,
+          59.93244838991686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_17",
+        "route_id": "1419130434",
+        "longitude": 30.19217111591842,
+        "latitude": 59.93264952074409,
+        "along_route_m": 510,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19217111591842,
+          59.93264952074409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_18",
+        "route_id": "1419130434",
+        "longitude": 30.191815529881154,
+        "latitude": 59.93285116674521,
+        "along_route_m": 540,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.191815529881154,
+          59.93285116674521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_19",
+        "route_id": "1419130434",
+        "longitude": 30.191487406484754,
+        "latitude": 59.933064251683746,
+        "along_route_m": 570,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.191487406484754,
+          59.933064251683746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_20",
+        "route_id": "1419130434",
+        "longitude": 30.19115935061264,
+        "latitude": 59.9332773635933,
+        "along_route_m": 600,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19115935061264,
+          59.9332773635933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_21",
+        "route_id": "1419130434",
+        "longitude": 30.190847380787037,
+        "latitude": 59.93349636457974,
+        "along_route_m": 630,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.190847380787037,
+          59.93349636457974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1419130434_22",
+        "route_id": "1419130434",
+        "longitude": 30.190655,
+        "latitude": 59.93363669999999,
+        "along_route_m": 648.98,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.190655,
+          59.93363669999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724632_00",
+        "route_id": "1420724632",
+        "longitude": 30.1923662,
+        "latitude": 59.932382299999986,
+        "along_route_m": 0,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1923662,
+          59.932382299999986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724632_01",
+        "route_id": "1420724632",
+        "longitude": 30.192531999999996,
+        "latitude": 59.9324461,
+        "along_route_m": 11.68,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.192531999999996,
+          59.9324461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_00",
+        "route_id": "1420724633",
+        "longitude": 30.1943891,
+        "latitude": 59.9315577,
+        "along_route_m": 0,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1943891,
+          59.9315577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_01",
+        "route_id": "1420724633",
+        "longitude": 30.19385518333859,
+        "latitude": 59.93153572814563,
+        "along_route_m": 30,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19385518333859,
+          59.93153572814563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_02",
+        "route_id": "1420724633",
+        "longitude": 30.193401625068162,
+        "latitude": 59.931674167150824,
+        "along_route_m": 60,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.193401625068162,
+          59.931674167150824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_03",
+        "route_id": "1420724633",
+        "longitude": 30.192959939383485,
+        "latitude": 59.93182708346117,
+        "along_route_m": 90,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.192959939383485,
+          59.93182708346117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_04",
+        "route_id": "1420724633",
+        "longitude": 30.192616900058496,
+        "latitude": 59.932025907876834,
+        "along_route_m": 120,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.192616900058496,
+          59.932025907876834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_05",
+        "route_id": "1420724633",
+        "longitude": 30.192429606355642,
+        "latitude": 59.93227750791739,
+        "along_route_m": 150,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.192429606355642,
+          59.93227750791739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_06",
+        "route_id": "1420724633",
+        "longitude": 30.192078864701315,
+        "latitude": 59.9324511141755,
+        "along_route_m": 180,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.192078864701315,
+          59.9324511141755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_07",
+        "route_id": "1420724633",
+        "longitude": 30.191597170421666,
+        "latitude": 59.9325694127715,
+        "along_route_m": 210,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.191597170421666,
+          59.9325694127715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_08",
+        "route_id": "1420724633",
+        "longitude": 30.19126808495798,
+        "latitude": 59.93277792372035,
+        "along_route_m": 240,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19126808495798,
+          59.93277792372035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_09",
+        "route_id": "1420724633",
+        "longitude": 30.190978998278656,
+        "latitude": 59.933004801368256,
+        "along_route_m": 270,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.190978998278656,
+          59.933004801368256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_10",
+        "route_id": "1420724633",
+        "longitude": 30.190706058855,
+        "latitude": 59.93323564956555,
+        "along_route_m": 300,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.190706058855,
+          59.93323564956555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_11",
+        "route_id": "1420724633",
+        "longitude": 30.190659789468388,
+        "latitude": 59.93350302820299,
+        "along_route_m": 330,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.190659789468388,
+          59.93350302820299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1420724633_12",
+        "route_id": "1420724633",
+        "longitude": 30.190655,
+        "latitude": 59.93363669999999,
+        "along_route_m": 344.89,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.190655,
+          59.93363669999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1540847449_00",
+        "route_id": "1540847449",
+        "longitude": 30.1933946,
+        "latitude": 59.93167659999999,
+        "along_route_m": 0,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1933946,
+          59.93167659999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1540847449_01",
+        "route_id": "1540847449",
+        "longitude": 30.1937229,
+        "latitude": 59.93186589999999,
+        "along_route_m": 27.96,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1937229,
+          59.93186589999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1540847450_00",
+        "route_id": "1540847450",
+        "longitude": 30.190861899999998,
+        "latitude": 59.933096699999986,
+        "along_route_m": 0,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.190861899999998,
+          59.933096699999986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1540847450_01",
+        "route_id": "1540847450",
+        "longitude": 30.19139080599003,
+        "latitude": 59.93305124929646,
+        "along_route_m": 30,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.19139080599003,
+          59.93305124929646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query_id": "R1540847450_02",
+        "route_id": "1540847450",
+        "longitude": 30.1915252,
+        "latitude": 59.93303969999998,
+        "along_route_m": 37.62,
+        "purpose": "panorama_availability_query_only",
+        "deduplicate_panorama_ids": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1915252,
+          59.93303969999998
+        ]
+      }
+    }
+  ]
+}

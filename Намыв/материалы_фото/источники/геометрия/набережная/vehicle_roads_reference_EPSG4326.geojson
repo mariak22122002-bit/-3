@@ -1,0 +1,566 @@
+{
+  "type": "FeatureCollection",
+  "name": "vehicle_roads_reference_EPSG4326",
+  "coordinate_reference_system": "EPSG:4326",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 874598515,
+        "highway": "service",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.185461715138416,
+            59.938756557095594
+          ],
+          [
+            30.1856071,
+            59.93856609999999
+          ],
+          [
+            30.185827,
+            59.9383941
+          ],
+          [
+            30.186081100000003,
+            59.93830209999999
+          ],
+          [
+            30.186791,
+            59.93755269999998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1141712475,
+        "highway": "residential",
+        "name": "набережная Миклухо-Маклая",
+        "surface": "asphalt",
+        "lanes": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1988213,
+            59.9301368
+          ],
+          [
+            30.1983817,
+            59.930254
+          ],
+          [
+            30.196636400000003,
+            59.93080179999998
+          ],
+          [
+            30.1952657,
+            59.93127359999998
+          ],
+          [
+            30.194474400000004,
+            59.9315948
+          ],
+          [
+            30.193779700000004,
+            59.931901200000006
+          ],
+          [
+            30.1928705,
+            59.93234729999999
+          ],
+          [
+            30.191975300000003,
+            59.9328646
+          ],
+          [
+            30.191663,
+            59.93307199999998
+          ],
+          [
+            30.1909188,
+            59.93357039999997
+          ],
+          [
+            30.1907828,
+            59.933667999999976
+          ],
+          [
+            30.1906439,
+            59.93376760000001
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1159369309,
+        "highway": "residential",
+        "name": "улица Чирикова",
+        "surface": "asphalt",
+        "lanes": "2",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.19924815020816,
+            59.930646788716516
+          ],
+          [
+            30.199165700000002,
+            59.930538000000006
+          ],
+          [
+            30.198931,
+            59.93025490000001
+          ],
+          [
+            30.1988213,
+            59.9301368
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1312571918,
+        "highway": "residential",
+        "name": "бульвар Александра Грина",
+        "surface": "asphalt",
+        "lanes": "2",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.191663,
+            59.93307199999998
+          ],
+          [
+            30.1920346,
+            59.933164799999986
+          ],
+          [
+            30.1926446,
+            59.9333141
+          ],
+          [
+            30.19288488864221,
+            59.933372847146565
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1320089387,
+        "highway": "residential",
+        "name": "улица Чирикова",
+        "surface": "asphalt",
+        "lanes": "2",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.198995700000005,
+            59.93008589999999
+          ],
+          [
+            30.199104100000003,
+            59.93020999999998
+          ],
+          [
+            30.19933403957785,
+            59.9304844893754
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1333700781,
+        "highway": "residential",
+        "name": "бульвар Александра Грина",
+        "surface": "asphalt",
+        "lanes": "2",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.19222332250041,
+            59.93387536085882
+          ],
+          [
+            30.1920742,
+            59.93384050000001
+          ],
+          [
+            30.191265800000004,
+            59.93365159999998
+          ],
+          [
+            30.1909188,
+            59.93357039999997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1419130466,
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.194998760531515,
+            59.93224098670218
+          ],
+          [
+            30.1950994,
+            59.93217129999999
+          ],
+          [
+            30.1956519,
+            59.93187700000001
+          ],
+          [
+            30.1962125,
+            59.93159879999999
+          ],
+          [
+            30.1970011,
+            59.93134609999998
+          ],
+          [
+            30.1980579,
+            59.9310666
+          ],
+          [
+            30.198469621026838,
+            59.931016528214876
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1446971042,
+        "highway": "residential",
+        "name": "набережная Миклухо-Маклая",
+        "surface": "asphalt",
+        "lanes": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.198995700000005,
+            59.93008589999999
+          ],
+          [
+            30.1988213,
+            59.9301368
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1446971043,
+        "highway": "residential",
+        "name": "набережная Миклухо-Маклая",
+        "surface": "asphalt",
+        "lanes": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1990625902671,
+            59.930067462833485
+          ],
+          [
+            30.198995700000005,
+            59.93008589999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1461840238,
+        "highway": "residential",
+        "name": "улица Чирикова",
+        "surface": "asphalt",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1879147,
+            59.937910499999994
+          ],
+          [
+            30.188163529531383,
+            59.93793661122155
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1461840239,
+        "highway": "residential",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.187748321957823,
+            59.93837085829768
+          ],
+          [
+            30.187790999999997,
+            59.93825939999999
+          ],
+          [
+            30.1879147,
+            59.937910499999994
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1462109008,
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.187790999999997,
+            59.93825939999999
+          ],
+          [
+            30.18785118756664,
+            59.938263276949016
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1462367550,
+        "highway": "service",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.186081100000003,
+            59.93830209999999
+          ],
+          [
+            30.186977700000003,
+            59.938402100000005
+          ],
+          [
+            30.1870944,
+            59.938424999999995
+          ],
+          [
+            30.1872984,
+            59.93852519999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1462367552,
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1923547,
+            59.93358169999998
+          ],
+          [
+            30.192550411696054,
+            59.93362691215329
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1462367553,
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1920742,
+            59.93384050000001
+          ],
+          [
+            30.1923547,
+            59.93358169999998
+          ],
+          [
+            30.1926446,
+            59.9333141
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1462367556,
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.187072899999997,
+            59.93850359999998
+          ],
+          [
+            30.1872984,
+            59.93852519999999
+          ],
+          [
+            30.187575383652142,
+            59.93855172295019
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1462367557,
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.1879147,
+            59.937910499999994
+          ],
+          [
+            30.187732700000005,
+            59.93788749999998
+          ],
+          [
+            30.1875168,
+            59.93785059999997
+          ],
+          [
+            30.1871681,
+            59.93778739999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1548272586,
+        "highway": "service",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.186791,
+            59.93755269999998
+          ],
+          [
+            30.186746999999997,
+            59.9372936
+          ],
+          [
+            30.189549900000003,
+            59.93463989999999
+          ],
+          [
+            30.190078300000003,
+            59.934182999999976
+          ],
+          [
+            30.1903412,
+            59.93397869999999
+          ],
+          [
+            30.1906439,
+            59.93376760000001
+          ]
+        ]
+      }
+    }
+  ]
+}
