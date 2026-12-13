@@ -1,0 +1,99 @@
+{
+  "checked_at_utc": "2026-12-10T06:15:29.239735+00:00",
+  "dataset_id": "historic_v1_5174ecb9e3ebea28",
+  "scope": "Visual inspection of all nine final PNG maps using 1600px-wide review copies; original PNGs were not changed. Manifest/HTML were not read or modified for this visual pass.",
+  "checked_file_count": 9,
+  "passed": true,
+  "blocking_findings": [],
+  "overall_observations": [
+    "Все заголовки, счётчики31камера/62кадра/0подтверждений/31предложение, легенды и примечания модели полностью помещаются на листах.",
+    "НомераH01–H31 читаются. На общей карте сад плотный, но подробная карта пространства9 и два подлиста разносит подписи читаемо; обязательной правки не требуется.",
+    "Стрелки направлений, шкалы и стрелки севера различимы. Красных линий смещений нет.",
+    "Секторы в парке накладываются плотно; подписи и стрелки остаются видны. Подпись прямо указывает условную2Dмодель,90°,100м, отсутствие учёта деревьев/высот и измеренной глубины.",
+    "Геометрии, уходящие за рамку отдельных крупных планов, выглядят как ожидаемая обрезка подлиста; заголовки, номера камер и легенды не обрезаны."
+  ],
+  "files": [
+    {
+      "file": "Историческая_пространство_06.png",
+      "sha256": "f232e6c5854e06b2c13eb4235f80d7d08edefe024ca4150da365166c5791441a",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Историческая_пространство_07.png",
+      "sha256": "3cf9f51eb10bb32c1fcd169d5c6a26575ee2f4b2166dffa14ef60a65a598a304",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Историческая_пространство_08.png",
+      "sha256": "88b9933f5bbbe7ec0cd2d2deefa6d818231d014e31765ff420a57ab6936a2f35",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Историческая_пространство_09.png",
+      "sha256": "1e4568ae37013d0c339afe1c83af355fef975443640f9369ce3092a74540c54c",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Историческая_пространство_09_лист_01.png",
+      "sha256": "75b8f09c7d47e8e2c98337861ab19928bcad749ac3364d764fff635cafffb102",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Историческая_пространство_09_лист_02.png",
+      "sha256": "9f2447a5cf2804075db7423aab1e36bf9a3a63aec5db66f75179f2af92c51158",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Историческая_пространство_10.png",
+      "sha256": "777be2bf5f3f9ea8fe388f48eb264f26fee7a12350fb403d839508c0b4f5fd63",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Историческая_пространство_10_лист_01.png",
+      "sha256": "62892a63bfbd55a889e68caa07ce5d237b6fbb3fab70bed0b2ff97e3b7b1864d",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    },
+    {
+      "file": "Карта_Исторической.png",
+      "sha256": "3db2a9b97364a09fc8f3778a2736e4fe34a856d407901437e21d382a8cfdb7cc",
+      "title_fully_visible": true,
+      "legend_and_model_note_fully_visible": true,
+      "camera_numbers_readable": true,
+      "red_shift_lines_present": false,
+      "blocking_findings": []
+    }
+  ],
+  "original_pngs_modified": false
+}

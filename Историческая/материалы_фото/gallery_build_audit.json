@@ -1,0 +1,26 @@
+{
+  "output": "/Users/mariak/Documents/ChatGPT/НИР/output/historic_approved/staging/Историческая/материалы_фото/Историческая_подтверждённые_фото.html",
+  "dataset_id": "historic_v3_a4d20933b70bf072",
+  "manifest_fingerprint": "b6260269d4fbfdd0e6bd2108ae43b284a0510087cc9c3c6d5de9fc44df78b8a1",
+  "points": 31,
+  "photo_frames": 61,
+  "photo_pairs": 30,
+  "single_frames": 1,
+  "photographed_points": 31,
+  "camera_unavailable_points": [],
+  "preview_dimensions": [
+    640,
+    360
+  ],
+  "all_photo_hashes_verified": true,
+  "all_previews_embedded": true,
+  "default_status_counts": {
+    "change_direction": 0,
+    "confirmed": 31,
+    "excluded": 0,
+    "pending": 0,
+    "replace_point": 0
+  },
+  "selected_for_analysis_by_default": 61,
+  "html_sha256": "e0b9204cfe258bd04c0a7d8559f16bbe7394e19af2e1ae0d895b12b1d2c9a576"
+}

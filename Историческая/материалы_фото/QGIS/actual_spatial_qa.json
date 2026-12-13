@@ -1,0 +1,266 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-10T21:09:50.702855+00:00",
+  "project_dir": "/Users/mariak/Documents/ChatGPT/НИР/output/historic_approved/staging/Историческая",
+  "visual_maps_reviewed": true,
+  "dataset_id": "historic_v3_a4d20933b70bf072",
+  "source_point_count": 31,
+  "active_cameras": 31,
+  "active_frames": 61,
+  "active_pairs": 30,
+  "active_single_frames": 1,
+  "confirmed_pairs": 30,
+  "pending_pairs": 0,
+  "confirmed_single_frames": 1,
+  "pending_single_frames": 0,
+  "confirmed_points": 31,
+  "pending_points": 0,
+  "selected_frames": 61,
+  "unavailable_point_ids": [],
+  "all_photo_sha256_verified": true,
+  "structural_checks_passed": true,
+  "all_source_coordinates_preserved": true,
+  "all_actual_camera_coordinates_and_azimuths_preserved": true,
+  "layer_feature_counts": {
+    "territories": 5,
+    "photo_frames": 61,
+    "proposed_cameras": 31,
+    "photo_directions": 61,
+    "water": 7,
+    "coastlines": 7,
+    "visibility_100m": 61,
+    "roads": 2689,
+    "original_points": 31,
+    "green": 712,
+    "camera_shifts": 31,
+    "buildings": 981
+  },
+  "spatial_layer_count": 12,
+  "qgis_project_reopened": true,
+  "sqlite_integrity_check": "ok",
+  "foreign_key_check": [],
+  "relative_project_data_sources": true,
+  "relative_photo_links_resolve": true,
+  "source_and_shift_layers_hidden": true,
+  "boundary_comparison": {
+    "6": {
+      "area_m2": 4065.391297698021,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    },
+    "7": {
+      "area_m2": 11603.683374524117,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    },
+    "8": {
+      "area_m2": 6314.205174028873,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    },
+    "9": {
+      "area_m2": 16622.59010964632,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    },
+    "10": {
+      "area_m2": 32617.129925191402,
+      "symmetric_difference_m2": 0.0,
+      "unchanged": true
+    }
+  },
+  "boundaries_unchanged": true,
+  "camera_boundary_warnings": [
+    {
+      "point_id": "H02",
+      "site_id": 6,
+      "outside_distance_m": 3.843076162688858
+    }
+  ],
+  "valid_sector_count": 61,
+  "invalid_sector_count": 0,
+  "invalid_sectors": [],
+  "all_source_positions_have_photo_sets": true,
+  "all_source_positions_have_photo_pairs": false,
+  "explicit_single_frame_points": [
+    "H10"
+  ],
+  "all_model_sectors_available": true,
+  "complete_visibility_model_without_warnings": false,
+  "maximum_vertex_geodesic_radius_m": 100.00000000546174,
+  "maximum_building_overlap_m2": 0.00010576666392125844,
+  "model_hfov_degrees": 90,
+  "model_cap_m": 100,
+  "model_limitation": "Условная 2D-модель по контурам зданий; реальная глубина фотографий, деревья и высоты не измерены.",
+  "maps": {
+    "Карта_Исторической.png": {
+      "detail": false,
+      "camera_labels": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H26",
+        "H27",
+        "H28",
+        "H29",
+        "H30",
+        "H31"
+      ],
+      "editable_text_nodes": 43,
+      "distinct_frame_direction_symbols": 61,
+      "direction_group_elements": 61,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_06.png": {
+      "detail": true,
+      "camera_labels": [
+        "H01",
+        "H02",
+        "H03"
+      ],
+      "editable_text_nodes": 15,
+      "distinct_frame_direction_symbols": 6,
+      "direction_group_elements": 6,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_07.png": {
+      "detail": true,
+      "camera_labels": [
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09"
+      ],
+      "editable_text_nodes": 18,
+      "distinct_frame_direction_symbols": 12,
+      "direction_group_elements": 12,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_08.png": {
+      "detail": true,
+      "camera_labels": [
+        "H10",
+        "H11",
+        "H12",
+        "H13"
+      ],
+      "editable_text_nodes": 16,
+      "distinct_frame_direction_symbols": 7,
+      "direction_group_elements": 7,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_09.png": {
+      "detail": true,
+      "camera_labels": [
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H26"
+      ],
+      "editable_text_nodes": 25,
+      "distinct_frame_direction_symbols": 26,
+      "direction_group_elements": 26,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_09_лист_01.png": {
+      "detail": true,
+      "camera_labels": [
+        "H14",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H22",
+        "H24",
+        "H25",
+        "H26"
+      ],
+      "editable_text_nodes": 22,
+      "distinct_frame_direction_symbols": 20,
+      "direction_group_elements": 20,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_09_лист_02.png": {
+      "detail": true,
+      "camera_labels": [
+        "H15",
+        "H21",
+        "H23"
+      ],
+      "editable_text_nodes": 15,
+      "distinct_frame_direction_symbols": 6,
+      "direction_group_elements": 6,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_10.png": {
+      "detail": true,
+      "camera_labels": [
+        "H27",
+        "H28",
+        "H29",
+        "H30",
+        "H31"
+      ],
+      "editable_text_nodes": 17,
+      "distinct_frame_direction_symbols": 10,
+      "direction_group_elements": 10,
+      "label_collision_count": 0
+    },
+    "Историческая_пространство_10_лист_01.png": {
+      "detail": true,
+      "camera_labels": [
+        "H27",
+        "H28",
+        "H29",
+        "H30",
+        "H31"
+      ],
+      "editable_text_nodes": 17,
+      "distinct_frame_direction_symbols": 10,
+      "direction_group_elements": 10,
+      "label_collision_count": 0
+    }
+  },
+  "all_active_camera_ids_on_overview_and_details": true,
+  "all_frame_direction_symbols_present": true,
+  "svg_text_editable": true,
+  "inputs_and_photos_unchanged": true,
+  "manifest_sha256": "1ba8c8c02e4d104f00e1332eaa8a7edda300aab37ba6908f2fc6e2422ab37a12",
+  "context_sha256": "309ef18dff3c19fbc84b39a0ef0915e44339654035c0c414840c5058c9e5b9ea",
+  "summary": "Структура файлов проверена. Есть пространственные предупреждения: карта видимости не должна считаться полной без их рассмотрения.",
+  "visual_map_result": "Просмотрены окончательная общая карта и изменённый крупный план06: все31точка подтверждены, подписи и легенды читаются, H03 показана сплошными секторами; красных линий нет. Геометрия прочих участков не изменялась."
+}

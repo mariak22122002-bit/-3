@@ -1,0 +1,20 @@
+{
+  "installed": true,
+  "dataset_id": "historic_v3_a4d20933b70bf072",
+  "project": "/Users/mariak/Desktop/Для НИР-3/НИР3_тест/Историческая",
+  "frames": 61,
+  "selected_frames": 61,
+  "confirmed_pairs": 30,
+  "confirmed_single_frames": 1,
+  "confirmed_points": 31,
+  "pending_pairs": 0,
+  "all_61_jpg_and_capture_metadata_unchanged": true,
+  "all_installed_photo_sha256_verified": true,
+  "old_versions_archived": true,
+  "global_code_and_notebook_unchanged": true,
+  "protected_territories_unchanged": true,
+  "ready_for_full_analysis": true,
+  "readiness_scope": "photo_materials_only",
+  "analysis_started": false,
+  "gallery": "/Users/mariak/Desktop/Для НИР-3/НИР3_тест/Историческая/материалы_фото/Историческая_подтверждённые_фото.html"
+}

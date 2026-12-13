@@ -1,0 +1,64 @@
+{
+  "dataset_id": "historic_v3_a4d20933b70bf072",
+  "original_points": 31,
+  "spaces": {
+    "6": "Транзитный узел у станции Василеостровская",
+    "7": "Пешеходные 6–7-я линии Васильевского острова",
+    "8": "Двор в исторической застройке Васильевского острова",
+    "9": "Румянцевский сад",
+    "10": "Набережная Лейтенанта Шмидта"
+  },
+  "active_cameras": 31,
+  "active_pairs": 30,
+  "frames": 61,
+  "confirmed_pairs": 30,
+  "pending_pairs": 0,
+  "selected_frames": 61,
+  "all_source_photos_sha256_verified": true,
+  "all_active_pairs_visually_reviewed": true,
+  "camera_duplicates": {},
+  "photo_dates": {
+    "2024-08": 10,
+    "2026-07": 25,
+    "2023-08": 20,
+    "2019-07": 6
+  },
+  "ready_for_review": true,
+  "ready_for_full_analysis": true,
+  "readiness_scope": "photo_materials_only",
+  "note": "Все31точка подтверждены:30пар и1одиночныйкадрH10, всего61фото. ПоследняяH03 подтверждена явным сообщением в чате. Фотоматериалы готовы к апробации; расчёт показателей не запускался.",
+  "gallery_smoke_passed": true,
+  "qgis_project_reopened": true,
+  "all_maps_visually_reviewed": true,
+  "original_points_preserved": true,
+  "all_31_pairs_pending": true,
+  "max_camera_shift_m": 39.06,
+  "remaining_checks": [],
+  "current_gallery": "Историческая_подтверждённые_фото.html",
+  "active_points": 31,
+  "active_sets": 31,
+  "confirmed_single_frames": 1,
+  "confirmed_points": 31,
+  "human_review_pending_points": [],
+  "point_exceptions": {
+    "H10": {
+      "allowed_photo_numbers": [
+        1
+      ],
+      "reason": "Пользователь просит оставить только левый, более информативный кадр H10. Обратный кадр не используется и не подменяется дубликатом.",
+      "authorization": {
+        "origin": "explicit_user_review",
+        "source_file": "Решения_Историческая_пользователь.json",
+        "source_sha256": "0d4a41ffefc7acfefa54f56476195e8b8da2bd200360eefab04d875c610a1b75",
+        "comment": "а можно оставить только левый кадр? на мой взгляд более информативный, возможно для каких то точек действительно стоит делать такое исключение "
+      }
+    }
+  },
+  "all_photo_sets_visually_reviewed": true,
+  "confirmed_frames": 61,
+  "pending_frames": 0,
+  "pending_points": 0,
+  "pending_single_frames": 0,
+  "analysis_started": false,
+  "all_61_photo_sha256_verified": true
+}
