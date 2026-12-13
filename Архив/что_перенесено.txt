@@ -1,0 +1,24 @@
+
+2026-12-07 04:34
+NIR3_visual_load_v2.ipynb  →  Архив/ноутбуки прежних версий/NIR3_visual_load_v2.ipynb
+NIR3_visual_load_VSCode.ipynb  →  Архив/ноутбуки прежних версий/NIR3_visual_load_VSCode.ipynb
+NIR3_visual_load_v3_до_весов.ipynb  →  Архив/ноутбуки прежних версий/NIR3_visual_load_v3_до_весов.ipynb
+NIR3_visual_load_v3.ipynb  →  Архив/ноутбуки прежних версий/NIR3_visual_load_v3.ipynb
+NIR3_людность.ipynb  →  Архив/ноутбуки прежних версий/NIR3_людность.ipynb
+NIR3_подбор_точек.ipynb  →  Архив/подбор точек и фото/NIR3_подбор_точек.ipynb
+подбор_точек  →  Архив/подбор точек и фото/подбор_точек
+видимость_QGIS.py  →  Архив/подбор точек и фото/видимость_QGIS.py
+rebuild_photo_coverage.py  →  Архив/подбор точек и фото/rebuild_photo_coverage.py
+Перестроить_карты_фото.command  →  Архив/подбор точек и фото/Перестроить_карты_фото.command
+apply_review_decisions.py  →  Архив/подбор точек и фото/apply_review_decisions.py
+review_core.py  →  Архив/подбор точек и фото/review_core.py
+архив фотос  →  Архив/подбор точек и фото/архив фотос
+results  →  Архив/результаты/results
+results.zip  →  Архив/результаты/results.zip
+results_v2  →  Архив/результаты/results_v2
+results_v2.zip  →  Архив/результаты/results_v2.zip
+results_v3  →  Архив/результаты/results_v3
+results_v3_reviewed  →  Архив/результаты/results_v3_reviewed
+results_v3_reviewed.zip  →  Архив/результаты/results_v3_reviewed.zip
+__pycache__  →  Архив/служебное/__pycache__
+Claude outputs  →  Архив/служебное/Claude outputs

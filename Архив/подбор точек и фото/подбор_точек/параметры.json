@@ -1,0 +1,24 @@
+{
+  "RADIUS": 100,
+  "FOV": 90,
+  "FOV_V": 60,
+  "RAY_STEP": 0.5,
+  "TREES_BLOCK": false,
+  "CANDIDATE_STEP": 10,
+  "MAX_OVERLAP": 0.5,
+  "MIN_GAIN": 0.03,
+  "TARGET_COVER": 0.9,
+  "MAX_POINTS": 4,
+  "MIN_POINTS": 2,
+  "GRID": 2,
+  "N_DIRECTIONS": 8,
+  "FRAMES_PER_POINT": 2,
+  "PEDESTRIAN_TYPES": [
+    "footway",
+    "living_street",
+    "path",
+    "pedestrian"
+  ],
+  "SPACES_FILE": "../Кугис /Территории для апробации.gpkg",
+  "created": "2026-12-04 20:25"
+}

@@ -1,0 +1,840 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655178,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292382300000003,
+            59.93848650000001
+          ],
+          [
+            30.2925144,
+            59.938526999999986
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655187,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2924995,
+            59.9383856
+          ],
+          [
+            30.2926334,
+            59.938424599999976
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655211,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292169500000004,
+            59.938355599999994
+          ],
+          [
+            30.292397999999995,
+            59.938423599999986
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655217,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2926106,
+            59.9384862
+          ],
+          [
+            30.2928611,
+            59.93856079999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655243,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292024599999998,
+            59.9378383
+          ],
+          [
+            30.292925100000005,
+            59.93809279999999
+          ],
+          [
+            30.293777799999997,
+            59.93833380000001
+          ],
+          [
+            30.2938073,
+            59.93839019999998
+          ],
+          [
+            30.293824899999997,
+            59.93842370000001
+          ],
+          [
+            30.2934945,
+            59.93871939999999
+          ],
+          [
+            30.2934714,
+            59.93874010000002
+          ],
+          [
+            30.293442200000005,
+            59.938766199999975
+          ],
+          [
+            30.2931271,
+            59.93904830000001
+          ],
+          [
+            30.2930703,
+            59.939059699999994
+          ],
+          [
+            30.292994700000005,
+            59.9390748
+          ],
+          [
+            30.292598900000005,
+            59.93895179999997
+          ],
+          [
+            30.292209,
+            59.93883059999999
+          ],
+          [
+            30.2922432,
+            59.9387959
+          ],
+          [
+            30.292042300000002,
+            59.93873709999999
+          ],
+          [
+            30.291997300000002,
+            59.93877099999999
+          ],
+          [
+            30.291604,
+            59.93865759999999
+          ],
+          [
+            30.2911973,
+            59.9385402
+          ],
+          [
+            30.2911887,
+            59.93850770000001
+          ],
+          [
+            30.2911797,
+            59.938473899999984
+          ],
+          [
+            30.291512000000004,
+            59.9381937
+          ],
+          [
+            30.2915415,
+            59.938168999999995
+          ],
+          [
+            30.2915672,
+            59.938147199999996
+          ],
+          [
+            30.291903900000005,
+            59.93786329999999
+          ],
+          [
+            30.291969600000005,
+            59.9378497
+          ],
+          [
+            30.292024599999998,
+            59.9378383
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655248,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2931057,
+            59.93863189999998
+          ],
+          [
+            30.2934714,
+            59.93874010000002
+          ],
+          [
+            30.293533499267724,
+            59.938758516261544
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655254,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.293442200000005,
+            59.938766199999975
+          ],
+          [
+            30.293034,
+            59.93877579999999
+          ],
+          [
+            30.2922432,
+            59.9387959
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655258,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292042300000002,
+            59.93873709999999
+          ],
+          [
+            30.2917016,
+            59.93838799999999
+          ],
+          [
+            30.291512000000004,
+            59.9381937
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655266,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292925100000005,
+            59.93809279999999
+          ],
+          [
+            30.2929395,
+            59.9381611
+          ],
+          [
+            30.2932887,
+            59.93851269999999
+          ],
+          [
+            30.2934945,
+            59.93871939999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655269,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2929395,
+            59.9381611
+          ],
+          [
+            30.2929985,
+            59.9385313
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655271,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292042300000002,
+            59.93873709999999
+          ],
+          [
+            30.292119200000002,
+            59.9387129
+          ],
+          [
+            30.292382300000003,
+            59.93848650000001
+          ],
+          [
+            30.292341800000003,
+            59.93847470000001
+          ],
+          [
+            30.292397999999995,
+            59.938423599999986
+          ],
+          [
+            30.292454300000003,
+            59.938372400000006
+          ],
+          [
+            30.2924995,
+            59.9383856
+          ],
+          [
+            30.2928092,
+            59.93811899999998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655273,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2928611,
+            59.93856079999999
+          ],
+          [
+            30.2928468,
+            59.93861449999999
+          ],
+          [
+            30.2929125,
+            59.93865759999997
+          ],
+          [
+            30.2930198,
+            59.93866479999998
+          ],
+          [
+            30.2931057,
+            59.93863189999998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655274,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2930913,
+            59.938559299999994
+          ],
+          [
+            30.2932887,
+            59.93851269999999
+          ],
+          [
+            30.2938073,
+            59.93839019999998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655275,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2929395,
+            59.9381611
+          ],
+          [
+            30.2926334,
+            59.938424599999976
+          ],
+          [
+            30.2926699,
+            59.93843519999999
+          ],
+          [
+            30.2926106,
+            59.9384862
+          ],
+          [
+            30.292552,
+            59.938537999999994
+          ],
+          [
+            30.2925144,
+            59.938526999999986
+          ],
+          [
+            30.292253600000002,
+            59.9387515
+          ],
+          [
+            30.2922432,
+            59.9387959
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655278,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.291923800000003,
+            59.93828539999999
+          ],
+          [
+            30.2919103,
+            59.9383392
+          ],
+          [
+            30.2919766,
+            59.938382099999984
+          ],
+          [
+            30.2920628,
+            59.9383875
+          ],
+          [
+            30.292084000000003,
+            59.938388799999984
+          ],
+          [
+            30.292169500000004,
+            59.938355599999994
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655279,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292039900000002,
+            59.938255100000006
+          ],
+          [
+            30.292019500000002,
+            59.938137499999975
+          ],
+          [
+            30.291969600000005,
+            59.9378497
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655282,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2928092,
+            59.93811899999998
+          ],
+          [
+            30.2921499,
+            59.93828049999998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655286,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2931057,
+            59.93863189999998
+          ],
+          [
+            30.2931201,
+            59.9385781
+          ],
+          [
+            30.2930913,
+            59.938559299999994
+          ],
+          [
+            30.2930543,
+            59.93853500000001
+          ],
+          [
+            30.2929985,
+            59.9385313
+          ],
+          [
+            30.292947100000003,
+            59.93852789999998
+          ],
+          [
+            30.2928611,
+            59.93856079999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655287,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2915672,
+            59.938147199999996
+          ],
+          [
+            30.292019500000002,
+            59.938137499999975
+          ],
+          [
+            30.2928092,
+            59.93811899999998
+          ],
+          [
+            30.292925100000005,
+            59.93809279999999
+          ],
+          [
+            30.29296284680344,
+            59.938060764301284
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 216655290,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292169500000004,
+            59.938355599999994
+          ],
+          [
+            30.292183000000005,
+            59.93830179999999
+          ],
+          [
+            30.2921499,
+            59.93828049999998
+          ],
+          [
+            30.2921166,
+            59.938258999999995
+          ],
+          [
+            30.292039900000002,
+            59.938255100000006
+          ],
+          [
+            30.292009300000004,
+            59.938252199999994
+          ],
+          [
+            30.291923800000003,
+            59.93828539999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 220268858,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292253600000002,
+            59.9387515
+          ],
+          [
+            30.2928468,
+            59.93861449999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 220268860,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292119200000002,
+            59.9387129
+          ],
+          [
+            30.2920628,
+            59.9383875
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 220268866,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.292554318725745,
+            59.93898400257483
+          ],
+          [
+            30.292598900000005,
+            59.93895179999997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 220268867,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2930198,
+            59.93866479999998
+          ],
+          [
+            30.293034,
+            59.93877579999999
+          ],
+          [
+            30.2930703,
+            59.939059699999994
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 220268868,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.291564241874568,
+            59.938690463139764
+          ],
+          [
+            30.291604,
+            59.93865759999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 220268869,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2919103,
+            59.9383392
+          ],
+          [
+            30.2917016,
+            59.93838799999999
+          ],
+          [
+            30.2911887,
+            59.93850770000001
+          ],
+          [
+            30.29108239274018,
+            59.9385273316586
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 767624696,
+        "highway": "footway",
+        "note": "Only portions more than0.5m inside mapped park; not measured fence clearance."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.29148695207797,
+            59.9381524251518
+          ],
+          [
+            30.2915415,
+            59.938168999999995
+          ],
+          [
+            30.291923800000003,
+            59.93828539999999
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1109 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H01",
+        "source_fid": 1,
+        "site_id": 6,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции Василеостровская",
+        "original_longitude": 30.27872504868149,
+        "original_latitude": 59.94287067011343,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 14.616,
+        "headings": [
+          149.9818,
+          329.9818
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 80166943,
+        "preferred_road_name": "7-я линия В.О.",
+        "preferred_road_distance_m": 0.14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.27872504868149,
+          59.94287067011343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H02",
+        "source_fid": 2,
+        "site_id": 6,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции Василеостровская",
+        "original_longitude": 30.277756812695337,
+        "original_latitude": 59.94269203025399,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 4.105,
+        "headings": [
+          112.7943,
+          292.7943
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          10.2,
+          41.81
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 193014336,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.549
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.277756812695337,
+          59.94269203025399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H03",
+        "source_fid": 3,
+        "site_id": 6,
+        "function": "Транзитный узел",
+        "space": "Транзитный узел у станции Василеостровская",
+        "original_longitude": 30.279087356340824,
+        "original_latitude": 59.942560400265904,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 11.84,
+        "headings": [
+          149.5481,
+          329.5481
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 80166943,
+        "preferred_road_name": "7-я линия В.О.",
+        "preferred_road_distance_m": 0.007
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.279087356340824,
+          59.942560400265904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H04",
+        "source_fid": 4,
+        "site_id": 7,
+        "function": "Бульвар",
+        "space": "Пешеходные 6–7-я линии Васильевского острова",
+        "original_longitude": 30.279462157367735,
+        "original_latitude": 59.94239586204343,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 12.061,
+        "headings": [
+          149.859,
+          329.859
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          19.78
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 214409218,
+        "preferred_road_name": "Андреевский бульвар",
+        "preferred_road_distance_m": 0.067
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.279462157367735,
+          59.94239586204343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H05",
+        "source_fid": 5,
+        "site_id": 7,
+        "function": "Бульвар",
+        "space": "Пешеходные 6–7-я линии Васильевского острова",
+        "original_longitude": 30.28003997561754,
+        "original_latitude": 59.941910077749505,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 12.741,
+        "headings": [
+          149.3383,
+          329.3383
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          82.8
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 214409218,
+        "preferred_road_name": "Андреевский бульвар",
+        "preferred_road_distance_m": 0.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.28003997561754,
+          59.941910077749505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H06",
+        "source_fid": 6,
+        "site_id": 7,
+        "function": "Бульвар",
+        "space": "Пешеходные 6–7-я линии Васильевского острова",
+        "original_longitude": 30.28093949808209,
+        "original_latitude": 59.94110460031243,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 13.772,
+        "headings": [
+          150.9429,
+          330.9429
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 214409218,
+        "preferred_road_name": "Андреевский бульвар",
+        "preferred_road_distance_m": 0.807
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.28093949808209,
+          59.94110460031243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H07",
+        "source_fid": 7,
+        "site_id": 7,
+        "function": "Бульвар",
+        "space": "Пешеходные 6–7-я линии Васильевского острова",
+        "original_longitude": 30.28164537334942,
+        "original_latitude": 59.940527904017294,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 14.557,
+        "headings": [
+          148.5577,
+          328.5577
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 214409218,
+        "preferred_road_name": "Андреевский бульвар",
+        "preferred_road_distance_m": 0.166
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.28164537334942,
+          59.940527904017294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H08",
+        "source_fid": 8,
+        "site_id": 7,
+        "function": "Бульвар",
+        "space": "Пешеходные 6–7-я линии Васильевского острова",
+        "original_longitude": 30.28222631494111,
+        "original_latitude": 59.94001388361963,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 15.313,
+        "headings": [
+          149.3579,
+          329.3579
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 532429067,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.298
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.28222631494111,
+          59.94001388361963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H09",
+        "source_fid": 9,
+        "site_id": 7,
+        "function": "Бульвар",
+        "space": "Пешеходные 6–7-я линии Васильевского острова",
+        "original_longitude": 30.282738543011206,
+        "original_latitude": 59.93957507939355,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 15.67,
+        "headings": [
+          149.3583,
+          329.3583
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 532429067,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.018
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.282738543011206,
+          59.93957507939355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H10",
+        "source_fid": 10,
+        "site_id": 8,
+        "function": "Двор",
+        "space": "Двор в исторической застройке Васильевского острова",
+        "original_longitude": 30.281814033811518,
+        "original_latitude": 59.939477914812755,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 4.363,
+        "headings": [
+          316.7036,
+          136.7036
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          6.13
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме.",
+          "Ближайшая нанесённая ось не является отдельной пешеходной дорожкой; по фото проверить сторону и возможность пешеходного восприятия."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 92109431,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.635
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.281814033811518,
+          59.939477914812755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H11",
+        "source_fid": 11,
+        "site_id": 8,
+        "function": "Двор",
+        "space": "Двор в исторической застройке Васильевского острова",
+        "original_longitude": 30.28109566517663,
+        "original_latitude": 59.93974433314242,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 8.695,
+        "headings": [
+          59.8719,
+          239.8719
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          38.87,
+          7.44
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 1318492899,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.211
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.28109566517663,
+          59.93974433314242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H12",
+        "source_fid": 12,
+        "site_id": 8,
+        "function": "Двор",
+        "space": "Двор в исторической застройке Васильевского острова",
+        "original_longitude": 30.28091451134696,
+        "original_latitude": 59.939499855226934,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 10.992,
+        "headings": [
+          269.3456,
+          89.3456
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          37.28,
+          68.0
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 404870449,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.624
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.28091451134696,
+          59.939499855226934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H13",
+        "source_fid": 13,
+        "site_id": 8,
+        "function": "Двор",
+        "space": "Двор в исторической застройке Васильевского острова",
+        "original_longitude": 30.281051938390153,
+        "original_latitude": 59.94008597232813,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 16.234,
+        "headings": [
+          58.4075,
+          238.4075
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          21.59,
+          20.1
+        ],
+        "spatial_warnings": [
+          "Ближайшая нанесённая ось не является отдельной пешеходной дорожкой; по фото проверить сторону и возможность пешеходного восприятия."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 80166899,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.205
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.281051938390153,
+          59.94008597232813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H14",
+        "source_fid": 14,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.29227722914577,
+        "original_latitude": 59.937898166712365,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 10.18,
+        "headings": [
+          60.6102,
+          240.6102
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          51.26
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655243,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 1.119
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.29227722914577,
+          59.937898166712365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H15",
+        "source_fid": 15,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.293595279423702,
+        "original_latitude": 59.93826803514072,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 10.34,
+        "headings": [
+          60.6094,
+          240.6094
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          53.08,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655243,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 1.376
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.293595279423702,
+          59.93826803514072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H16",
+        "source_fid": 16,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.29142768015147,
+        "original_latitude": 59.938594017442526,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 10.877,
+        "headings": [
+          240.0888,
+          60.0888
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          49.43,
+          40.76
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655243,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 1.225
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.29142768015147,
+          59.938594017442526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H17",
+        "source_fid": 17,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.292770717164526,
+        "original_latitude": 59.93898895323158,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 9.392,
+        "headings": [
+          238.2287,
+          58.2287
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          39.36,
+          52.42
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655243,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 1.538
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.292770717164526,
+          59.93898895323158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H18",
+        "source_fid": 18,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.29233344929981,
+        "original_latitude": 59.9385344632236,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 41.507,
+        "headings": [
+          149.7955,
+          329.7955
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          34.61
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655271,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.333
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.29233344929981,
+          59.9385344632236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H19",
+        "source_fid": 19,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.29275822379696,
+        "original_latitude": 59.93833072429462,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 39.202,
+        "headings": [
+          329.762,
+          149.762
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          66.01,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655275,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.762
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.29275822379696,
+          59.93833072429462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H20",
+        "source_fid": 20,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.29173376765677,
+        "original_latitude": 59.938233556055394,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 25.105,
+        "headings": [
+          58.7512,
+          238.7512
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          43.92
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 767624696,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.573
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.29173376765677,
+          59.938233556055394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H21",
+        "source_fid": 21,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.293389138858902,
+        "original_latitude": 59.93871625997678,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 16.049,
+        "headings": [
+          59.4709,
+          239.4709
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          37.74,
+          100.0
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655248,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.048
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.293389138858902,
+          59.93871625997678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H22",
+        "source_fid": 22,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.29235218935116,
+        "original_latitude": 59.938242959445866,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 41.7,
+        "headings": [
+          296.0204,
+          116.0204
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655282,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 1.202
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.29235218935116,
+          59.938242959445866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H23",
+        "source_fid": 23,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.293064311302267,
+        "original_latitude": 59.93886357730189,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 22.825,
+        "headings": [
+          3.6709,
+          183.6709
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          81.4,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 220268867,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 1.065
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.293064311302267,
+          59.93886357730189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H24",
+        "source_fid": 24,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.291315239843403,
+        "original_latitude": 59.93826176621878,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 6.997,
+        "headings": [
+          149.7648,
+          329.7648
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655295,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.419
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.291315239843403,
+          59.93826176621878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H25",
+        "source_fid": 25,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.29371396641556,
+        "original_latitude": 59.938656705978104,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 4.118,
+        "headings": [
+          329.7871,
+          149.7871
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 216655285,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.29371396641556,
+          59.938656705978104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H26",
+        "source_fid": 26,
+        "site_id": 9,
+        "function": "Парк",
+        "space": "Румянцевский сад",
+        "original_longitude": 30.291552613827115,
+        "original_latitude": 59.93842475780252,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 27.908,
+        "headings": [
+          294.9435,
+          114.9435
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          92.6,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 220268869,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.201
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.291552613827115,
+          59.93842475780252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H27",
+        "source_fid": 27,
+        "site_id": 10,
+        "function": "Набережная",
+        "space": "Набережная Лейтенанта Шмидта",
+        "original_longitude": 30.271038504288203,
+        "original_latitude": 59.929979482016975,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 15.875,
+        "headings": [
+          34.5304,
+          214.5304
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 628625045,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.428
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.271038504288203,
+          59.929979482016975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H28",
+        "source_fid": 28,
+        "site_id": 10,
+        "function": "Набережная",
+        "space": "Набережная Лейтенанта Шмидта",
+        "original_longitude": 30.273037443098332,
+        "original_latitude": 59.93136523202043,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 15.653,
+        "headings": [
+          39.7493,
+          219.7493
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 628625046,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.998
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.273037443098332,
+          59.93136523202043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H29",
+        "source_fid": 29,
+        "site_id": 10,
+        "function": "Набережная",
+        "space": "Набережная Лейтенанта Шмидта",
+        "original_longitude": 30.27499890180576,
+        "original_latitude": 59.93246250416438,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 13.868,
+        "headings": [
+          43.9165,
+          223.9165
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 628625047,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 2.125
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.27499890180576,
+          59.93246250416438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H30",
+        "source_fid": 30,
+        "site_id": 10,
+        "function": "Набережная",
+        "space": "Набережная Лейтенанта Шмидта",
+        "original_longitude": 30.27859699166399,
+        "original_latitude": 59.93416790628812,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 14.398,
+        "headings": [
+          89.6929,
+          269.6929
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          76.4
+        ],
+        "spatial_warnings": [
+          "Несколько пересекающихся осей прохода рядом; итоговые два направления проверить по панораме."
+        ],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 1173492994,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 3.571
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.27859699166399,
+          59.93416790628812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "H31",
+        "source_fid": 31,
+        "site_id": 10,
+        "function": "Набережная",
+        "space": "Набережная Лейтенанта Шмидта",
+        "original_longitude": 30.281820280495317,
+        "original_latitude": 59.93507073061775,
+        "inside_source_boundary": true,
+        "source_boundary_distance_m": 11.719,
+        "headings": [
+          61.4594,
+          241.4594
+        ],
+        "building_footprint_contains_source_point": [],
+        "initial_axis_building_distance_m": [
+          100.0,
+          100.0
+        ],
+        "spatial_warnings": [],
+        "heading_status": "initial_geometry_recommendation_requires_panorama_visual_QA",
+        "preferred_road_osm_id": 942680978,
+        "preferred_road_name": "",
+        "preferred_road_distance_m": 0.832
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.281820280495317,
+          59.93507073061775
+        ]
+      }
+    }
+  ]
+}

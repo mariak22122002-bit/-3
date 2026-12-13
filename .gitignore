@@ -6,3 +6,15 @@ __pycache__/
 # GitHub не принимает файлы больше 100 МБ
 model/model.safetensors
 Архив/результаты/results_v3_reviewed.zip
+
+# Не входит в резервную копию (см. README)
+*.zip
+**/архив фотос/
+results_v4/cache/
+**/osm_cache/
+results_v4/**/figures/
+Архив/результаты/**/figures/
+**/материалы_фото/источники/**/*.json
+**/материалы_фото/источники/**/*.jpg
+**/материалы_фото/источники/**/*.headers
+**/материалы_фото/источники/**/*.response

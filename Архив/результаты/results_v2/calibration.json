@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "stats": {
+    "L1": {
+      "mean": 1.0817735787971512,
+      "std": 0.3595916625776469
+    },
+    "L2": {
+      "mean": 0.8553332238032111,
+      "std": 0.5380958029264402
+    },
+    "L3": {
+      "mean": 0.9653506907697563,
+      "std": 1.1643202271502686
+    },
+    "L4": {
+      "mean": 13.512982741738558,
+      "std": 4.856770089441097
+    },
+    "C1": {
+      "mean": 24.70040722058932,
+      "std": 33.3942130162208
+    },
+    "C2": {
+      "mean": 8.483096088724839,
+      "std": 6.731322443350947
+    },
+    "D1": {
+      "mean": 12.040173728252089,
+      "std": 6.886220241837113
+    }
+  },
+  "n_photos": 5,
+  "created": "2026-12-02 12:14",
+  "vli_parts": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "b_parts": {
+    "C1": 1,
+    "C2": 1,
+    "L3": -1,
+    "D1": -1
+  },
+  "log_parts": [
+    "L2",
+    "L3"
+  ],
+  "params": {
+    "MODE": "calibration",
+    "WORK_LONG_SIDE": 1024,
+    "SEG_SHORT_SIDE": 1024,
+    "MODEL_ID": "model",
+    "PANOPTIC_THRESHOLD": 0.5,
+    "MIN_OBJECT_SHARE": 0.001,
+    "USE_TEXT_DETECTOR": true,
+    "TEXT_MIN_SIZE": 20,
+    "CANNY_BLUR": 5,
+    "CANNY_LOW": 28,
+    "CANNY_HIGH": 69,
+    "D1_CELL": 32,
+    "D1_TAU": 0.02,
+    "MASK_DILATE_PX": 4,
+    "MASK_WARN_SHARE": 30,
+    "BORDER_ZONE": 0.25,
+    "OSM_RADIUS": 150,
+    "OSM_STREET_RADIUS": 60,
+    "OSM_WATER_RADIUS": 500
+  }
+}

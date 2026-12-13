@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "L1": {
+      "mean": 1.238814811926805,
+      "std": 0.43445826225769524
+    },
+    "L2": {
+      "mean": 0.8553332238032111,
+      "std": 0.5380958029264402
+    },
+    "L3": {
+      "mean": 0.9203685659728414,
+      "std": 1.108759426922658
+    },
+    "L4": {
+      "mean": 14.087147526849924,
+      "std": 4.334159431862449
+    }
+  },
+  "n_photos": 5,
+  "created": "2026-11-26 15:46",
+  "params": {
+    "MODE": "calibration",
+    "WORK_LONG_SIDE": 1024,
+    "SEG_SHORT_SIDE": 1024,
+    "MODEL_ID": "model",
+    "PANOPTIC_THRESHOLD": 0.5,
+    "MIN_OBJECT_SHARE": 0.001,
+    "USE_TEXT_DETECTOR": true,
+    "TEXT_MIN_SIZE": 20,
+    "CANNY_BLUR": 5,
+    "CANNY_LOW": 28,
+    "CANNY_HIGH": 69,
+    "D1_CELL": 32,
+    "D1_TAU": 0.02
+  }
+}
